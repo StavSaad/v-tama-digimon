@@ -29699,7 +29699,7 @@
    "id": "v-tama/digimon/antylamon-good",
    "name": "Antylamon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A kind rabbit, one of the Twelve Devas who serve Azulongmon. It adores small creatures, and if anyone hurts them, it turns its hands into axes and rages until every enemy is gone. Moves: Bunny Blades. More: https://digimon.net/reference_en/detail.php?directory_name=andiramon",
    "stats": {
     "power": 19,
@@ -29716,6 +29716,32 @@
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -29728,6 +29754,40 @@
      "sprites/digimon-antylamon-good.png#186,0,62,102",
      "sprites/digimon-antylamon-good.png#124,0,62,102",
      "sprites/digimon-antylamon-good.png#62,0,62,102"
+    ],
+    "walk": [
+     "sprites/digimon-antylamon-good.png#0,102,148,102",
+     "sprites/digimon-antylamon-good.png#148,102,148,102",
+     "sprites/digimon-antylamon-good.png#296,102,148,102",
+     "sprites/digimon-antylamon-good.png#444,102,148,102",
+     "sprites/digimon-antylamon-good.png#592,102,148,102",
+     "sprites/digimon-antylamon-good.png#740,102,148,102",
+     "sprites/digimon-antylamon-good.png#0,204,148,102",
+     "sprites/digimon-antylamon-good.png#148,204,148,102",
+     "sprites/digimon-antylamon-good.png#296,204,148,102",
+     "sprites/digimon-antylamon-good.png#444,204,148,102",
+     "sprites/digimon-antylamon-good.png#592,204,148,102",
+     "sprites/digimon-antylamon-good.png#740,204,148,102"
+    ],
+    "defeat": [
+     "sprites/digimon-antylamon-good.png#0,306,148,102",
+     "sprites/digimon-antylamon-good.png#148,306,148,102",
+     "sprites/digimon-antylamon-good.png#296,306,148,102",
+     "sprites/digimon-antylamon-good.png#444,306,148,102",
+     "sprites/digimon-antylamon-good.png#592,306,148,102",
+     "sprites/digimon-antylamon-good.png#740,306,148,102",
+     "sprites/digimon-antylamon-good.png#0,408,148,102",
+     "sprites/digimon-antylamon-good.png#148,408,148,102",
+     "sprites/digimon-antylamon-good.png#296,408,148,102",
+     "sprites/digimon-antylamon-good.png#444,408,148,102",
+     "sprites/digimon-antylamon-good.png#592,408,148,102",
+     "sprites/digimon-antylamon-good.png#592,408,148,102",
+     "sprites/digimon-antylamon-good.png#592,408,148,102",
+     "sprites/digimon-antylamon-good.png#592,408,148,102",
+     "sprites/digimon-antylamon-good.png#740,408,148,102",
+     "sprites/digimon-antylamon-good.png#0,510,148,102",
+     "sprites/digimon-antylamon-good.png#148,510,148,102",
+     "sprites/digimon-antylamon-good.png#296,510,148,102"
     ]
    }
   },
@@ -29735,7 +29795,7 @@
    "id": "v-tama/digimon/antylamon-evil",
    "name": "Antylamon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A holy rabbit that controls the energy flowing through its body. It can be soft and graceful or hit like iron, heals its wounds in a moment and can harden itself like metal. Moves: Meditation Cure, Mantra Chant. More: https://digimon.net/reference_en/detail.php?directory_name=andiramon_2",
    "stats": {
     "power": 19,
@@ -29752,6 +29812,32 @@
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -29764,6 +29850,40 @@
      "sprites/digimon-antylamon-evil.png#186,0,62,102",
      "sprites/digimon-antylamon-evil.png#124,0,62,102",
      "sprites/digimon-antylamon-evil.png#62,0,62,102"
+    ],
+    "walk": [
+     "sprites/digimon-antylamon-evil.png#0,102,148,102",
+     "sprites/digimon-antylamon-evil.png#148,102,148,102",
+     "sprites/digimon-antylamon-evil.png#296,102,148,102",
+     "sprites/digimon-antylamon-evil.png#444,102,148,102",
+     "sprites/digimon-antylamon-evil.png#592,102,148,102",
+     "sprites/digimon-antylamon-evil.png#740,102,148,102",
+     "sprites/digimon-antylamon-evil.png#0,204,148,102",
+     "sprites/digimon-antylamon-evil.png#148,204,148,102",
+     "sprites/digimon-antylamon-evil.png#296,204,148,102",
+     "sprites/digimon-antylamon-evil.png#444,204,148,102",
+     "sprites/digimon-antylamon-evil.png#592,204,148,102",
+     "sprites/digimon-antylamon-evil.png#740,204,148,102"
+    ],
+    "defeat": [
+     "sprites/digimon-antylamon-evil.png#0,306,148,102",
+     "sprites/digimon-antylamon-evil.png#148,306,148,102",
+     "sprites/digimon-antylamon-evil.png#296,306,148,102",
+     "sprites/digimon-antylamon-evil.png#444,306,148,102",
+     "sprites/digimon-antylamon-evil.png#592,306,148,102",
+     "sprites/digimon-antylamon-evil.png#740,306,148,102",
+     "sprites/digimon-antylamon-evil.png#0,408,148,102",
+     "sprites/digimon-antylamon-evil.png#148,408,148,102",
+     "sprites/digimon-antylamon-evil.png#296,408,148,102",
+     "sprites/digimon-antylamon-evil.png#444,408,148,102",
+     "sprites/digimon-antylamon-evil.png#592,408,148,102",
+     "sprites/digimon-antylamon-evil.png#592,408,148,102",
+     "sprites/digimon-antylamon-evil.png#592,408,148,102",
+     "sprites/digimon-antylamon-evil.png#592,408,148,102",
+     "sprites/digimon-antylamon-evil.png#740,408,148,102",
+     "sprites/digimon-antylamon-evil.png#0,510,148,102",
+     "sprites/digimon-antylamon-evil.png#148,510,148,102",
+     "sprites/digimon-antylamon-evil.png#296,510,148,102"
     ]
    }
   },
