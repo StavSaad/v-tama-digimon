@@ -29735,7 +29735,7 @@
    "id": "v-tama/digimon/antylamon-evil",
    "name": "Antylamon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A holy rabbit that controls the energy flowing through its body. It can be soft and graceful or hit like iron, heals its wounds in a moment and can harden itself like metal. Moves: Meditation Cure, Mantra Chant. More: https://digimon.net/reference_en/detail.php?directory_name=andiramon_2",
    "stats": {
     "power": 19,
@@ -29749,12 +29749,23 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "elder",
+   "animation": {
+    "idle": {
+     "fps": 8
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-antylamon-evil/idle_1.png"
+     "sprites/digimon-antylamon-evil.png#0,0,62,102",
+     "sprites/digimon-antylamon-evil.png#62,0,62,102",
+     "sprites/digimon-antylamon-evil.png#124,0,62,102",
+     "sprites/digimon-antylamon-evil.png#186,0,62,102",
+     "sprites/digimon-antylamon-evil.png#248,0,62,102",
+     "sprites/digimon-antylamon-evil.png#186,0,62,102",
+     "sprites/digimon-antylamon-evil.png#124,0,62,102",
+     "sprites/digimon-antylamon-evil.png#62,0,62,102"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/cherubimon-good",
