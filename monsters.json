@@ -2283,7 +2283,7 @@
    "id": "v-tama/digimon/omnimon",
    "name": "Omnimon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A Royal Knight born when WarGreymon and MetalGarurumon fused through the wish of people who hoped for good. It carries a sword on one arm and a freezing cannon on the other, and suits any battle. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon",
    "stats": {
     "power": 37,
@@ -2300,12 +2300,31 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "me/level/2i3izf",
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-omnimon/idle_1.png"
+     "sprites/digimon-omnimon.png#0,0,91,116",
+     "sprites/digimon-omnimon.png#0,0,91,116",
+     "sprites/digimon-omnimon.png#91,0,91,116",
+     "sprites/digimon-omnimon.png#91,0,91,116",
+     "sprites/digimon-omnimon.png#182,0,91,116",
+     "sprites/digimon-omnimon.png#182,0,91,116",
+     "sprites/digimon-omnimon.png#273,0,91,116",
+     "sprites/digimon-omnimon.png#273,0,91,116",
+     "sprites/digimon-omnimon.png#364,0,91,116",
+     "sprites/digimon-omnimon.png#364,0,91,116",
+     "sprites/digimon-omnimon.png#273,0,91,116",
+     "sprites/digimon-omnimon.png#273,0,91,116",
+     "sprites/digimon-omnimon.png#182,0,91,116",
+     "sprites/digimon-omnimon.png#182,0,91,116",
+     "sprites/digimon-omnimon.png#91,0,91,116",
+     "sprites/digimon-omnimon.png#91,0,91,116"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/shinegreymon-bm",
