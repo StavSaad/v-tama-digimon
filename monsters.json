@@ -34295,7 +34295,7 @@
    "id": "v-tama/digimon/frimon",
    "name": "Frimon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A lively baby Digimon with a frill of stiff hair that it uses as armour. It reacts to anything that moves, even its own tail, and a clean hit from that tail can knock out a Rookie. Moves: Tail Slap. More: https://digimon.net/reference_en/detail.php?directory_name=frimon",
    "stats": {
     "power": 3,
@@ -34310,6 +34310,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -34346,6 +34375,54 @@
      "sprites/digimon-frimon.png#330,0,55,50",
      "sprites/digimon-frimon.png#385,0,55,50",
      "sprites/digimon-frimon.png#385,0,55,50"
+    ],
+    "walk": [
+     "sprites/digimon-frimon.png#0,100,61,71",
+     "sprites/digimon-frimon.png#61,100,61,71",
+     "sprites/digimon-frimon.png#122,100,61,71",
+     "sprites/digimon-frimon.png#183,100,61,71",
+     "sprites/digimon-frimon.png#244,100,61,71",
+     "sprites/digimon-frimon.png#305,100,61,71",
+     "sprites/digimon-frimon.png#366,100,61,71",
+     "sprites/digimon-frimon.png#427,100,61,71"
+    ],
+    "attack": [
+     "sprites/digimon-frimon.png#0,171,129,89",
+     "sprites/digimon-frimon.png#129,171,129,89",
+     "sprites/digimon-frimon.png#258,171,129,89",
+     "sprites/digimon-frimon.png#387,171,129,89",
+     "sprites/digimon-frimon.png#516,171,129,89",
+     "sprites/digimon-frimon.png#645,171,129,89",
+     "sprites/digimon-frimon.png#774,171,129,89",
+     "sprites/digimon-frimon.png#0,260,129,89",
+     "sprites/digimon-frimon.png#129,260,129,89",
+     "sprites/digimon-frimon.png#258,260,129,89",
+     "sprites/digimon-frimon.png#387,260,129,89",
+     "sprites/digimon-frimon.png#516,260,129,89",
+     "sprites/digimon-frimon.png#645,260,129,89",
+     "sprites/digimon-frimon.png#774,260,129,89",
+     "sprites/digimon-frimon.png#0,349,129,89",
+     "sprites/digimon-frimon.png#0,171,129,89"
+    ],
+    "defeat": [
+     "sprites/digimon-frimon.png#0,438,125,64",
+     "sprites/digimon-frimon.png#125,438,125,64",
+     "sprites/digimon-frimon.png#250,438,125,64",
+     "sprites/digimon-frimon.png#375,438,125,64",
+     "sprites/digimon-frimon.png#500,438,125,64",
+     "sprites/digimon-frimon.png#625,438,125,64",
+     "sprites/digimon-frimon.png#750,438,125,64",
+     "sprites/digimon-frimon.png#0,502,125,64",
+     "sprites/digimon-frimon.png#125,502,125,64",
+     "sprites/digimon-frimon.png#250,502,125,64",
+     "sprites/digimon-frimon.png#250,502,125,64",
+     "sprites/digimon-frimon.png#250,502,125,64",
+     "sprites/digimon-frimon.png#250,502,125,64",
+     "sprites/digimon-frimon.png#375,502,125,64",
+     "sprites/digimon-frimon.png#500,502,125,64",
+     "sprites/digimon-frimon.png#625,502,125,64",
+     "sprites/digimon-frimon.png#750,502,125,64",
+     "sprites/digimon-frimon.png#0,566,125,64"
     ]
    }
   },
@@ -34353,7 +34430,7 @@
    "id": "v-tama/digimon/popomon",
    "name": "Popomon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A baby Digimon like a plant seed that hops along on its leaf-shaped tail. It is very shy and runs from strangers behind a cloud of its own hair, but once it trusts someone it stays a friend for life. Moves: Hair Mist. More: https://digimon.net/reference_en/detail.php?directory_name=popomon",
    "stats": {
     "power": 1,
@@ -34368,6 +34445,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -34404,6 +34510,55 @@
      "sprites/digimon-popomon.png#204,44,51,44",
      "sprites/digimon-popomon.png#357,0,51,44",
      "sprites/digimon-popomon.png#357,0,51,44"
+    ],
+    "walk": [
+     "sprites/digimon-popomon.png#0,88,57,62",
+     "sprites/digimon-popomon.png#57,88,57,62",
+     "sprites/digimon-popomon.png#114,88,57,62",
+     "sprites/digimon-popomon.png#171,88,57,62",
+     "sprites/digimon-popomon.png#228,88,57,62",
+     "sprites/digimon-popomon.png#285,88,57,62",
+     "sprites/digimon-popomon.png#342,88,57,62",
+     "sprites/digimon-popomon.png#399,88,57,62"
+    ],
+    "attack": [
+     "sprites/digimon-popomon.png#0,150,133,65",
+     "sprites/digimon-popomon.png#133,150,133,65",
+     "sprites/digimon-popomon.png#266,150,133,65",
+     "sprites/digimon-popomon.png#399,150,133,65",
+     "sprites/digimon-popomon.png#532,150,133,65",
+     "sprites/digimon-popomon.png#665,150,133,65",
+     "sprites/digimon-popomon.png#798,150,133,65",
+     "sprites/digimon-popomon.png#0,215,133,65",
+     "sprites/digimon-popomon.png#133,215,133,65",
+     "sprites/digimon-popomon.png#266,215,133,65",
+     "sprites/digimon-popomon.png#399,215,133,65",
+     "sprites/digimon-popomon.png#532,215,133,65",
+     "sprites/digimon-popomon.png#665,215,133,65",
+     "sprites/digimon-popomon.png#798,215,133,65",
+     "sprites/digimon-popomon.png#0,280,133,65",
+     "sprites/digimon-popomon.png#133,280,133,65",
+     "sprites/digimon-popomon.png#0,150,133,65"
+    ],
+    "defeat": [
+     "sprites/digimon-popomon.png#0,345,101,57",
+     "sprites/digimon-popomon.png#101,345,101,57",
+     "sprites/digimon-popomon.png#202,345,101,57",
+     "sprites/digimon-popomon.png#303,345,101,57",
+     "sprites/digimon-popomon.png#404,345,101,57",
+     "sprites/digimon-popomon.png#505,345,101,57",
+     "sprites/digimon-popomon.png#606,345,101,57",
+     "sprites/digimon-popomon.png#707,345,101,57",
+     "sprites/digimon-popomon.png#808,345,101,57",
+     "sprites/digimon-popomon.png#0,402,101,57",
+     "sprites/digimon-popomon.png#101,402,101,57",
+     "sprites/digimon-popomon.png#101,402,101,57",
+     "sprites/digimon-popomon.png#101,402,101,57",
+     "sprites/digimon-popomon.png#202,402,101,57",
+     "sprites/digimon-popomon.png#303,402,101,57",
+     "sprites/digimon-popomon.png#404,402,101,57",
+     "sprites/digimon-popomon.png#505,402,101,57",
+     "sprites/digimon-popomon.png#606,402,101,57"
     ]
    }
   },
@@ -34411,7 +34566,7 @@
    "id": "v-tama/digimon/liollmon",
    "name": "Liollmon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A very rare golden lion cub that defends its territory even against its own kind. The hair on its head crackles with static when it is on guard. Its bite can floor a Champion, but it often misses. Moves: Lio Claw, Critical Bite. More: https://digimon.net/reference_en/detail.php?directory_name=liollmon",
    "stats": {
     "power": 7,
@@ -34426,6 +34581,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -34462,6 +34646,55 @@
      "sprites/digimon-liollmon.png#438,0,73,65",
      "sprites/digimon-liollmon.png#511,0,73,65",
      "sprites/digimon-liollmon.png#511,0,73,65"
+    ],
+    "walk": [
+     "sprites/digimon-liollmon.png#0,130,93,82",
+     "sprites/digimon-liollmon.png#93,130,93,82",
+     "sprites/digimon-liollmon.png#186,130,93,82",
+     "sprites/digimon-liollmon.png#279,130,93,82",
+     "sprites/digimon-liollmon.png#372,130,93,82",
+     "sprites/digimon-liollmon.png#465,130,93,82",
+     "sprites/digimon-liollmon.png#558,130,93,82",
+     "sprites/digimon-liollmon.png#651,130,93,82"
+    ],
+    "attack": [
+     "sprites/digimon-liollmon.png#0,212,161,89",
+     "sprites/digimon-liollmon.png#161,212,161,89",
+     "sprites/digimon-liollmon.png#322,212,161,89",
+     "sprites/digimon-liollmon.png#483,212,161,89",
+     "sprites/digimon-liollmon.png#644,212,161,89",
+     "sprites/digimon-liollmon.png#0,301,161,89",
+     "sprites/digimon-liollmon.png#161,301,161,89",
+     "sprites/digimon-liollmon.png#322,301,161,89",
+     "sprites/digimon-liollmon.png#483,301,161,89",
+     "sprites/digimon-liollmon.png#644,301,161,89",
+     "sprites/digimon-liollmon.png#0,390,161,89",
+     "sprites/digimon-liollmon.png#161,390,161,89",
+     "sprites/digimon-liollmon.png#322,390,161,89",
+     "sprites/digimon-liollmon.png#483,390,161,89",
+     "sprites/digimon-liollmon.png#644,390,161,89",
+     "sprites/digimon-liollmon.png#0,479,161,89",
+     "sprites/digimon-liollmon.png#0,212,161,89"
+    ],
+    "defeat": [
+     "sprites/digimon-liollmon.png#0,568,107,82",
+     "sprites/digimon-liollmon.png#107,568,107,82",
+     "sprites/digimon-liollmon.png#214,568,107,82",
+     "sprites/digimon-liollmon.png#321,568,107,82",
+     "sprites/digimon-liollmon.png#428,568,107,82",
+     "sprites/digimon-liollmon.png#535,568,107,82",
+     "sprites/digimon-liollmon.png#642,568,107,82",
+     "sprites/digimon-liollmon.png#749,568,107,82",
+     "sprites/digimon-liollmon.png#749,568,107,82",
+     "sprites/digimon-liollmon.png#749,568,107,82",
+     "sprites/digimon-liollmon.png#749,568,107,82",
+     "sprites/digimon-liollmon.png#749,568,107,82",
+     "sprites/digimon-liollmon.png#749,568,107,82",
+     "sprites/digimon-liollmon.png#0,650,107,82",
+     "sprites/digimon-liollmon.png#107,650,107,82",
+     "sprites/digimon-liollmon.png#214,650,107,82",
+     "sprites/digimon-liollmon.png#321,650,107,82",
+     "sprites/digimon-liollmon.png#428,650,107,82"
     ]
    }
   },
@@ -34517,7 +34750,7 @@
    "id": "v-tama/digimon/liamon",
    "name": "Liamon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A lion that already has the air of a king as a Champion, and is even rarer than Liollmon. It likes prey stronger than itself and sometimes attacks Megas, with lightning built up in its mane. Moves: Thunder of the King, Critical Strike. More: https://digimon.net/reference_en/detail.php?directory_name=liamon",
    "stats": {
     "power": 15,
@@ -34532,6 +34765,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -34568,6 +34830,55 @@
      "sprites/digimon-liamon.png#564,0,94,86",
      "sprites/digimon-liamon.png#658,0,94,86",
      "sprites/digimon-liamon.png#658,0,94,86"
+    ],
+    "walk": [
+     "sprites/digimon-liamon.png#0,172,122,105",
+     "sprites/digimon-liamon.png#122,172,122,105",
+     "sprites/digimon-liamon.png#244,172,122,105",
+     "sprites/digimon-liamon.png#366,172,122,105",
+     "sprites/digimon-liamon.png#488,172,122,105",
+     "sprites/digimon-liamon.png#610,172,122,105",
+     "sprites/digimon-liamon.png#732,172,122,105",
+     "sprites/digimon-liamon.png#0,277,122,105"
+    ],
+    "attack": [
+     "sprites/digimon-liamon.png#0,382,228,113",
+     "sprites/digimon-liamon.png#228,382,228,113",
+     "sprites/digimon-liamon.png#456,382,228,113",
+     "sprites/digimon-liamon.png#684,382,228,113",
+     "sprites/digimon-liamon.png#0,495,228,113",
+     "sprites/digimon-liamon.png#228,495,228,113",
+     "sprites/digimon-liamon.png#456,495,228,113",
+     "sprites/digimon-liamon.png#684,495,228,113",
+     "sprites/digimon-liamon.png#0,608,228,113",
+     "sprites/digimon-liamon.png#228,608,228,113",
+     "sprites/digimon-liamon.png#456,608,228,113",
+     "sprites/digimon-liamon.png#684,608,228,113",
+     "sprites/digimon-liamon.png#0,721,228,113",
+     "sprites/digimon-liamon.png#228,721,228,113",
+     "sprites/digimon-liamon.png#456,721,228,113",
+     "sprites/digimon-liamon.png#684,721,228,113",
+     "sprites/digimon-liamon.png#0,382,228,113"
+    ],
+    "defeat": [
+     "sprites/digimon-liamon.png#0,834,134,94",
+     "sprites/digimon-liamon.png#134,834,134,94",
+     "sprites/digimon-liamon.png#268,834,134,94",
+     "sprites/digimon-liamon.png#402,834,134,94",
+     "sprites/digimon-liamon.png#536,834,134,94",
+     "sprites/digimon-liamon.png#670,834,134,94",
+     "sprites/digimon-liamon.png#804,834,134,94",
+     "sprites/digimon-liamon.png#0,928,134,94",
+     "sprites/digimon-liamon.png#0,928,134,94",
+     "sprites/digimon-liamon.png#0,928,134,94",
+     "sprites/digimon-liamon.png#0,928,134,94",
+     "sprites/digimon-liamon.png#0,928,134,94",
+     "sprites/digimon-liamon.png#0,928,134,94",
+     "sprites/digimon-liamon.png#134,928,134,94",
+     "sprites/digimon-liamon.png#268,928,134,94",
+     "sprites/digimon-liamon.png#402,928,134,94",
+     "sprites/digimon-liamon.png#536,928,134,94",
+     "sprites/digimon-liamon.png#670,928,134,94"
     ]
    }
   },
