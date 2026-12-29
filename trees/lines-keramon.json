@@ -1,0 +1,187 @@
+{
+ "id": "v-tama/lines/keramon",
+ "name": "Keramon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/digimon/kuramon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/tsumemon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tsumemon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/dracmon",
+     "when": {
+      "time": "night",
+      "mistakesMin": 2
+     }
+    },
+    {
+     "to": "v-tama/digimon/keramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/keramon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/chrysalimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/chrysalimon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/infermon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/infermon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/diaboromon",
+     "when": {
+      "trainingsMin": 10
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/diaboromon",
+   "level": "legend",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/armageddomon",
+     "when": {
+      "trainingsMin": 4,
+      "winsMin": 12
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/armageddomon",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/egg/corruption",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kuramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/dracmon",
+   "level": "youngster",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-120.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-121.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-122.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-123.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-124.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-125.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-126.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-18.png"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "id": "v-tama/lines/biyomon",
+ "name": "Biyomon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/egg/love",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/nyokimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/nyokimon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/yokomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/yokomon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/biyomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/biyomon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/saberdramon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/birdramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/birdramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/garudamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/garudamon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/phoenixmon",
+     "when": {
+      "trainingsMin": 6,
+      "bondMin": 95,
+      "mistakesMax": 3
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/phoenixmon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/saberdramon",
+   "level": "adult",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-15.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-16.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-17.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-18.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-19.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-20.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-21.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-3.png"
+    }
+   }
+  ]
+ }
+}

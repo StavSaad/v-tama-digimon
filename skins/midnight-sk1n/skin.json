@@ -1,0 +1,17 @@
+{
+ "id": "v-tama/midnight/sk1n",
+ "name": "Midnight",
+ "creator": "v-tama",
+ "shape": "wide",
+ "shell": "#232a4d",
+ "pattern": "none",
+ "finish": "gloss",
+ "ink": "",
+ "frame": "#0b0e1f",
+ "mono": "#9fd8a4",
+ "btn": "#8f9be8",
+ "icon": "#c9cffc",
+ "bshape": "round",
+ "bstyle": "ring",
+ "layout": null
+}

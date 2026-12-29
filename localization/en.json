@@ -1,0 +1,15 @@
+{
+ "language": "en",
+ "levels": {
+  "v-tama/levels/digimon": {
+   "egg": "Egg",
+   "hatchling": "Fresh",
+   "toddler": "In-Training",
+   "youngster": "Rookie",
+   "adult": "Champion",
+   "elder": "Ultimate",
+   "legend": "Mega",
+   "me/level/2i3izf": "Ultra"
+  }
+ }
+}

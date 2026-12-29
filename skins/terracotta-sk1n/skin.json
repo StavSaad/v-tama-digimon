@@ -1,0 +1,17 @@
+{
+ "id": "v-tama/terracotta/sk1n",
+ "name": "Terracotta",
+ "creator": "v-tama",
+ "shape": "round",
+ "shell": "#c94f2c",
+ "pattern": "none",
+ "finish": "gloss",
+ "ink": "",
+ "frame": "#3a1a12",
+ "mono": "",
+ "btn": "#fff4dd",
+ "icon": "#8f3114",
+ "bshape": "round",
+ "bstyle": "solid",
+ "layout": null
+}

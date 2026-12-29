@@ -1,0 +1,206 @@
+{
+ "id": "v-tama/lines/hawkmon",
+ "name": "Hawkmon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/egg/ancientbird",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/pururumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/pururumon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/poromon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/poromon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/hawkmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/hawkmon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/halsemon",
+     "when": {
+      "recent": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/garudamon",
+        "lives": 3
+       }
+      ]
+     }
+    },
+    {
+     "to": "v-tama/digimon/aquilamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/halsemon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/aquilamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/silphymon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/gatomon"
+      }
+     }
+    },
+    {
+     "to": "v-tama/digimon/hippogryphonmon",
+     "when": {
+      "winsMin": 8
+     }
+    },
+    {
+     "to": "v-tama/digimon/parrotmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/silphymon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/valkyrimon",
+     "when": {
+      "trainingsMin": 4,
+      "winsMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/valkyrimon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/parrotmon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/hippogryphonmon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-71.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-72.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-73.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-74.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-75.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-76.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-77.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-11.png"
+    }
+   }
+  ]
+ }
+}

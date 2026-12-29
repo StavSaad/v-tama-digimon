@@ -1,0 +1,232 @@
+{
+ "id": "v-tama/lines/guilmon",
+ "name": "Guilmon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/egg/hazardous",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/jyarimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/jyarimon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/gigimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/gigimon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/blackguilmon",
+     "when": {
+      "mistakesMin": 2
+     }
+    },
+    {
+     "to": "v-tama/digimon/guilmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/guilmon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/growlmon",
+     "when": {
+      "bondMin": 85
+     }
+    },
+    {
+     "to": "v-tama/digimon/growlmon-orange",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/growlmon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/wargrowlmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/wargrowlmon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/gallantmon",
+     "when": {
+      "bondMin": 95,
+      "winsMin": 8,
+      "mistakesMax": 3
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/gallantmon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/chaosgallantmon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/blackgrowlmon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/blackwargrowlmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/blackwargrowlmon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/chaosgallantmon",
+     "when": {
+      "winsMin": 12
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/blackguilmon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/blackgrowlmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/growlmon-orange",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/wargrowlmon-orange",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/wargrowlmon-orange",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-85.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-86.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-87.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-88.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-89.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-90.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-91.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-13.png"
+    }
+   }
+  ]
+ }
+}

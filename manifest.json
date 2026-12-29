@@ -1,0 +1,39 @@
+{
+ "format": "vtam",
+ "formatVersion": 1,
+ "creator": "me",
+ "created": "2026-12-29",
+ "contains": {
+  "monsters": 380,
+  "trees": 19,
+  "skins": 5,
+  "languages": 0,
+  "backgrounds": 7,
+  "levelNames": true,
+  "progress": false
+ },
+ "order": {
+  "trees": [
+   "v-tama/lines/agumon",
+   "v-tama/lines/gabumon",
+   "v-tama/lines/biyomon",
+   "v-tama/lines/tentomon",
+   "v-tama/lines/palmon",
+   "v-tama/lines/gomamon",
+   "v-tama/lines/patamon",
+   "v-tama/lines/salamon",
+   "v-tama/lines/veemon",
+   "v-tama/lines/wormmon",
+   "v-tama/lines/hawkmon",
+   "v-tama/lines/armadillomon",
+   "v-tama/lines/guilmon",
+   "v-tama/lines/renamon",
+   "v-tama/lines/terriermon",
+   "v-tama/lines/hagurumon",
+   "v-tama/lines/ghostmon",
+   "v-tama/lines/keramon",
+   "v-tama/lines/armes"
+  ]
+ },
+ "needs": []
+}

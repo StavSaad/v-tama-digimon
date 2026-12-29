@@ -1,0 +1,222 @@
+{
+ "id": "v-tama/lines/renamon",
+ "name": "Renamon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/egg/kitsune",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/relemon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/relemon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/viximon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/viximon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/renamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/renamon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/youkomon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/kyubimon-silver",
+     "when": {
+      "winsMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/kyubimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/kyubimon-silver",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/taomon-silver",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/taomon-silver",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/kyubimon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/taomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/taomon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/sakuyamon",
+     "when": {
+      "trainingsMin": 8,
+      "bondMin": 95,
+      "mistakesMax": 3
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sakuyamon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/youkomon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/doumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/doumon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kuzuhamon",
+     "when": {
+      "trainingsMin": 10,
+      "time": "night"
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/kuzuhamon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-92.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-93.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-94.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-95.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-96.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-97.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-98.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-14.png"
+    }
+   }
+  ]
+ }
+}

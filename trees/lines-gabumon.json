@@ -1,0 +1,248 @@
+{
+ "id": "v-tama/lines/gabumon",
+ "name": "Gabumon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/digimon/punimon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/tsunomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tsunomon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/blackgabumon",
+     "when": {
+      "mistakesMin": 2
+     }
+    },
+    {
+     "to": "v-tama/digimon/psychemon",
+     "when": {
+      "trainingsMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/gabumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/gabumon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/garurumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/garurumon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/weregarurumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/weregarurumon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/metalgarurumon",
+     "when": {
+      "trainingsMin": 8,
+      "bondMin": 95,
+      "mistakesMax": 3
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/metalgarurumon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/egg/friendship",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/punimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/blackgabumon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/blackgarurumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/blackgarurumon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/shadowweregarurumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/shadowweregarurumon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/merukimon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 10
+      }
+     }
+    },
+    {
+     "to": "v-tama/digimon/blackmetalgarurumon",
+     "when": {
+      "winsMin": 10,
+      "bondMin": 80
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/blackmetalgarurumon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/psychemon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/gururumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/gururumon",
+   "level": "adult",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/merukimon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-8.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-9.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-10.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-11.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-12.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-13.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-14.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-2.png"
+    }
+   }
+  ]
+ }
+}

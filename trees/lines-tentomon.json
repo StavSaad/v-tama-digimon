@@ -1,0 +1,225 @@
+{
+ "id": "v-tama/lines/tentomon",
+ "name": "Tentomon Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/egg/knowledge",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/pabumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/pabumon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/motimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tentomon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kabuterimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/motimon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kokabuterimon",
+     "when": {
+      "trainingsMin": 2,
+      "winsMin": 2
+     }
+    },
+    {
+     "to": "v-tama/digimon/tentomon",
+     "when": {
+      "bondMin": 50
+     }
+    },
+    {
+     "to": "v-tama/digimon/kokuwamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/kabuterimon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/megakabuterimon-red",
+     "when": {
+      "bondMin": 95
+     }
+    },
+    {
+     "to": "v-tama/digimon/megakabuterimon-blue",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/megakabuterimon-red",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/herculeskabuterimon",
+     "when": {
+      "bondMin": 90,
+      "winsMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/herculeskabuterimon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/megakabuterimon-blue",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/kuwagamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/okuwamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/okuwamon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/kokuwamon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kuwagamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/kokabuterimon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kabuterimon",
+     "when": {}
+    }
+   ]
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-22.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-23.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-24.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-25.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-26.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-27.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-28.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-4.png"
+    }
+   }
+  ]
+ }
+}

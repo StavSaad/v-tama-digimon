@@ -1,0 +1,236 @@
+{
+ "id": "v-tama/lines/armes",
+ "name": "Legendary Arms Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/digimon/cotsucomon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kakkinmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/kakkinmon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/ludomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/ludomon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/tialudomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tialudomon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/raijiludomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/raijiludomon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/bryweludramon",
+     "when": {
+      "trainingsMin": 8,
+      "bondMin": 90
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/bryweludramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/durandamon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/duramon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/durandamon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/zubaeagermon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/duramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/zubamon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/zubaeagermon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sakuttomon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/zubamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sakumon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/sakuttomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/egg/armed",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/cotsucomon",
+     "when": {
+      "recent": [
+       {
+        "by": "trait",
+        "id": "v-tama/traits/attribute/data",
+        "lives": 1
+       }
+      ]
+     }
+    },
+    {
+     "to": "v-tama/digimon/sakumon",
+     "when": {}
+    }
+   ]
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/-127.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/-128.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/-129.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/-130.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/-131.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/-132.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/-133.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-19.png"
+    }
+   }
+  ]
+ }
+}
