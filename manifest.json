@@ -1,6 +1,8 @@
 {
  "format": "vtam",
  "formatVersion": 2,
+ "name": "Digimon Master Pack",
+ "description": "More than 400 Digimon in 23 evolution lines, from the Agumon and Gabumon lines to the D-Brigade and Legendary Arms. Raise them from egg to Mega and beyond, with their own evolution conditions, and visit seven backgrounds.",
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
