@@ -208,6 +208,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/geremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/piddomon",
      "when": {}
     }
@@ -228,6 +234,28 @@
   {
    "m": "v-tama/digimon/goldramon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/geremon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/etemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/etemon",
+   "level": "elder",
    "hours": null,
    "next": []
   }
