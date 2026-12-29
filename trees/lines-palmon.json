@@ -108,6 +108,15 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/garbagemon",
+     "when": {
+      "fuse": {
+       "by": "trait",
+       "id": "v-tama/traits/attribute/virus"
+      }
+     }
+    },
+    {
      "to": "v-tama/digimon/lillymon",
      "when": {}
     }
@@ -244,6 +253,15 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/garbagemon",
+     "when": {
+      "fuse": {
+       "by": "trait",
+       "id": "v-tama/traits/attribute/virus"
+      }
+     }
+    },
+    {
      "to": "v-tama/digimon/cherrymon",
      "when": {}
     }
@@ -300,13 +318,28 @@
    "m": "v-tama/digimon/vegiemon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/garbagemon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/redvegiemon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/garbagemon",
+     "when": {
+      "fuse": {
+       "by": "trait",
+       "id": "v-tama/traits/attribute/virus"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/lotosmon",
@@ -330,6 +363,15 @@
    "level": "adult",
    "hours": null,
    "next": [
+    {
+     "to": "v-tama/digimon/garbagemon",
+     "when": {
+      "fuse": {
+       "by": "trait",
+       "id": "v-tama/traits/attribute/virus"
+      }
+     }
+    },
     {
      "to": "v-tama/digimon/blossomon",
      "when": {}
@@ -362,6 +404,22 @@
    "level": "elder",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/garbagemon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/puppetmon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/cherrymon"
+      }
+     }
+    }
+   ]
   }
  ],
  "levels": {

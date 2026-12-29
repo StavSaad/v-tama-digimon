@@ -21763,19 +21763,19 @@
    "id": "v-tama/digimon/monzaemon",
    "name": "Monzaemon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "It looks like a stuffed bear, but someone may be inside, judging by the zip on its back. It surrounds enemies with hearts and makes them happy. Moves: Hearts Attack. More: https://digimon.net/reference_en/detail.php?directory_name=monzaemon",
    "stats": {
-    "power": 11,
-    "guard": 14,
-    "speed": 7
+    "power": 19,
+    "guard": 25,
+    "speed": 12
    },
    "traits": [
     "v-tama/traits/attribute/vaccine",
     "v-tama/traits/field/virus-busters",
     "v-tama/traits/field/metal-empire"
    ],
-   "usual": "adult",
+   "usual": "elder",
    "sprites": {
     "walk": [
      "sprites/digimon-monzaemon.png#0,106,173,106",

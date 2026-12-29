@@ -342,10 +342,38 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/numemon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/seadramon",
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/numemon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/monzaemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/monzaemon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
