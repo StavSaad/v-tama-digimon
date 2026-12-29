@@ -108,7 +108,16 @@
    "m": "v-tama/digimon/gallantmon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/gallantmon-cm",
+     "when": {
+      "bondMin": 95,
+      "winsMin": 12,
+      "mistakesMax": 3
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/chaosgallantmon",
@@ -181,6 +190,12 @@
   {
    "m": "v-tama/digimon/allomon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/gallantmon-cm",
+   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }
