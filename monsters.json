@@ -2283,7 +2283,7 @@
    "id": "v-tama/digimon/omnimon",
    "name": "Omnimon",
    "creator": "v-tama",
-   "version": 14,
+   "version": 15,
    "look": "A Royal Knight born when WarGreymon and MetalGarurumon fused through the wish of people who hoped for good. It carries a sword on one arm and a freezing cannon on the other, and suits any battle. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon",
    "stats": {
     "power": 37,
@@ -2302,6 +2302,9 @@
    "usual": "me/level/2i3izf",
    "animation": {
     "idle": {
+     "fps": 12
+    },
+    "walk": {
      "fps": 12
     }
    },
@@ -2323,6 +2326,20 @@
      "sprites/digimon-omnimon.png#182,0,91,116",
      "sprites/digimon-omnimon.png#91,0,91,116",
      "sprites/digimon-omnimon.png#91,0,91,116"
+    ],
+    "walk": [
+     "sprites/digimon-omnimon.png#0,116,137,124",
+     "sprites/digimon-omnimon.png#0,116,137,124",
+     "sprites/digimon-omnimon.png#137,116,137,124",
+     "sprites/digimon-omnimon.png#274,116,137,124",
+     "sprites/digimon-omnimon.png#411,116,137,124",
+     "sprites/digimon-omnimon.png#411,116,137,124",
+     "sprites/digimon-omnimon.png#548,116,137,124",
+     "sprites/digimon-omnimon.png#548,116,137,124",
+     "sprites/digimon-omnimon.png#685,116,137,124",
+     "sprites/digimon-omnimon.png#0,240,137,124",
+     "sprites/digimon-omnimon.png#137,240,137,124",
+     "sprites/digimon-omnimon.png#137,240,137,124"
     ]
    }
   },
