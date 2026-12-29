@@ -113,7 +113,17 @@
    "m": "v-tama/digimon/wargreymon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/omnimon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/metalgarurumon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/egg/brave",
@@ -365,6 +375,12 @@
   {
    "m": "v-tama/digimon/monzaemon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/omnimon",
+   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }

@@ -91,7 +91,17 @@
    "m": "v-tama/digimon/metalgarurumon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/omnimon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/wargreymon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/egg/friendship",
@@ -265,6 +275,12 @@
   {
    "m": "v-tama/digimon/monzaemon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/omnimon",
+   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }
