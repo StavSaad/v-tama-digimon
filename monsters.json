@@ -9006,6 +9006,31 @@
    }
   },
   {
+   "id": "v-tama/digimon/gallantmon-cm",
+   "name": "Gallantmon: Crimson Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Gallantmon's hidden form, with all of its power let loose at once. The armour glows red from the heat, so it cannot last long, and wings of pure energy stream from its back. Its sword and lance are made of light. Moves: Invincible Sword, Quo Vadis. More: https://digimon.net/reference_en/detail.php?directory_name=dukemoncrimsonmode",
+   "stats": {
+    "power": 46,
+    "guard": 35,
+    "speed": 35
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "me/level/2i3izf",
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gallantmon-cm/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
    "id": "v-tama/digimon/gummymon",
    "name": "Gummymon",
    "creator": "v-tama",
