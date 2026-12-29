@@ -150,7 +150,14 @@
    "m": "v-tama/digimon/machineramon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/chaosdramon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/espimon",
@@ -195,7 +202,12 @@
    "m": "v-tama/digimon/tankdramon",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/darkdramon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/clockmon",
@@ -231,6 +243,18 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/chaosdramon",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/darkdramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
@@ -243,7 +267,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-106.png"
+     "file": "sprites/levels/egg-16.png"
     }
    },
    {
@@ -252,7 +276,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-107.png"
+     "file": "sprites/levels/hatchling-16.png"
     }
    },
    {
@@ -261,7 +285,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-108.png"
+     "file": "sprites/levels/toddler-16.png"
     }
    },
    {
@@ -270,7 +294,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-109.png"
+     "file": "sprites/levels/youngster-16.png"
     }
    },
    {
@@ -279,7 +303,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-110.png"
+     "file": "sprites/levels/adult-16.png"
     }
    },
    {
@@ -288,7 +312,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-111.png"
+     "file": "sprites/levels/elder-16.png"
     }
    },
    {
@@ -297,7 +321,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-112.png"
+     "file": "sprites/levels/legend-16.png"
     }
    },
    {

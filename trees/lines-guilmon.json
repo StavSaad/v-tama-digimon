@@ -49,6 +49,18 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/allomon",
+     "when": {
+      "recent": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/metalgreymon",
+        "lives": 3
+       }
+      ]
+     }
+    },
+    {
      "to": "v-tama/digimon/growlmon",
      "when": {
       "bondMin": 85
@@ -82,6 +94,12 @@
       "bondMin": 95,
       "winsMin": 8,
       "mistakesMax": 3
+     }
+    },
+    {
+     "to": "v-tama/digimon/megidramon",
+     "when": {
+      "mistakesMin": 5
      }
     }
    ]
@@ -119,6 +137,10 @@
      "when": {
       "winsMin": 12
      }
+    },
+    {
+     "to": "v-tama/digimon/megidramon",
+     "when": {}
     }
    ]
   },
@@ -149,6 +171,18 @@
    "level": "elder",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/megidramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/allomon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
@@ -161,7 +195,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-85.png"
+     "file": "sprites/levels/egg-13.png"
     }
    },
    {
@@ -170,7 +204,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-86.png"
+     "file": "sprites/levels/hatchling-13.png"
     }
    },
    {
@@ -179,7 +213,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-87.png"
+     "file": "sprites/levels/toddler-13.png"
     }
    },
    {
@@ -188,7 +222,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-88.png"
+     "file": "sprites/levels/youngster-13.png"
     }
    },
    {
@@ -197,7 +231,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-89.png"
+     "file": "sprites/levels/adult-13.png"
     }
    },
    {
@@ -206,7 +240,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-90.png"
+     "file": "sprites/levels/elder-13.png"
     }
    },
    {
@@ -215,7 +249,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-91.png"
+     "file": "sprites/levels/legend-13.png"
     }
    },
    {

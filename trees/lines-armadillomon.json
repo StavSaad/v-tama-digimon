@@ -79,6 +79,12 @@
        "id": "v-tama/digimon/angemon"
       }
      }
+    },
+    {
+     "to": "v-tama/digimon/brachiomon",
+     "when": {
+      "trainingsMin": 6
+     }
     }
    ]
   },
@@ -100,6 +106,12 @@
    "level": "legend",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/brachiomon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
@@ -112,7 +124,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-78.png"
+     "file": "sprites/levels/egg-12.png"
     }
    },
    {
@@ -121,7 +133,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-79.png"
+     "file": "sprites/levels/hatchling-12.png"
     }
    },
    {
@@ -130,7 +142,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-80.png"
+     "file": "sprites/levels/toddler-12.png"
     }
    },
    {
@@ -139,7 +151,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-81.png"
+     "file": "sprites/levels/youngster-12.png"
     }
    },
    {
@@ -148,7 +160,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-82.png"
+     "file": "sprites/levels/adult-12.png"
     }
    },
    {
@@ -157,7 +169,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-83.png"
+     "file": "sprites/levels/elder-12.png"
     }
    },
    {
@@ -166,7 +178,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-84.png"
+     "file": "sprites/levels/legend-12.png"
     }
    },
    {

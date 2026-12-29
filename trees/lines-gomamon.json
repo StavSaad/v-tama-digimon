@@ -71,6 +71,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/betamon",
+     "when": {
+      "trainingsMin": 3
+     }
+    },
+    {
      "to": "v-tama/digimon/gomamon",
      "when": {}
     }
@@ -108,6 +114,12 @@
      "when": {
       "bondMin": 85,
       "winsMin": 8
+     }
+    },
+    {
+     "to": "v-tama/digimon/plesiomon",
+     "when": {
+      "trainingsMin": 8
      }
     }
    ]
@@ -192,6 +204,21 @@
    "level": "elder",
    "hours": null,
    "next": [
+    {
+     "to": "v-tama/digimon/neptunemon",
+     "when": {
+      "winsMin": 8
+     }
+    },
+    {
+     "to": "v-tama/digimon/gigaseadramon",
+     "when": {
+      "rate": {
+       "min": 60,
+       "games": 10
+      }
+     }
+    },
     {
      "to": "v-tama/digimon/metalseadramon",
      "when": {
@@ -290,6 +317,35 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/gigaseadramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/plesiomon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/neptunemon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/betamon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/seadramon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {
@@ -302,7 +358,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-36.png"
+     "file": "sprites/levels/egg-6.png"
     }
    },
    {
@@ -311,7 +367,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-37.png"
+     "file": "sprites/levels/hatchling-6.png"
     }
    },
    {
@@ -320,7 +376,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-38.png"
+     "file": "sprites/levels/toddler-6.png"
     }
    },
    {
@@ -329,7 +385,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-39.png"
+     "file": "sprites/levels/youngster-6.png"
     }
    },
    {
@@ -338,7 +394,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-40.png"
+     "file": "sprites/levels/adult-6.png"
     }
    },
    {
@@ -347,7 +403,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-41.png"
+     "file": "sprites/levels/elder-6.png"
     }
    },
    {
@@ -356,7 +412,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-42.png"
+     "file": "sprites/levels/legend-6.png"
     }
    },
    {

@@ -1,12 +1,12 @@
 {
  "format": "vtam",
- "formatVersion": 1,
+ "formatVersion": 2,
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
-  "monsters": 380,
-  "trees": 19,
-  "skins": 5,
+  "monsters": 467,
+  "trees": 23,
+  "skins": 0,
   "languages": 0,
   "backgrounds": 7,
   "levelNames": true,
@@ -32,7 +32,11 @@
    "v-tama/lines/hagurumon",
    "v-tama/lines/ghostmon",
    "v-tama/lines/keramon",
-   "v-tama/lines/armes"
+   "v-tama/lines/armes",
+   "v-tama/lines/falcomon",
+   "v-tama/line/starry",
+   "v-tama/line/d-brigade",
+   "v-tama/line/leomon"
   ]
  },
  "needs": []

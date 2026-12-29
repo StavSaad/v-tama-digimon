@@ -111,6 +111,18 @@
      }
     },
     {
+     "to": "v-tama/digimon/goldramon",
+     "when": {
+      "recent": [
+       {
+        "by": "trait",
+        "id": "v-tama/traits/field/dragons-roar",
+        "lives": 3
+       }
+      ]
+     }
+    },
+    {
      "to": "v-tama/digimon/seraphimon",
      "when": {
       "trainingsMin": 6,
@@ -212,6 +224,12 @@
    "level": "adult",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/goldramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
@@ -224,7 +242,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-43.png"
+     "file": "sprites/levels/egg-7.png"
     }
    },
    {
@@ -233,7 +251,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-44.png"
+     "file": "sprites/levels/hatchling-7.png"
     }
    },
    {
@@ -242,7 +260,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-45.png"
+     "file": "sprites/levels/toddler-7.png"
     }
    },
    {
@@ -251,7 +269,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-46.png"
+     "file": "sprites/levels/youngster-7.png"
     }
    },
    {
@@ -260,7 +278,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-47.png"
+     "file": "sprites/levels/adult-7.png"
     }
    },
    {
@@ -269,7 +287,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-48.png"
+     "file": "sprites/levels/elder-7.png"
     }
    },
    {
@@ -278,7 +296,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-49.png"
+     "file": "sprites/levels/legend-7.png"
     }
    },
    {

@@ -43,6 +43,15 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/dokunemon",
+     "when": {
+      "memory": {
+       "id": "ember-canyon",
+       "count": 1
+      }
+     }
+    },
+    {
      "to": "v-tama/digimon/kokabuterimon",
      "when": {
       "trainingsMin": 2,
@@ -142,6 +151,28 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/dokunemon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/sandyanmamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sandyanmamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/okuwamon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {
@@ -154,7 +185,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-22.png"
+     "file": "sprites/levels/egg-4.png"
     }
    },
    {
@@ -163,7 +194,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-23.png"
+     "file": "sprites/levels/hatchling-4.png"
     }
    },
    {
@@ -172,7 +203,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-24.png"
+     "file": "sprites/levels/toddler-4.png"
     }
    },
    {
@@ -181,7 +212,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-25.png"
+     "file": "sprites/levels/youngster-4.png"
     }
    },
    {
@@ -190,7 +221,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-26.png"
+     "file": "sprites/levels/adult-4.png"
     }
    },
    {
@@ -199,7 +230,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-27.png"
+     "file": "sprites/levels/elder-4.png"
     }
    },
    {
@@ -208,7 +239,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-28.png"
+     "file": "sprites/levels/legend-4.png"
     }
    },
    {

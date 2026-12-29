@@ -32,6 +32,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/kunemon",
+     "when": {
+      "mistakesMin": 2
+     }
+    },
+    {
      "to": "v-tama/digimon/wormmon",
      "when": {}
     }
@@ -43,15 +49,21 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/roachmon",
+     "to": "v-tama/digimon/shadramon",
      "when": {
-      "mistakesMin": 5
+      "recent": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/metalgreymon",
+        "lives": 3
+       }
+      ]
      }
     },
     {
-     "to": "v-tama/digimon/flymon",
+     "to": "v-tama/digimon/roachmon",
      "when": {
-      "mistakesMin": 3
+      "mistakesMin": 5
      }
     },
     {
@@ -163,7 +175,21 @@
    "m": "v-tama/digimon/imperialdramon-fm",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/imperialdramon-pm",
+     "when": {
+      "farm": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/omnimon",
+        "count": 1,
+        "farm": ""
+       }
+      ]
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/hudiemon",
@@ -182,6 +208,64 @@
    "level": "adult",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/imperialdramon-pm",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/kunemon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/flymon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/snimon",
+     "when": {
+      "winsMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/yanmamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/shadramon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/snimon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/scorpiomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/yanmamon",
+   "level": "adult",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/scorpiomon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
@@ -194,7 +278,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-64.png"
+     "file": "sprites/levels/egg-10.png"
     }
    },
    {
@@ -203,7 +287,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-65.png"
+     "file": "sprites/levels/hatchling-10.png"
     }
    },
    {
@@ -212,7 +296,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-66.png"
+     "file": "sprites/levels/toddler-10.png"
     }
    },
    {
@@ -221,7 +305,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-67.png"
+     "file": "sprites/levels/youngster-10.png"
     }
    },
    {
@@ -230,7 +314,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-68.png"
+     "file": "sprites/levels/adult-10.png"
     }
    },
    {
@@ -239,7 +323,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-69.png"
+     "file": "sprites/levels/elder-10.png"
     }
    },
    {
@@ -248,7 +332,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-70.png"
+     "file": "sprites/levels/legend-10.png"
     }
    },
    {

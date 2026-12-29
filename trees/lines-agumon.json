@@ -66,6 +66,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/greymon-xw-orange",
+     "when": {
+      "winsMin": 5
+     }
+    },
+    {
      "to": "v-tama/digimon/tyrannomon",
      "when": {}
     }
@@ -124,7 +130,12 @@
    "m": "v-tama/digimon/tyrannomon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/metaltyrannomon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/tuskmon",
@@ -150,6 +161,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/greymon-xw",
+     "when": {
+      "winsMin": 5
+     }
+    },
+    {
      "to": "v-tama/digimon/darktyrannomon",
      "when": {}
     }
@@ -172,13 +189,17 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/blackwargreymon",
+     "to": "v-tama/digimon/gaiomon",
      "when": {
       "rate": {
        "min": 70,
        "games": 10
       }
      }
+    },
+    {
+     "to": "v-tama/digimon/blackwargreymon",
+     "when": {}
     }
    ]
   },
@@ -186,7 +207,12 @@
    "m": "v-tama/digimon/darktyrannomon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/metaltyrannomon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/snowagumon",
@@ -214,7 +240,12 @@
    "m": "v-tama/digimon/triceramon",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/spinomon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/vermilimon",
@@ -224,6 +255,87 @@
   },
   {
    "m": "v-tama/digimon/geogreymon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/rizegreymon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/rizegreymon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/shinegreymon",
+     "when": {
+      "bondMin": 95,
+      "mistakesMax": 3,
+      "winsMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/shinegreymon",
+   "level": "legend",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/shinegreymon-bm",
+     "when": {
+      "bondMin": 100
+     }
+    },
+    {
+     "to": "v-tama/digimon/shinegreymon-rm",
+     "when": {
+      "mistakesMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/shinegreymon-bm",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/shinegreymon-rm",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/gaiomon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/metaltyrannomon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/spinomon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/greymon-xw",
+   "level": "adult",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/greymon-xw-orange",
    "level": "adult",
    "hours": null,
    "next": []
@@ -239,7 +351,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/.png"
+     "file": "sprites/levels/egg.png"
     }
    },
    {
@@ -248,7 +360,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-2.png"
+     "file": "sprites/levels/hatchling.png"
     }
    },
    {
@@ -257,7 +369,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-3.png"
+     "file": "sprites/levels/toddler.png"
     }
    },
    {
@@ -266,7 +378,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-4.png"
+     "file": "sprites/levels/youngster.png"
     }
    },
    {
@@ -275,7 +387,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-5.png"
+     "file": "sprites/levels/adult.png"
     }
    },
    {
@@ -284,7 +396,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-6.png"
+     "file": "sprites/levels/elder.png"
     }
    },
    {
@@ -293,7 +405,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-7.png"
+     "file": "sprites/levels/legend.png"
     }
    },
    {

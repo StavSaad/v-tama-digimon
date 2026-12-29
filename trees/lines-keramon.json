@@ -116,7 +116,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-120.png"
+     "file": "sprites/levels/egg-18.png"
     }
    },
    {
@@ -125,7 +125,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-121.png"
+     "file": "sprites/levels/hatchling-18.png"
     }
    },
    {
@@ -134,7 +134,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-122.png"
+     "file": "sprites/levels/toddler-18.png"
     }
    },
    {
@@ -143,7 +143,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-123.png"
+     "file": "sprites/levels/youngster-18.png"
     }
    },
    {
@@ -152,7 +152,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-124.png"
+     "file": "sprites/levels/adult-18.png"
     }
    },
    {
@@ -161,7 +161,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-125.png"
+     "file": "sprites/levels/elder-18.png"
     }
    },
    {
@@ -170,7 +170,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-126.png"
+     "file": "sprites/levels/legend-18.png"
     }
    },
    {

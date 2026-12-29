@@ -55,6 +55,24 @@
      }
     },
     {
+     "to": "v-tama/digimon/shurimon",
+     "when": {
+      "recent": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/lillymon",
+        "lives": 3
+       }
+      ]
+     }
+    },
+    {
+     "to": "v-tama/digimon/kokatorimon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/aquilamon",
      "when": {}
     }
@@ -116,13 +134,43 @@
    "m": "v-tama/digimon/parrotmon",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/gryphonmon",
+     "when": {
+      "winsMin": 8
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/hippogryphonmon",
    "level": "elder",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/shurimon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/gryphonmon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/kokatorimon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/parrotmon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {
@@ -135,7 +183,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-71.png"
+     "file": "sprites/levels/egg-11.png"
     }
    },
    {
@@ -144,7 +192,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-72.png"
+     "file": "sprites/levels/hatchling-11.png"
     }
    },
    {
@@ -153,7 +201,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-73.png"
+     "file": "sprites/levels/toddler-11.png"
     }
    },
    {
@@ -162,7 +210,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-74.png"
+     "file": "sprites/levels/youngster-11.png"
     }
    },
    {
@@ -171,7 +219,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-75.png"
+     "file": "sprites/levels/adult-11.png"
     }
    },
    {
@@ -180,7 +228,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-76.png"
+     "file": "sprites/levels/elder-11.png"
     }
    },
    {
@@ -189,7 +237,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-77.png"
+     "file": "sprites/levels/legend-11.png"
     }
    },
    {

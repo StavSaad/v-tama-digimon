@@ -32,6 +32,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/monodramon",
+     "when": {
+      "winsMin": 3
+     }
+    },
+    {
      "to": "v-tama/digimon/veemon",
      "when": {}
     }
@@ -70,6 +76,12 @@
      "to": "v-tama/digimon/exveemon-black",
      "when": {
       "mistakesMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/veedramon",
+     "when": {
+      "trainingsMin": 6
      }
     },
     {
@@ -171,13 +183,91 @@
    "m": "v-tama/digimon/imperialdramon-fm",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/imperialdramon-pm",
+     "when": {
+      "farm": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/omnimon",
+        "count": 1,
+        "farm": ""
+       }
+      ]
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/magnamon",
    "level": "elder",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/imperialdramon-pm",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/veedramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/aeroveedramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/aeroveedramon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/monodramon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/raptordramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/cyberdramon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/justimon",
+     "when": {
+      "bondMin": 95
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/justimon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/raptordramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/cyberdramon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {
@@ -190,7 +280,7 @@
     "hours": 0.017,
     "color": "#b98a4a",
     "icon": {
-     "file": "sprites/levels/-57.png"
+     "file": "sprites/levels/egg-9.png"
     }
    },
    {
@@ -199,7 +289,7 @@
     "hours": 1,
     "color": "#d9743f",
     "icon": {
-     "file": "sprites/levels/-58.png"
+     "file": "sprites/levels/hatchling-9.png"
     }
    },
    {
@@ -208,7 +298,7 @@
     "hours": 24,
     "color": "#3f8a3a",
     "icon": {
-     "file": "sprites/levels/-59.png"
+     "file": "sprites/levels/toddler-9.png"
     }
    },
    {
@@ -217,7 +307,7 @@
     "hours": 48,
     "color": "#1f7fb5",
     "icon": {
-     "file": "sprites/levels/-60.png"
+     "file": "sprites/levels/youngster-9.png"
     }
    },
    {
@@ -226,7 +316,7 @@
     "hours": 72,
     "color": "#7a4fb0",
     "icon": {
-     "file": "sprites/levels/-61.png"
+     "file": "sprites/levels/adult-9.png"
     }
    },
    {
@@ -235,7 +325,7 @@
     "hours": 72,
     "color": "#c23b3b",
     "icon": {
-     "file": "sprites/levels/-62.png"
+     "file": "sprites/levels/elder-9.png"
     }
    },
    {
@@ -244,7 +334,7 @@
     "hours": 72,
     "color": "#c79a12",
     "icon": {
-     "file": "sprites/levels/-63.png"
+     "file": "sprites/levels/legend-9.png"
     }
    },
    {
