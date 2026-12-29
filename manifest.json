@@ -3,6 +3,7 @@
  "formatVersion": 2,
  "name": "Digimon Master Pack",
  "description": "A big collection of classic Digimon to hatch, raise and evolve. Grow your favourite partners from tiny babies into mighty Megas, and discover the many different paths they can take along the way.",
+ "icon": "icon.png",
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
