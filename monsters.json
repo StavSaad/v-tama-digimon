@@ -29995,7 +29995,7 @@
    "id": "v-tama/digimon/ophanimon",
    "name": "Ophanimon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "The highest of the female angels and, with Seraphimon and Cherubimon, a protector of the Digital World's core. She stands for mercy and love, as a mother to everyone. Moves: EDEN's Javelin, Sefirot Crystal. More: https://digimon.net/reference_en/detail.php?directory_name=ofanimon",
    "stats": {
     "power": 25,
@@ -30010,19 +30010,114 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-ophanimon.png#0,0,76,99",
-     "sprites/digimon-ophanimon.png#76,0,76,99",
-     "sprites/digimon-ophanimon.png#152,0,76,99",
-     "sprites/digimon-ophanimon.png#228,0,76,99",
-     "sprites/digimon-ophanimon.png#304,0,76,99",
-     "sprites/digimon-ophanimon.png#228,0,76,99",
-     "sprites/digimon-ophanimon.png#152,0,76,99",
-     "sprites/digimon-ophanimon.png#76,0,76,99"
+     "sprites/digimon-ophanimon.png#0,0,406,145",
+     "sprites/digimon-ophanimon.png#406,0,406,145",
+     "sprites/digimon-ophanimon.png#812,0,406,145",
+     "sprites/digimon-ophanimon.png#1218,0,406,145",
+     "sprites/digimon-ophanimon.png#1218,0,406,145",
+     "sprites/digimon-ophanimon.png#1624,0,406,145",
+     "sprites/digimon-ophanimon.png#2030,0,406,145",
+     "sprites/digimon-ophanimon.png#2436,0,406,145",
+     "sprites/digimon-ophanimon.png#2842,0,406,145",
+     "sprites/digimon-ophanimon.png#0,145,406,145",
+     "sprites/digimon-ophanimon.png#406,145,406,145",
+     "sprites/digimon-ophanimon.png#812,145,406,145",
+     "sprites/digimon-ophanimon.png#1218,145,406,145",
+     "sprites/digimon-ophanimon.png#1624,145,406,145",
+     "sprites/digimon-ophanimon.png#2030,145,406,145",
+     "sprites/digimon-ophanimon.png#2436,145,406,145"
+    ],
+    "walk": [
+     "sprites/digimon-ophanimon.png#2842,145,406,145",
+     "sprites/digimon-ophanimon.png#0,290,406,145",
+     "sprites/digimon-ophanimon.png#406,290,406,145",
+     "sprites/digimon-ophanimon.png#812,290,406,145",
+     "sprites/digimon-ophanimon.png#1218,290,406,145",
+     "sprites/digimon-ophanimon.png#1624,290,406,145",
+     "sprites/digimon-ophanimon.png#2030,290,406,145",
+     "sprites/digimon-ophanimon.png#2436,290,406,145",
+     "sprites/digimon-ophanimon.png#2842,290,406,145",
+     "sprites/digimon-ophanimon.png#0,435,406,145",
+     "sprites/digimon-ophanimon.png#406,435,406,145",
+     "sprites/digimon-ophanimon.png#812,435,406,145"
+    ],
+    "attack": [
+     "sprites/digimon-ophanimon.png#0,0,406,145",
+     "sprites/digimon-ophanimon.png#1218,435,406,145",
+     "sprites/digimon-ophanimon.png#1624,435,406,145",
+     "sprites/digimon-ophanimon.png#2030,435,406,145",
+     "sprites/digimon-ophanimon.png#2436,435,406,145",
+     "sprites/digimon-ophanimon.png#2842,435,406,145",
+     "sprites/digimon-ophanimon.png#0,580,406,145",
+     "sprites/digimon-ophanimon.png#406,580,406,145",
+     "sprites/digimon-ophanimon.png#812,580,406,145",
+     "sprites/digimon-ophanimon.png#1218,580,406,145",
+     "sprites/digimon-ophanimon.png#1624,580,406,145",
+     "sprites/digimon-ophanimon.png#2030,580,406,145",
+     "sprites/digimon-ophanimon.png#2436,580,406,145",
+     "sprites/digimon-ophanimon.png#2842,580,406,145",
+     "sprites/digimon-ophanimon.png#0,725,406,145",
+     "sprites/digimon-ophanimon.png#0,0,406,145"
+    ],
+    "defeat": [
+     "sprites/digimon-ophanimon.png#406,725,406,145",
+     "sprites/digimon-ophanimon.png#812,725,406,145",
+     "sprites/digimon-ophanimon.png#1218,725,406,145",
+     "sprites/digimon-ophanimon.png#1624,725,406,145",
+     "sprites/digimon-ophanimon.png#2030,725,406,145",
+     "sprites/digimon-ophanimon.png#2436,725,406,145",
+     "sprites/digimon-ophanimon.png#2842,725,406,145",
+     "sprites/digimon-ophanimon.png#0,870,406,145",
+     "sprites/digimon-ophanimon.png#406,870,406,145",
+     "sprites/digimon-ophanimon.png#406,870,406,145",
+     "sprites/digimon-ophanimon.png#812,870,406,145",
+     "sprites/digimon-ophanimon.png#1218,870,406,145",
+     "sprites/digimon-ophanimon.png#1624,870,406,145",
+     "sprites/digimon-ophanimon.png#1624,870,406,145",
+     "sprites/digimon-ophanimon.png#1624,870,406,145",
+     "sprites/digimon-ophanimon.png#1624,870,406,145",
+     "sprites/digimon-ophanimon.png#2030,870,406,145",
+     "sprites/digimon-ophanimon.png#2436,870,406,145",
+     "sprites/digimon-ophanimon.png#2842,870,406,145",
+     "sprites/digimon-ophanimon.png#0,1015,406,145",
+     "sprites/digimon-ophanimon.png#406,1015,406,145"
     ]
    }
   },
