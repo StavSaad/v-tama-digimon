@@ -9072,7 +9072,7 @@
    "id": "v-tama/digimon/gallantmon",
    "name": "Gallantmon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A Royal Knight with a holy lance and shield, loyal and chivalrous. It protects the Network even though it is a Virus, so there is always a small risk that it turns. Moves: Lightning Joust, Shield of the Just. More: https://digimon.net/reference_en/detail.php?directory_name=dukemon",
    "stats": {
     "power": 32,
@@ -12701,7 +12701,7 @@
    "id": "v-tama/digimon/chaosgallantmon",
    "name": "ChaosGallantmon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "Gallantmon taken over by its Virus nature, now bent only on destruction. It is the knight's mirror image, with black armour, a demonic lance and a cursed shield. Moves: Demonic Disaster, Judecca Prison. More: https://digimon.net/reference_en/detail.php?directory_name=chaosdukemon",
    "stats": {
     "power": 36,
