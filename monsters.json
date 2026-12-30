@@ -33187,7 +33187,7 @@
    "id": "v-tama/digimon/greymon-xw",
    "name": "Greymon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The blue Greymon of the Xros Wars series, bred for attack. It is ruthless and doesn't stop until its opponent is finished. Up close it is almost impossible to beat. Moves: Mega Flame, Atomic Tail, Horn Strike. More: https://digimon.net/reference_en/detail.php?directory_name=greymon",
    "stats": {
     "power": 13,
@@ -33201,19 +33201,24 @@
    "usual": "adult",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-greymon-xw.png#0,0,65,80",
-     "sprites/digimon-greymon-xw.png#65,0,65,80",
-     "sprites/digimon-greymon-xw.png#130,0,65,80",
-     "sprites/digimon-greymon-xw.png#195,0,65,80",
-     "sprites/digimon-greymon-xw.png#260,0,65,80",
-     "sprites/digimon-greymon-xw.png#195,0,65,80",
-     "sprites/digimon-greymon-xw.png#130,0,65,80",
-     "sprites/digimon-greymon-xw.png#65,0,65,80"
+     "sprites/digimon-greymon-xw.png#0,0,71,80",
+     "sprites/digimon-greymon-xw.png#0,0,71,80",
+     "sprites/digimon-greymon-xw.png#0,0,71,80",
+     "sprites/digimon-greymon-xw.png#71,0,71,80",
+     "sprites/digimon-greymon-xw.png#142,0,71,80",
+     "sprites/digimon-greymon-xw.png#213,0,71,80",
+     "sprites/digimon-greymon-xw.png#0,80,71,80",
+     "sprites/digimon-greymon-xw.png#71,80,71,80",
+     "sprites/digimon-greymon-xw.png#142,80,71,80",
+     "sprites/digimon-greymon-xw.png#213,80,71,80",
+     "sprites/digimon-greymon-xw.png#0,160,71,80",
+     "sprites/digimon-greymon-xw.png#71,160,71,80",
+     "sprites/digimon-greymon-xw.png#71,160,71,80"
     ]
    }
   },
@@ -33221,7 +33226,7 @@
    "id": "v-tama/digimon/greymon-xw-orange",
    "name": "Greymon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "An orange version of the Greymon from the Xros Wars series. Like the blue one, it fights with flame, tail and horns, and shows no mercy, not even to its own kind. Moves: Mega Flame, Atomic Tail, Horn Strike. More: https://digimon.net/reference_en/detail.php?directory_name=greymon",
    "stats": {
     "power": 13,
@@ -33235,19 +33240,24 @@
    "usual": "adult",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-greymon-xw-orange.png#0,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#65,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#130,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#195,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#260,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#195,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#130,0,65,80",
-     "sprites/digimon-greymon-xw-orange.png#65,0,65,80"
+     "sprites/digimon-greymon-xw-orange.png#0,0,71,80",
+     "sprites/digimon-greymon-xw-orange.png#0,0,71,80",
+     "sprites/digimon-greymon-xw-orange.png#0,0,71,80",
+     "sprites/digimon-greymon-xw-orange.png#71,0,71,80",
+     "sprites/digimon-greymon-xw-orange.png#142,0,71,80",
+     "sprites/digimon-greymon-xw-orange.png#213,0,71,80",
+     "sprites/digimon-greymon-xw-orange.png#0,80,71,80",
+     "sprites/digimon-greymon-xw-orange.png#71,80,71,80",
+     "sprites/digimon-greymon-xw-orange.png#142,80,71,80",
+     "sprites/digimon-greymon-xw-orange.png#213,80,71,80",
+     "sprites/digimon-greymon-xw-orange.png#0,160,71,80",
+     "sprites/digimon-greymon-xw-orange.png#71,160,71,80",
+     "sprites/digimon-greymon-xw-orange.png#71,160,71,80"
     ]
    }
   },
