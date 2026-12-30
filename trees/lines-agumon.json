@@ -106,13 +106,6 @@
       "winsMin": 8,
       "mistakesMax": 3
      }
-    },
-    {
-     "to": "v-tama/digimon/victorygreymon",
-     "when": {
-      "trainingsMin": 8,
-      "winsMin": 5
-     }
     }
    ]
   },
@@ -131,12 +124,6 @@
      }
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/victorygreymon",
-   "level": "legend",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/egg/brave",
@@ -227,15 +214,6 @@
    "level": "elder",
    "hours": null,
    "next": [
-    {
-     "to": "v-tama/digimon/gaiomon",
-     "when": {
-      "rate": {
-       "min": 70,
-       "games": 10
-      }
-     }
-    },
     {
      "to": "v-tama/digimon/blackwargreymon",
      "when": {}
@@ -346,12 +324,6 @@
   {
    "m": "v-tama/digimon/shinegreymon-rm",
    "level": "me/level/2i3izf",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/gaiomon",
-   "level": "legend",
    "hours": null,
    "next": []
   },
