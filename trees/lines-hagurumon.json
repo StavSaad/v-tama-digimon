@@ -254,6 +254,22 @@
    "m": "v-tama/digimon/darkdramon",
    "level": "legend",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/chaosmon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/bancholeomon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/chaosmon",
+   "level": "me/level/2i3izf",
+   "hours": null,
    "next": []
   }
  ],
