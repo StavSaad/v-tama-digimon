@@ -359,18 +359,8 @@
        "id": "v-tama/traits/attribute/virus"
       }
      }
-    },
-    {
-     "to": "v-tama/digimon/blossomon",
-     "when": {}
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/blossomon",
-   "level": "elder",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/digimon/garbagemon",
