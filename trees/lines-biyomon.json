@@ -96,30 +96,6 @@
    "m": "v-tama/digimon/saberdramon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/karatenmon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/karatenmon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/varodurumon",
-     "when": {
-      "winsMin": 8
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/varodurumon",
-   "level": "legend",
-   "hours": null,
    "next": []
   },
   {

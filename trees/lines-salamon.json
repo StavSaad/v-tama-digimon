@@ -64,12 +64,7 @@
    "m": "v-tama/digimon/mikemon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/bastemon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/gatomon",
@@ -93,18 +88,6 @@
        {
         "by": "monster",
         "id": "v-tama/digimon/angewomon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
-     "to": "v-tama/digimon/tylomon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/zudomon",
         "lives": 3
        }
       ]
@@ -179,12 +162,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/lilithmon",
-     "when": {
-      "mistakesMin": 5
-     }
-    },
-    {
      "to": "v-tama/digimon/beelstarmon",
      "when": {
       "rate": {
@@ -220,45 +197,6 @@
   },
   {
    "m": "v-tama/digimon/ophanimon",
-   "level": "legend",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/ophanimon-fm",
-     "when": {
-      "mistakesMin": 10
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/ophanimon-fm",
-   "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/tylomon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/bastemon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/lilithmon",
-     "when": {
-      "time": "night",
-      "winsMin": 8
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/lilithmon",
    "level": "legend",
    "hours": null,
    "next": []
