@@ -29986,7 +29986,7 @@
    "id": "v-tama/digimon/turuiemon",
    "name": "Turuiemon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A rabbit martial artist from the Chinese mountains who hunts the viruses that spread by e-mail. It has great talent but still much to learn, and fights with iron claws and high leaps in a style of its own. Moves: Gauntlet Claw. More: https://digimon.net/reference_en/detail.php?directory_name=turuiemon",
    "stats": {
     "power": 11,
@@ -30001,6 +30001,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -30037,6 +30066,55 @@
      "sprites/digimon-turuiemon.png#546,0,91,91",
      "sprites/digimon-turuiemon.png#637,0,91,91",
      "sprites/digimon-turuiemon.png#637,0,91,91"
+    ],
+    "walk": [
+     "sprites/digimon-turuiemon.png#0,182,97,91",
+     "sprites/digimon-turuiemon.png#97,182,97,91",
+     "sprites/digimon-turuiemon.png#194,182,97,91",
+     "sprites/digimon-turuiemon.png#291,182,97,91",
+     "sprites/digimon-turuiemon.png#388,182,97,91",
+     "sprites/digimon-turuiemon.png#485,182,97,91",
+     "sprites/digimon-turuiemon.png#582,182,97,91",
+     "sprites/digimon-turuiemon.png#679,182,97,91"
+    ],
+    "attack": [
+     "sprites/digimon-turuiemon.png#0,273,221,154",
+     "sprites/digimon-turuiemon.png#221,273,221,154",
+     "sprites/digimon-turuiemon.png#442,273,221,154",
+     "sprites/digimon-turuiemon.png#663,273,221,154",
+     "sprites/digimon-turuiemon.png#0,427,221,154",
+     "sprites/digimon-turuiemon.png#221,427,221,154",
+     "sprites/digimon-turuiemon.png#442,427,221,154",
+     "sprites/digimon-turuiemon.png#663,427,221,154",
+     "sprites/digimon-turuiemon.png#0,581,221,154",
+     "sprites/digimon-turuiemon.png#221,581,221,154",
+     "sprites/digimon-turuiemon.png#442,581,221,154",
+     "sprites/digimon-turuiemon.png#663,581,221,154",
+     "sprites/digimon-turuiemon.png#0,735,221,154",
+     "sprites/digimon-turuiemon.png#221,735,221,154",
+     "sprites/digimon-turuiemon.png#442,735,221,154",
+     "sprites/digimon-turuiemon.png#663,735,221,154",
+     "sprites/digimon-turuiemon.png#0,273,221,154"
+    ],
+    "defeat": [
+     "sprites/digimon-turuiemon.png#0,889,249,91",
+     "sprites/digimon-turuiemon.png#249,889,249,91",
+     "sprites/digimon-turuiemon.png#498,889,249,91",
+     "sprites/digimon-turuiemon.png#0,980,249,91",
+     "sprites/digimon-turuiemon.png#249,980,249,91",
+     "sprites/digimon-turuiemon.png#498,980,249,91",
+     "sprites/digimon-turuiemon.png#0,1071,249,91",
+     "sprites/digimon-turuiemon.png#249,1071,249,91",
+     "sprites/digimon-turuiemon.png#249,1071,249,91",
+     "sprites/digimon-turuiemon.png#249,1071,249,91",
+     "sprites/digimon-turuiemon.png#249,1071,249,91",
+     "sprites/digimon-turuiemon.png#249,1071,249,91",
+     "sprites/digimon-turuiemon.png#249,1071,249,91",
+     "sprites/digimon-turuiemon.png#498,1071,249,91",
+     "sprites/digimon-turuiemon.png#0,1162,249,91",
+     "sprites/digimon-turuiemon.png#249,1162,249,91",
+     "sprites/digimon-turuiemon.png#498,1162,249,91",
+     "sprites/digimon-turuiemon.png#0,1253,249,91"
     ]
    }
   },
@@ -35326,7 +35404,7 @@
    "id": "v-tama/digimon/ketomon",
    "name": "Ketomon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A slime baby whose big eyes can tell whether another Digimon is good or brutal, so it warns its friends early. Cornered, it bursts into tears that sting like acid. Moves: Poppin' Tear. More: https://digimon.net/reference_en/detail.php?directory_name=ketomon",
    "stats": {
     "power": 1,
@@ -35341,6 +35419,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -35377,6 +35484,54 @@
      "sprites/digimon-ketomon.png#276,0,46,47",
      "sprites/digimon-ketomon.png#322,0,46,47",
      "sprites/digimon-ketomon.png#322,0,46,47"
+    ],
+    "walk": [
+     "sprites/digimon-ketomon.png#0,94,50,65",
+     "sprites/digimon-ketomon.png#50,94,50,65",
+     "sprites/digimon-ketomon.png#100,94,50,65",
+     "sprites/digimon-ketomon.png#150,94,50,65",
+     "sprites/digimon-ketomon.png#200,94,50,65",
+     "sprites/digimon-ketomon.png#250,94,50,65",
+     "sprites/digimon-ketomon.png#300,94,50,65",
+     "sprites/digimon-ketomon.png#350,94,50,65"
+    ],
+    "attack": [
+     "sprites/digimon-ketomon.png#0,159,200,47",
+     "sprites/digimon-ketomon.png#200,159,200,47",
+     "sprites/digimon-ketomon.png#400,159,200,47",
+     "sprites/digimon-ketomon.png#600,159,200,47",
+     "sprites/digimon-ketomon.png#0,206,200,47",
+     "sprites/digimon-ketomon.png#200,206,200,47",
+     "sprites/digimon-ketomon.png#400,206,200,47",
+     "sprites/digimon-ketomon.png#600,206,200,47",
+     "sprites/digimon-ketomon.png#0,253,200,47",
+     "sprites/digimon-ketomon.png#200,253,200,47",
+     "sprites/digimon-ketomon.png#400,253,200,47",
+     "sprites/digimon-ketomon.png#600,253,200,47",
+     "sprites/digimon-ketomon.png#0,300,200,47",
+     "sprites/digimon-ketomon.png#200,300,200,47",
+     "sprites/digimon-ketomon.png#400,300,200,47",
+     "sprites/digimon-ketomon.png#0,159,200,47"
+    ],
+    "defeat": [
+     "sprites/digimon-ketomon.png#0,347,116,64",
+     "sprites/digimon-ketomon.png#116,347,116,64",
+     "sprites/digimon-ketomon.png#232,347,116,64",
+     "sprites/digimon-ketomon.png#348,347,116,64",
+     "sprites/digimon-ketomon.png#464,347,116,64",
+     "sprites/digimon-ketomon.png#580,347,116,64",
+     "sprites/digimon-ketomon.png#696,347,116,64",
+     "sprites/digimon-ketomon.png#812,347,116,64",
+     "sprites/digimon-ketomon.png#0,411,116,64",
+     "sprites/digimon-ketomon.png#116,411,116,64",
+     "sprites/digimon-ketomon.png#116,411,116,64",
+     "sprites/digimon-ketomon.png#116,411,116,64",
+     "sprites/digimon-ketomon.png#116,411,116,64",
+     "sprites/digimon-ketomon.png#232,411,116,64",
+     "sprites/digimon-ketomon.png#348,411,116,64",
+     "sprites/digimon-ketomon.png#464,411,116,64",
+     "sprites/digimon-ketomon.png#580,411,116,64",
+     "sprites/digimon-ketomon.png#696,411,116,64"
     ]
    }
   },
@@ -35384,7 +35539,7 @@
    "id": "v-tama/digimon/hopmon",
    "name": "Hopmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A baby dragon covered in scales too tiny to see, so it is tougher than it looks. It has got over its fears and already can't stand anything wicked. It bounces like a rubber ball and hits with its bottom. Moves: Hop Hip. More: https://digimon.net/reference_en/detail.php?directory_name=hopmon",
    "stats": {
     "power": 3,
@@ -35399,6 +35554,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -35435,6 +35619,55 @@
      "sprites/digimon-hopmon.png#200,50,50,50",
      "sprites/digimon-hopmon.png#350,0,50,50",
      "sprites/digimon-hopmon.png#350,0,50,50"
+    ],
+    "walk": [
+     "sprites/digimon-hopmon.png#0,100,54,72",
+     "sprites/digimon-hopmon.png#54,100,54,72",
+     "sprites/digimon-hopmon.png#108,100,54,72",
+     "sprites/digimon-hopmon.png#162,100,54,72",
+     "sprites/digimon-hopmon.png#216,100,54,72",
+     "sprites/digimon-hopmon.png#270,100,54,72",
+     "sprites/digimon-hopmon.png#324,100,54,72",
+     "sprites/digimon-hopmon.png#378,100,54,72"
+    ],
+    "attack": [
+     "sprites/digimon-hopmon.png#0,172,150,86",
+     "sprites/digimon-hopmon.png#150,172,150,86",
+     "sprites/digimon-hopmon.png#300,172,150,86",
+     "sprites/digimon-hopmon.png#450,172,150,86",
+     "sprites/digimon-hopmon.png#600,172,150,86",
+     "sprites/digimon-hopmon.png#750,172,150,86",
+     "sprites/digimon-hopmon.png#0,258,150,86",
+     "sprites/digimon-hopmon.png#150,258,150,86",
+     "sprites/digimon-hopmon.png#300,258,150,86",
+     "sprites/digimon-hopmon.png#450,258,150,86",
+     "sprites/digimon-hopmon.png#600,258,150,86",
+     "sprites/digimon-hopmon.png#750,258,150,86",
+     "sprites/digimon-hopmon.png#0,344,150,86",
+     "sprites/digimon-hopmon.png#150,344,150,86",
+     "sprites/digimon-hopmon.png#300,344,150,86",
+     "sprites/digimon-hopmon.png#450,344,150,86",
+     "sprites/digimon-hopmon.png#0,172,150,86"
+    ],
+    "defeat": [
+     "sprites/digimon-hopmon.png#0,430,98,63",
+     "sprites/digimon-hopmon.png#98,430,98,63",
+     "sprites/digimon-hopmon.png#196,430,98,63",
+     "sprites/digimon-hopmon.png#294,430,98,63",
+     "sprites/digimon-hopmon.png#392,430,98,63",
+     "sprites/digimon-hopmon.png#490,430,98,63",
+     "sprites/digimon-hopmon.png#588,430,98,63",
+     "sprites/digimon-hopmon.png#686,430,98,63",
+     "sprites/digimon-hopmon.png#784,430,98,63",
+     "sprites/digimon-hopmon.png#0,493,98,63",
+     "sprites/digimon-hopmon.png#0,493,98,63",
+     "sprites/digimon-hopmon.png#0,493,98,63",
+     "sprites/digimon-hopmon.png#0,493,98,63",
+     "sprites/digimon-hopmon.png#98,493,98,63",
+     "sprites/digimon-hopmon.png#196,493,98,63",
+     "sprites/digimon-hopmon.png#294,493,98,63",
+     "sprites/digimon-hopmon.png#392,493,98,63",
+     "sprites/digimon-hopmon.png#490,493,98,63"
     ]
    }
   },
@@ -35442,7 +35675,7 @@
    "id": "v-tama/digimon/strikedramon",
    "name": "Strikedramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A dragon commando that hopes to join the Virus Busters. It is kind at heart, but the sight of a Virus Digimon sends it into a rage that only ends when nothing is left. Its red hair then burns with pale fire. Moves: Fang Strike. More: https://digimon.net/reference_en/detail.php?directory_name=strikedramon",
    "stats": {
     "power": 13,
@@ -35458,6 +35691,35 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -35494,6 +35756,54 @@
      "sprites/digimon-strikedramon.png#408,0,68,89",
      "sprites/digimon-strikedramon.png#476,0,68,89",
      "sprites/digimon-strikedramon.png#476,0,68,89"
+    ],
+    "walk": [
+     "sprites/digimon-strikedramon.png#0,89,102,89",
+     "sprites/digimon-strikedramon.png#102,89,102,89",
+     "sprites/digimon-strikedramon.png#204,89,102,89",
+     "sprites/digimon-strikedramon.png#306,89,102,89",
+     "sprites/digimon-strikedramon.png#408,89,102,89",
+     "sprites/digimon-strikedramon.png#510,89,102,89",
+     "sprites/digimon-strikedramon.png#612,89,102,89",
+     "sprites/digimon-strikedramon.png#714,89,102,89"
+    ],
+    "attack": [
+     "sprites/digimon-strikedramon.png#0,178,282,118",
+     "sprites/digimon-strikedramon.png#282,178,282,118",
+     "sprites/digimon-strikedramon.png#564,178,282,118",
+     "sprites/digimon-strikedramon.png#0,296,282,118",
+     "sprites/digimon-strikedramon.png#282,296,282,118",
+     "sprites/digimon-strikedramon.png#564,296,282,118",
+     "sprites/digimon-strikedramon.png#0,414,282,118",
+     "sprites/digimon-strikedramon.png#282,414,282,118",
+     "sprites/digimon-strikedramon.png#564,414,282,118",
+     "sprites/digimon-strikedramon.png#0,532,282,118",
+     "sprites/digimon-strikedramon.png#282,532,282,118",
+     "sprites/digimon-strikedramon.png#564,532,282,118",
+     "sprites/digimon-strikedramon.png#0,650,282,118",
+     "sprites/digimon-strikedramon.png#282,650,282,118",
+     "sprites/digimon-strikedramon.png#564,650,282,118",
+     "sprites/digimon-strikedramon.png#0,178,282,118"
+    ],
+    "defeat": [
+     "sprites/digimon-strikedramon.png#0,768,156,89",
+     "sprites/digimon-strikedramon.png#156,768,156,89",
+     "sprites/digimon-strikedramon.png#312,768,156,89",
+     "sprites/digimon-strikedramon.png#468,768,156,89",
+     "sprites/digimon-strikedramon.png#624,768,156,89",
+     "sprites/digimon-strikedramon.png#780,768,156,89",
+     "sprites/digimon-strikedramon.png#0,857,156,89",
+     "sprites/digimon-strikedramon.png#156,857,156,89",
+     "sprites/digimon-strikedramon.png#156,857,156,89",
+     "sprites/digimon-strikedramon.png#156,857,156,89",
+     "sprites/digimon-strikedramon.png#156,857,156,89",
+     "sprites/digimon-strikedramon.png#156,857,156,89",
+     "sprites/digimon-strikedramon.png#156,857,156,89",
+     "sprites/digimon-strikedramon.png#312,857,156,89",
+     "sprites/digimon-strikedramon.png#468,857,156,89",
+     "sprites/digimon-strikedramon.png#624,857,156,89",
+     "sprites/digimon-strikedramon.png#780,857,156,89",
+     "sprites/digimon-strikedramon.png#0,946,156,89"
     ]
    }
   },
