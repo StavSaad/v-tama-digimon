@@ -73,12 +73,6 @@
      }
     },
     {
-     "to": "v-tama/digimon/veedramon",
-     "when": {
-      "trainingsMin": 6
-     }
-    },
-    {
      "to": "v-tama/digimon/exveemon",
      "when": {}
     }
@@ -177,47 +171,10 @@
    "m": "v-tama/digimon/imperialdramon-fm",
    "level": "legend",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/imperialdramon-pm",
-     "when": {
-      "farm": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/omnimon",
-        "count": 1,
-        "farm": ""
-       }
-      ]
-     }
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/magnamon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/imperialdramon-pm",
-   "level": "me/level/2i3izf",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/veedramon",
-   "level": "adult",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/aeroveedramon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/aeroveedramon",
    "level": "elder",
    "hours": null,
    "next": []
