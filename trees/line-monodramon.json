@@ -43,6 +43,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/devidramon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/raptordramon",
      "when": {
       "trainingsMin": 6
@@ -92,6 +98,23 @@
   {
    "m": "v-tama/digimon/justimon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/devidramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/kimeramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/kimeramon",
+   "level": "elder",
    "hours": null,
    "next": []
   }
