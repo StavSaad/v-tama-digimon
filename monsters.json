@@ -32832,7 +32832,7 @@
    "id": "v-tama/digimon/dokunemon",
    "name": "DoKunemon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A cowardly relative of Kunemon that hides in the woods. It is so poisonous that just touching it is dangerous. Moves: Worm Venom, Poison Ride. More: https://digimon.net/reference_en/detail.php?directory_name=dokunemon",
    "stats": {
     "power": 6,
@@ -32846,19 +32846,109 @@
    "usual": "youngster",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-dokunemon.png#0,0,53,64",
-     "sprites/digimon-dokunemon.png#53,0,53,64",
-     "sprites/digimon-dokunemon.png#106,0,53,64",
-     "sprites/digimon-dokunemon.png#159,0,53,64",
-     "sprites/digimon-dokunemon.png#212,0,53,64",
-     "sprites/digimon-dokunemon.png#159,0,53,64",
-     "sprites/digimon-dokunemon.png#106,0,53,64",
-     "sprites/digimon-dokunemon.png#53,0,53,64"
+     "sprites/digimon-dokunemon.png#0,0,48,53",
+     "sprites/digimon-dokunemon.png#0,0,48,53",
+     "sprites/digimon-dokunemon.png#48,0,48,53",
+     "sprites/digimon-dokunemon.png#48,0,48,53",
+     "sprites/digimon-dokunemon.png#96,0,48,53",
+     "sprites/digimon-dokunemon.png#96,0,48,53",
+     "sprites/digimon-dokunemon.png#144,0,48,53",
+     "sprites/digimon-dokunemon.png#144,0,48,53",
+     "sprites/digimon-dokunemon.png#192,0,48,53",
+     "sprites/digimon-dokunemon.png#192,0,48,53",
+     "sprites/digimon-dokunemon.png#240,0,48,53",
+     "sprites/digimon-dokunemon.png#240,0,48,53",
+     "sprites/digimon-dokunemon.png#288,0,48,53",
+     "sprites/digimon-dokunemon.png#288,0,48,53",
+     "sprites/digimon-dokunemon.png#336,0,48,53",
+     "sprites/digimon-dokunemon.png#336,0,48,53"
+    ],
+    "walk": [
+     "sprites/digimon-dokunemon.png#0,53,44,53",
+     "sprites/digimon-dokunemon.png#0,53,44,53",
+     "sprites/digimon-dokunemon.png#44,53,44,53",
+     "sprites/digimon-dokunemon.png#44,53,44,53",
+     "sprites/digimon-dokunemon.png#88,53,44,53",
+     "sprites/digimon-dokunemon.png#132,53,44,53",
+     "sprites/digimon-dokunemon.png#132,53,44,53",
+     "sprites/digimon-dokunemon.png#176,53,44,53",
+     "sprites/digimon-dokunemon.png#220,53,44,53",
+     "sprites/digimon-dokunemon.png#220,53,44,53",
+     "sprites/digimon-dokunemon.png#264,53,44,53",
+     "sprites/digimon-dokunemon.png#264,53,44,53",
+     "sprites/digimon-dokunemon.png#308,53,44,53"
+    ],
+    "attack": [
+     "sprites/digimon-dokunemon.png#0,106,170,70",
+     "sprites/digimon-dokunemon.png#170,106,170,70",
+     "sprites/digimon-dokunemon.png#340,106,170,70",
+     "sprites/digimon-dokunemon.png#340,106,170,70",
+     "sprites/digimon-dokunemon.png#510,106,170,70",
+     "sprites/digimon-dokunemon.png#680,106,170,70",
+     "sprites/digimon-dokunemon.png#0,176,170,70",
+     "sprites/digimon-dokunemon.png#170,176,170,70",
+     "sprites/digimon-dokunemon.png#340,176,170,70",
+     "sprites/digimon-dokunemon.png#510,176,170,70",
+     "sprites/digimon-dokunemon.png#680,176,170,70",
+     "sprites/digimon-dokunemon.png#0,246,170,70",
+     "sprites/digimon-dokunemon.png#340,106,170,70",
+     "sprites/digimon-dokunemon.png#170,246,170,70",
+     "sprites/digimon-dokunemon.png#0,106,170,70",
+     "sprites/digimon-dokunemon.png#0,106,170,70"
+    ],
+    "defeat": [
+     "sprites/digimon-dokunemon.png#0,316,92,54",
+     "sprites/digimon-dokunemon.png#92,316,92,54",
+     "sprites/digimon-dokunemon.png#184,316,92,54",
+     "sprites/digimon-dokunemon.png#92,316,92,54",
+     "sprites/digimon-dokunemon.png#184,316,92,54",
+     "sprites/digimon-dokunemon.png#276,316,92,54",
+     "sprites/digimon-dokunemon.png#368,316,92,54",
+     "sprites/digimon-dokunemon.png#460,316,92,54",
+     "sprites/digimon-dokunemon.png#552,316,92,54",
+     "sprites/digimon-dokunemon.png#460,316,92,54",
+     "sprites/digimon-dokunemon.png#460,316,92,54",
+     "sprites/digimon-dokunemon.png#460,316,92,54",
+     "sprites/digimon-dokunemon.png#460,316,92,54",
+     "sprites/digimon-dokunemon.png#644,316,92,54",
+     "sprites/digimon-dokunemon.png#736,316,92,54",
+     "sprites/digimon-dokunemon.png#0,370,92,54",
+     "sprites/digimon-dokunemon.png#92,370,92,54",
+     "sprites/digimon-dokunemon.png#184,370,92,54"
     ]
    }
   },
@@ -33396,7 +33486,7 @@
    "id": "v-tama/digimon/kunemon",
    "name": "Kunemon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A larva with lightning marks that change shape with its mood. It loves pranks, and spits an electric thread that knocks out anyone caught in it. Moves: Electric Thread. More: https://digimon.net/reference_en/detail.php?directory_name=kunemon",
    "stats": {
     "power": 5,
@@ -33411,19 +33501,109 @@
    "usual": "youngster",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-kunemon.png#0,0,53,64",
-     "sprites/digimon-kunemon.png#53,0,53,64",
-     "sprites/digimon-kunemon.png#106,0,53,64",
-     "sprites/digimon-kunemon.png#159,0,53,64",
-     "sprites/digimon-kunemon.png#212,0,53,64",
-     "sprites/digimon-kunemon.png#159,0,53,64",
-     "sprites/digimon-kunemon.png#106,0,53,64",
-     "sprites/digimon-kunemon.png#53,0,53,64"
+     "sprites/digimon-kunemon.png#0,0,48,53",
+     "sprites/digimon-kunemon.png#0,0,48,53",
+     "sprites/digimon-kunemon.png#48,0,48,53",
+     "sprites/digimon-kunemon.png#48,0,48,53",
+     "sprites/digimon-kunemon.png#96,0,48,53",
+     "sprites/digimon-kunemon.png#96,0,48,53",
+     "sprites/digimon-kunemon.png#144,0,48,53",
+     "sprites/digimon-kunemon.png#144,0,48,53",
+     "sprites/digimon-kunemon.png#192,0,48,53",
+     "sprites/digimon-kunemon.png#192,0,48,53",
+     "sprites/digimon-kunemon.png#240,0,48,53",
+     "sprites/digimon-kunemon.png#240,0,48,53",
+     "sprites/digimon-kunemon.png#288,0,48,53",
+     "sprites/digimon-kunemon.png#288,0,48,53",
+     "sprites/digimon-kunemon.png#336,0,48,53",
+     "sprites/digimon-kunemon.png#336,0,48,53"
+    ],
+    "walk": [
+     "sprites/digimon-kunemon.png#0,53,44,53",
+     "sprites/digimon-kunemon.png#0,53,44,53",
+     "sprites/digimon-kunemon.png#44,53,44,53",
+     "sprites/digimon-kunemon.png#44,53,44,53",
+     "sprites/digimon-kunemon.png#88,53,44,53",
+     "sprites/digimon-kunemon.png#132,53,44,53",
+     "sprites/digimon-kunemon.png#132,53,44,53",
+     "sprites/digimon-kunemon.png#176,53,44,53",
+     "sprites/digimon-kunemon.png#220,53,44,53",
+     "sprites/digimon-kunemon.png#220,53,44,53",
+     "sprites/digimon-kunemon.png#264,53,44,53",
+     "sprites/digimon-kunemon.png#264,53,44,53",
+     "sprites/digimon-kunemon.png#308,53,44,53"
+    ],
+    "attack": [
+     "sprites/digimon-kunemon.png#0,106,264,54",
+     "sprites/digimon-kunemon.png#264,106,264,54",
+     "sprites/digimon-kunemon.png#528,106,264,54",
+     "sprites/digimon-kunemon.png#0,160,264,54",
+     "sprites/digimon-kunemon.png#0,160,264,54",
+     "sprites/digimon-kunemon.png#264,160,264,54",
+     "sprites/digimon-kunemon.png#528,160,264,54",
+     "sprites/digimon-kunemon.png#0,214,264,54",
+     "sprites/digimon-kunemon.png#264,214,264,54",
+     "sprites/digimon-kunemon.png#528,214,264,54",
+     "sprites/digimon-kunemon.png#264,214,264,54",
+     "sprites/digimon-kunemon.png#0,268,264,54",
+     "sprites/digimon-kunemon.png#264,268,264,54",
+     "sprites/digimon-kunemon.png#528,268,264,54",
+     "sprites/digimon-kunemon.png#0,322,264,54",
+     "sprites/digimon-kunemon.png#0,106,264,54"
+    ],
+    "defeat": [
+     "sprites/digimon-kunemon.png#0,376,92,54",
+     "sprites/digimon-kunemon.png#92,376,92,54",
+     "sprites/digimon-kunemon.png#184,376,92,54",
+     "sprites/digimon-kunemon.png#92,376,92,54",
+     "sprites/digimon-kunemon.png#184,376,92,54",
+     "sprites/digimon-kunemon.png#276,376,92,54",
+     "sprites/digimon-kunemon.png#368,376,92,54",
+     "sprites/digimon-kunemon.png#460,376,92,54",
+     "sprites/digimon-kunemon.png#552,376,92,54",
+     "sprites/digimon-kunemon.png#460,376,92,54",
+     "sprites/digimon-kunemon.png#460,376,92,54",
+     "sprites/digimon-kunemon.png#460,376,92,54",
+     "sprites/digimon-kunemon.png#460,376,92,54",
+     "sprites/digimon-kunemon.png#644,376,92,54",
+     "sprites/digimon-kunemon.png#736,376,92,54",
+     "sprites/digimon-kunemon.png#0,430,92,54",
+     "sprites/digimon-kunemon.png#92,430,92,54",
+     "sprites/digimon-kunemon.png#184,430,92,54"
     ]
    }
   },
