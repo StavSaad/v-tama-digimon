@@ -29721,7 +29721,7 @@
    "id": "v-tama/digimon/megidramon",
    "name": "Megidramon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "The most evil of the Four Great Dragons, so rarely met that some doubt it exists. Its full power is sealed, and waking it would be a disaster. It may be another side of ChaosGallantmon. Moves: Hell Howling, Megiddo Flame. More: https://digimon.net/reference_en/detail.php?directory_name=megidramon",
    "stats": {
     "power": 36,
@@ -29738,19 +29738,109 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-megidramon.png#0,0,88,111",
-     "sprites/digimon-megidramon.png#88,0,88,111",
-     "sprites/digimon-megidramon.png#176,0,88,111",
-     "sprites/digimon-megidramon.png#264,0,88,111",
-     "sprites/digimon-megidramon.png#352,0,88,111",
-     "sprites/digimon-megidramon.png#264,0,88,111",
-     "sprites/digimon-megidramon.png#176,0,88,111",
-     "sprites/digimon-megidramon.png#88,0,88,111"
+     "sprites/digimon-megidramon.png#0,0,87,110",
+     "sprites/digimon-megidramon.png#0,0,87,110",
+     "sprites/digimon-megidramon.png#87,0,87,110",
+     "sprites/digimon-megidramon.png#87,0,87,110",
+     "sprites/digimon-megidramon.png#174,0,87,110",
+     "sprites/digimon-megidramon.png#174,0,87,110",
+     "sprites/digimon-megidramon.png#261,0,87,110",
+     "sprites/digimon-megidramon.png#261,0,87,110",
+     "sprites/digimon-megidramon.png#348,0,87,110",
+     "sprites/digimon-megidramon.png#348,0,87,110",
+     "sprites/digimon-megidramon.png#261,0,87,110",
+     "sprites/digimon-megidramon.png#261,0,87,110",
+     "sprites/digimon-megidramon.png#174,0,87,110",
+     "sprites/digimon-megidramon.png#174,0,87,110",
+     "sprites/digimon-megidramon.png#87,0,87,110",
+     "sprites/digimon-megidramon.png#87,0,87,110"
+    ],
+    "walk": [
+     "sprites/digimon-megidramon.png#0,110,125,106",
+     "sprites/digimon-megidramon.png#125,110,125,106",
+     "sprites/digimon-megidramon.png#250,110,125,106",
+     "sprites/digimon-megidramon.png#375,110,125,106",
+     "sprites/digimon-megidramon.png#500,110,125,106",
+     "sprites/digimon-megidramon.png#625,110,125,106",
+     "sprites/digimon-megidramon.png#750,110,125,106",
+     "sprites/digimon-megidramon.png#875,110,125,106",
+     "sprites/digimon-megidramon.png#0,216,125,106",
+     "sprites/digimon-megidramon.png#125,216,125,106",
+     "sprites/digimon-megidramon.png#250,216,125,106",
+     "sprites/digimon-megidramon.png#375,216,125,106"
+    ],
+    "attack": [
+     "sprites/digimon-megidramon.png#0,322,363,122",
+     "sprites/digimon-megidramon.png#363,322,363,122",
+     "sprites/digimon-megidramon.png#726,322,363,122",
+     "sprites/digimon-megidramon.png#0,444,363,122",
+     "sprites/digimon-megidramon.png#363,444,363,122",
+     "sprites/digimon-megidramon.png#726,444,363,122",
+     "sprites/digimon-megidramon.png#0,566,363,122",
+     "sprites/digimon-megidramon.png#363,566,363,122",
+     "sprites/digimon-megidramon.png#726,566,363,122",
+     "sprites/digimon-megidramon.png#0,688,363,122",
+     "sprites/digimon-megidramon.png#363,688,363,122",
+     "sprites/digimon-megidramon.png#726,688,363,122",
+     "sprites/digimon-megidramon.png#0,810,363,122",
+     "sprites/digimon-megidramon.png#363,810,363,122",
+     "sprites/digimon-megidramon.png#726,810,363,122",
+     "sprites/digimon-megidramon.png#0,932,363,122",
+     "sprites/digimon-megidramon.png#0,322,363,122"
+    ],
+    "defeat": [
+     "sprites/digimon-megidramon.png#0,1054,163,108",
+     "sprites/digimon-megidramon.png#163,1054,163,108",
+     "sprites/digimon-megidramon.png#326,1054,163,108",
+     "sprites/digimon-megidramon.png#489,1054,163,108",
+     "sprites/digimon-megidramon.png#652,1054,163,108",
+     "sprites/digimon-megidramon.png#815,1054,163,108",
+     "sprites/digimon-megidramon.png#0,1162,163,108",
+     "sprites/digimon-megidramon.png#163,1162,163,108",
+     "sprites/digimon-megidramon.png#326,1162,163,108",
+     "sprites/digimon-megidramon.png#489,1162,163,108",
+     "sprites/digimon-megidramon.png#489,1162,163,108",
+     "sprites/digimon-megidramon.png#489,1162,163,108",
+     "sprites/digimon-megidramon.png#489,1162,163,108",
+     "sprites/digimon-megidramon.png#652,1162,163,108",
+     "sprites/digimon-megidramon.png#815,1162,163,108",
+     "sprites/digimon-megidramon.png#0,1270,163,108",
+     "sprites/digimon-megidramon.png#163,1270,163,108",
+     "sprites/digimon-megidramon.png#326,1270,163,108"
     ]
    }
   },
