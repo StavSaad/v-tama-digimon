@@ -34090,7 +34090,7 @@
    "id": "v-tama/digimon/sandyanmamon",
    "name": "SandYanmamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "An easygoing desert relative of Yanmamon. It is relaxed until somebody enters its territory, and then it beats up a sandstorm. Moves: Desert Wind. More: https://digimon.net/reference_en/detail.php?directory_name=sandyammamon",
    "stats": {
     "power": 10,
@@ -34105,6 +34105,35 @@
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -34117,6 +34146,59 @@
      "sprites/digimon-sandyanmamon.png#360,0,90,86",
      "sprites/digimon-sandyanmamon.png#270,0,90,86",
      "sprites/digimon-sandyanmamon.png#450,0,90,86"
+    ],
+    "walk": [
+     "sprites/digimon-sandyanmamon.png#0,86,90,90",
+     "sprites/digimon-sandyanmamon.png#90,86,90,90",
+     "sprites/digimon-sandyanmamon.png#180,86,90,90",
+     "sprites/digimon-sandyanmamon.png#270,86,90,90",
+     "sprites/digimon-sandyanmamon.png#360,86,90,90",
+     "sprites/digimon-sandyanmamon.png#450,86,90,90",
+     "sprites/digimon-sandyanmamon.png#540,86,90,90",
+     "sprites/digimon-sandyanmamon.png#630,86,90,90",
+     "sprites/digimon-sandyanmamon.png#720,86,90,90",
+     "sprites/digimon-sandyanmamon.png#810,86,90,90",
+     "sprites/digimon-sandyanmamon.png#0,176,90,90",
+     "sprites/digimon-sandyanmamon.png#90,176,90,90"
+    ],
+    "attack": [
+     "sprites/digimon-sandyanmamon.png#0,266,316,93",
+     "sprites/digimon-sandyanmamon.png#316,266,316,93",
+     "sprites/digimon-sandyanmamon.png#632,266,316,93",
+     "sprites/digimon-sandyanmamon.png#0,359,316,93",
+     "sprites/digimon-sandyanmamon.png#316,359,316,93",
+     "sprites/digimon-sandyanmamon.png#632,359,316,93",
+     "sprites/digimon-sandyanmamon.png#0,452,316,93",
+     "sprites/digimon-sandyanmamon.png#316,452,316,93",
+     "sprites/digimon-sandyanmamon.png#632,452,316,93",
+     "sprites/digimon-sandyanmamon.png#0,545,316,93",
+     "sprites/digimon-sandyanmamon.png#316,545,316,93",
+     "sprites/digimon-sandyanmamon.png#632,545,316,93",
+     "sprites/digimon-sandyanmamon.png#0,638,316,93",
+     "sprites/digimon-sandyanmamon.png#316,638,316,93",
+     "sprites/digimon-sandyanmamon.png#0,266,316,93",
+     "sprites/digimon-sandyanmamon.png#316,266,316,93",
+     "sprites/digimon-sandyanmamon.png#632,638,316,93"
+    ],
+    "defeat": [
+     "sprites/digimon-sandyanmamon.png#0,731,118,95",
+     "sprites/digimon-sandyanmamon.png#118,731,118,95",
+     "sprites/digimon-sandyanmamon.png#236,731,118,95",
+     "sprites/digimon-sandyanmamon.png#354,731,118,95",
+     "sprites/digimon-sandyanmamon.png#472,731,118,95",
+     "sprites/digimon-sandyanmamon.png#590,731,118,95",
+     "sprites/digimon-sandyanmamon.png#708,731,118,95",
+     "sprites/digimon-sandyanmamon.png#826,731,118,95",
+     "sprites/digimon-sandyanmamon.png#826,731,118,95",
+     "sprites/digimon-sandyanmamon.png#826,731,118,95",
+     "sprites/digimon-sandyanmamon.png#0,826,118,95",
+     "sprites/digimon-sandyanmamon.png#0,826,118,95",
+     "sprites/digimon-sandyanmamon.png#826,731,118,95",
+     "sprites/digimon-sandyanmamon.png#118,826,118,95",
+     "sprites/digimon-sandyanmamon.png#236,826,118,95",
+     "sprites/digimon-sandyanmamon.png#354,826,118,95",
+     "sprites/digimon-sandyanmamon.png#472,826,118,95",
+     "sprites/digimon-sandyanmamon.png#590,826,118,95"
     ]
    }
   },
@@ -34578,7 +34660,7 @@
    "id": "v-tama/digimon/yanmamon",
    "name": "Yanmamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A giant dragonfly from ancient times. Its shell is as hard as Greymon's head but so light that it zips around at high speed. Moves: Thunder Ray, Insect Ohm. More: https://digimon.net/reference_en/detail.php?directory_name=yammamon",
    "stats": {
     "power": 9,
@@ -34594,6 +34676,35 @@
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -34606,6 +34717,59 @@
      "sprites/digimon-yanmamon.png#360,0,90,86",
      "sprites/digimon-yanmamon.png#270,0,90,86",
      "sprites/digimon-yanmamon.png#450,0,90,86"
+    ],
+    "walk": [
+     "sprites/digimon-yanmamon.png#0,86,90,90",
+     "sprites/digimon-yanmamon.png#90,86,90,90",
+     "sprites/digimon-yanmamon.png#180,86,90,90",
+     "sprites/digimon-yanmamon.png#270,86,90,90",
+     "sprites/digimon-yanmamon.png#360,86,90,90",
+     "sprites/digimon-yanmamon.png#450,86,90,90",
+     "sprites/digimon-yanmamon.png#540,86,90,90",
+     "sprites/digimon-yanmamon.png#630,86,90,90",
+     "sprites/digimon-yanmamon.png#720,86,90,90",
+     "sprites/digimon-yanmamon.png#810,86,90,90",
+     "sprites/digimon-yanmamon.png#0,176,90,90",
+     "sprites/digimon-yanmamon.png#90,176,90,90"
+    ],
+    "attack": [
+     "sprites/digimon-yanmamon.png#0,266,270,91",
+     "sprites/digimon-yanmamon.png#270,266,270,91",
+     "sprites/digimon-yanmamon.png#540,266,270,91",
+     "sprites/digimon-yanmamon.png#0,357,270,91",
+     "sprites/digimon-yanmamon.png#270,357,270,91",
+     "sprites/digimon-yanmamon.png#540,357,270,91",
+     "sprites/digimon-yanmamon.png#0,448,270,91",
+     "sprites/digimon-yanmamon.png#270,448,270,91",
+     "sprites/digimon-yanmamon.png#540,448,270,91",
+     "sprites/digimon-yanmamon.png#0,539,270,91",
+     "sprites/digimon-yanmamon.png#270,539,270,91",
+     "sprites/digimon-yanmamon.png#540,539,270,91",
+     "sprites/digimon-yanmamon.png#0,630,270,91",
+     "sprites/digimon-yanmamon.png#270,630,270,91",
+     "sprites/digimon-yanmamon.png#0,266,270,91",
+     "sprites/digimon-yanmamon.png#270,266,270,91",
+     "sprites/digimon-yanmamon.png#540,630,270,91"
+    ],
+    "defeat": [
+     "sprites/digimon-yanmamon.png#0,721,118,95",
+     "sprites/digimon-yanmamon.png#118,721,118,95",
+     "sprites/digimon-yanmamon.png#236,721,118,95",
+     "sprites/digimon-yanmamon.png#354,721,118,95",
+     "sprites/digimon-yanmamon.png#472,721,118,95",
+     "sprites/digimon-yanmamon.png#590,721,118,95",
+     "sprites/digimon-yanmamon.png#708,721,118,95",
+     "sprites/digimon-yanmamon.png#826,721,118,95",
+     "sprites/digimon-yanmamon.png#826,721,118,95",
+     "sprites/digimon-yanmamon.png#826,721,118,95",
+     "sprites/digimon-yanmamon.png#0,816,118,95",
+     "sprites/digimon-yanmamon.png#0,816,118,95",
+     "sprites/digimon-yanmamon.png#826,721,118,95",
+     "sprites/digimon-yanmamon.png#118,816,118,95",
+     "sprites/digimon-yanmamon.png#236,816,118,95",
+     "sprites/digimon-yanmamon.png#354,816,118,95",
+     "sprites/digimon-yanmamon.png#472,816,118,95",
+     "sprites/digimon-yanmamon.png#590,816,118,95"
     ]
    }
   },
