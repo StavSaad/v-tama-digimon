@@ -32283,7 +32283,7 @@
    "id": "v-tama/digimon/lotosmon",
    "name": "Lotosmon",
    "creator": "v-tama",
-   "version": 8,
+   "version": 9,
    "look": "A graceful fairy shaped like the lotus, a flower said to bloom in heaven. She is quiet and well mannered, and gives others dreams so sweet that they forget their worries. Anyone who turns her kindness down gets no mercy. Moves: Serpent Cure, Serpent Ruin, Seven's Fantasia. More: https://digimon.net/reference_en/detail.php?directory_name=lotusmon",
    "stats": {
     "power": 21,
@@ -32297,19 +32297,108 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-lotosmon.png#0,0,76,91",
-     "sprites/digimon-lotosmon.png#76,0,76,91",
-     "sprites/digimon-lotosmon.png#152,0,76,91",
-     "sprites/digimon-lotosmon.png#228,0,76,91",
-     "sprites/digimon-lotosmon.png#304,0,76,91",
-     "sprites/digimon-lotosmon.png#228,0,76,91",
-     "sprites/digimon-lotosmon.png#152,0,76,91",
-     "sprites/digimon-lotosmon.png#76,0,76,91"
+     "sprites/digimon-lotosmon.png#0,0,356,98",
+     "sprites/digimon-lotosmon.png#356,0,356,98",
+     "sprites/digimon-lotosmon.png#356,0,356,98",
+     "sprites/digimon-lotosmon.png#712,0,356,98",
+     "sprites/digimon-lotosmon.png#0,98,356,98",
+     "sprites/digimon-lotosmon.png#356,98,356,98",
+     "sprites/digimon-lotosmon.png#712,98,356,98",
+     "sprites/digimon-lotosmon.png#0,196,356,98",
+     "sprites/digimon-lotosmon.png#356,196,356,98",
+     "sprites/digimon-lotosmon.png#712,196,356,98",
+     "sprites/digimon-lotosmon.png#0,294,356,98",
+     "sprites/digimon-lotosmon.png#356,294,356,98",
+     "sprites/digimon-lotosmon.png#712,294,356,98",
+     "sprites/digimon-lotosmon.png#0,392,356,98",
+     "sprites/digimon-lotosmon.png#356,392,356,98",
+     "sprites/digimon-lotosmon.png#712,392,356,98"
+    ],
+    "walk": [
+     "sprites/digimon-lotosmon.png#0,490,356,98",
+     "sprites/digimon-lotosmon.png#356,490,356,98",
+     "sprites/digimon-lotosmon.png#356,490,356,98",
+     "sprites/digimon-lotosmon.png#712,490,356,98",
+     "sprites/digimon-lotosmon.png#712,490,356,98",
+     "sprites/digimon-lotosmon.png#0,588,356,98",
+     "sprites/digimon-lotosmon.png#356,588,356,98",
+     "sprites/digimon-lotosmon.png#356,588,356,98",
+     "sprites/digimon-lotosmon.png#356,588,356,98",
+     "sprites/digimon-lotosmon.png#712,588,356,98",
+     "sprites/digimon-lotosmon.png#0,686,356,98",
+     "sprites/digimon-lotosmon.png#0,686,356,98"
+    ],
+    "attack": [
+     "sprites/digimon-lotosmon.png#0,784,356,98",
+     "sprites/digimon-lotosmon.png#356,784,356,98",
+     "sprites/digimon-lotosmon.png#712,784,356,98",
+     "sprites/digimon-lotosmon.png#0,882,356,98",
+     "sprites/digimon-lotosmon.png#356,882,356,98",
+     "sprites/digimon-lotosmon.png#712,882,356,98",
+     "sprites/digimon-lotosmon.png#0,980,356,98",
+     "sprites/digimon-lotosmon.png#356,980,356,98",
+     "sprites/digimon-lotosmon.png#712,980,356,98",
+     "sprites/digimon-lotosmon.png#0,1078,356,98",
+     "sprites/digimon-lotosmon.png#712,980,356,98",
+     "sprites/digimon-lotosmon.png#356,1078,356,98",
+     "sprites/digimon-lotosmon.png#712,1078,356,98",
+     "sprites/digimon-lotosmon.png#0,1176,356,98",
+     "sprites/digimon-lotosmon.png#356,1176,356,98",
+     "sprites/digimon-lotosmon.png#0,784,356,98"
+    ],
+    "defeat": [
+     "sprites/digimon-lotosmon.png#0,1274,356,98",
+     "sprites/digimon-lotosmon.png#356,1274,356,98",
+     "sprites/digimon-lotosmon.png#712,1274,356,98",
+     "sprites/digimon-lotosmon.png#0,1372,356,98",
+     "sprites/digimon-lotosmon.png#356,1372,356,98",
+     "sprites/digimon-lotosmon.png#712,1372,356,98",
+     "sprites/digimon-lotosmon.png#0,1470,356,98",
+     "sprites/digimon-lotosmon.png#356,1470,356,98",
+     "sprites/digimon-lotosmon.png#712,1470,356,98",
+     "sprites/digimon-lotosmon.png#0,1568,356,98",
+     "sprites/digimon-lotosmon.png#356,1568,356,98",
+     "sprites/digimon-lotosmon.png#356,1568,356,98",
+     "sprites/digimon-lotosmon.png#356,1568,356,98",
+     "sprites/digimon-lotosmon.png#356,1568,356,98",
+     "sprites/digimon-lotosmon.png#712,1568,356,98",
+     "sprites/digimon-lotosmon.png#0,1666,356,98",
+     "sprites/digimon-lotosmon.png#356,1666,356,98",
+     "sprites/digimon-lotosmon.png#712,1666,356,98"
     ]
    }
   },
