@@ -33347,7 +33347,7 @@
    "id": "v-tama/digimon/gryphonmon",
    "name": "Gryphonmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "Part bird, part beast, with a snake for a tail. It lives in deserts and mountain caves, toys with its opponents and guards secret information on the Net. Moves: Supersonic Voice. More: https://digimon.net/reference_en/detail.php?directory_name=griffomon",
    "stats": {
     "power": 29,
@@ -33362,19 +33362,112 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
      "sprites/digimon-gryphonmon.png#0,0,95,103",
+     "sprites/digimon-gryphonmon.png#0,0,95,103",
+     "sprites/digimon-gryphonmon.png#95,0,95,103",
      "sprites/digimon-gryphonmon.png#95,0,95,103",
      "sprites/digimon-gryphonmon.png#190,0,95,103",
+     "sprites/digimon-gryphonmon.png#190,0,95,103",
+     "sprites/digimon-gryphonmon.png#285,0,95,103",
      "sprites/digimon-gryphonmon.png#285,0,95,103",
      "sprites/digimon-gryphonmon.png#380,0,95,103",
+     "sprites/digimon-gryphonmon.png#380,0,95,103",
+     "sprites/digimon-gryphonmon.png#285,0,95,103",
      "sprites/digimon-gryphonmon.png#285,0,95,103",
      "sprites/digimon-gryphonmon.png#190,0,95,103",
+     "sprites/digimon-gryphonmon.png#190,0,95,103",
+     "sprites/digimon-gryphonmon.png#95,0,95,103",
      "sprites/digimon-gryphonmon.png#95,0,95,103"
+    ],
+    "walk": [
+     "sprites/digimon-gryphonmon.png#0,103,129,119",
+     "sprites/digimon-gryphonmon.png#129,103,129,119",
+     "sprites/digimon-gryphonmon.png#258,103,129,119",
+     "sprites/digimon-gryphonmon.png#387,103,129,119",
+     "sprites/digimon-gryphonmon.png#516,103,129,119",
+     "sprites/digimon-gryphonmon.png#645,103,129,119",
+     "sprites/digimon-gryphonmon.png#774,103,129,119",
+     "sprites/digimon-gryphonmon.png#903,103,129,119",
+     "sprites/digimon-gryphonmon.png#0,222,129,119",
+     "sprites/digimon-gryphonmon.png#129,222,129,119",
+     "sprites/digimon-gryphonmon.png#258,222,129,119",
+     "sprites/digimon-gryphonmon.png#387,222,129,119",
+     "sprites/digimon-gryphonmon.png#516,222,129,119",
+     "sprites/digimon-gryphonmon.png#645,222,129,119",
+     "sprites/digimon-gryphonmon.png#774,222,129,119",
+     "sprites/digimon-gryphonmon.png#903,222,129,119"
+    ],
+    "attack": [
+     "sprites/digimon-gryphonmon.png#0,341,273,151",
+     "sprites/digimon-gryphonmon.png#0,341,273,151",
+     "sprites/digimon-gryphonmon.png#273,341,273,151",
+     "sprites/digimon-gryphonmon.png#546,341,273,151",
+     "sprites/digimon-gryphonmon.png#819,341,273,151",
+     "sprites/digimon-gryphonmon.png#0,492,273,151",
+     "sprites/digimon-gryphonmon.png#273,492,273,151",
+     "sprites/digimon-gryphonmon.png#546,492,273,151",
+     "sprites/digimon-gryphonmon.png#819,492,273,151",
+     "sprites/digimon-gryphonmon.png#0,643,273,151",
+     "sprites/digimon-gryphonmon.png#273,643,273,151",
+     "sprites/digimon-gryphonmon.png#546,643,273,151",
+     "sprites/digimon-gryphonmon.png#819,643,273,151",
+     "sprites/digimon-gryphonmon.png#0,794,273,151",
+     "sprites/digimon-gryphonmon.png#273,794,273,151",
+     "sprites/digimon-gryphonmon.png#0,341,273,151"
+    ],
+    "defeat": [
+     "sprites/digimon-gryphonmon.png#0,945,131,122",
+     "sprites/digimon-gryphonmon.png#131,945,131,122",
+     "sprites/digimon-gryphonmon.png#262,945,131,122",
+     "sprites/digimon-gryphonmon.png#393,945,131,122",
+     "sprites/digimon-gryphonmon.png#524,945,131,122",
+     "sprites/digimon-gryphonmon.png#655,945,131,122",
+     "sprites/digimon-gryphonmon.png#786,945,131,122",
+     "sprites/digimon-gryphonmon.png#917,945,131,122",
+     "sprites/digimon-gryphonmon.png#0,1067,131,122",
+     "sprites/digimon-gryphonmon.png#131,1067,131,122",
+     "sprites/digimon-gryphonmon.png#262,1067,131,122",
+     "sprites/digimon-gryphonmon.png#262,1067,131,122",
+     "sprites/digimon-gryphonmon.png#262,1067,131,122",
+     "sprites/digimon-gryphonmon.png#393,1067,131,122",
+     "sprites/digimon-gryphonmon.png#524,1067,131,122",
+     "sprites/digimon-gryphonmon.png#655,1067,131,122",
+     "sprites/digimon-gryphonmon.png#786,1067,131,122",
+     "sprites/digimon-gryphonmon.png#917,1067,131,122"
     ]
    }
   },
