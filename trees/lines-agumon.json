@@ -150,12 +150,7 @@
    "m": "v-tama/digimon/tyrannomon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/metaltyrannomon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/tuskmon",
@@ -218,12 +213,7 @@
    "m": "v-tama/digimon/darktyrannomon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/metaltyrannomon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/snowagumon",
@@ -251,28 +241,11 @@
    "m": "v-tama/digimon/triceramon",
    "level": "elder",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/spinomon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/vermilimon",
    "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/metaltyrannomon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/spinomon",
-   "level": "legend",
    "hours": null,
    "next": []
   },

@@ -43,18 +43,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/aurumon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/garudamon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
      "to": "v-tama/digimon/saberdramon",
      "when": {
       "mistakesMin": 4
@@ -127,12 +115,6 @@
      }
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/aurumon",
-   "level": "elder",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/digimon/varodurumon",

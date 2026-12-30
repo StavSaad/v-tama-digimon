@@ -49,18 +49,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/shadramon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/metalgreymon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
      "to": "v-tama/digimon/roachmon",
      "when": {
       "mistakesMin": 5
@@ -237,12 +225,6 @@
      "when": {}
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/shadramon",
-   "level": "elder",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/digimon/snimon",
