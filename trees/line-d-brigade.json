@@ -105,6 +105,13 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/brigadramon",
+     "when": {
+      "mistakesMax": 3,
+      "winsMin": 8
+     }
+    },
+    {
      "to": "v-tama/digimon/cannondramon",
      "when": {}
     }
@@ -112,6 +119,12 @@
   },
   {
    "m": "v-tama/digimon/cannondramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/brigadramon",
    "level": "legend",
    "hours": null,
    "next": []

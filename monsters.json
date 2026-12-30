@@ -34497,6 +34497,29 @@
    "drawn": 3495920748
   },
   {
+   "id": "v-tama/digimon/brigadramon",
+   "name": "Brigadramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The flying command machine of the D-Brigade, built to lead troops well after Darkdramon ran away. It circles above a mission, clears the ground for Cargodramon to land, and keeps giving orders until the job is done. Moves: Genocidal Rain, Exa Destroyer. More: https://digimon.net/reference_en/detail.php?directory_name=brigadramon",
+   "stats": {
+    "power": 32,
+    "guard": 24,
+    "speed": 24
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "legend",
+   "sprites": {
+    "idle": [
+     "sprites/digimon-brigadramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
    "id": "v-tama/egg/proud",
    "name": "Proud Egg",
    "creator": "v-tama",
