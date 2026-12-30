@@ -10,12 +10,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/wanyamon",
-     "when": {
-      "bondMin": 36
-     }
-    },
-    {
      "to": "v-tama/digimon/tsunomon",
      "when": {}
     }
@@ -195,97 +189,6 @@
   {
    "m": "v-tama/digimon/merukimon",
    "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/wanyamon",
-   "level": "toddler",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/gaomon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/gaomon",
-   "level": "youngster",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/blackgaogamon",
-     "when": {
-      "mistakesMin": 4
-     }
-    },
-    {
-     "to": "v-tama/digimon/gaogamon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/gaogamon",
-   "level": "adult",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/machgaogamon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/machgaogamon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/miragegaogamon",
-     "when": {
-      "winsMin": 8,
-      "bondMin": 95,
-      "mistakesMax": 3
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/miragegaogamon",
-   "level": "legend",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/miragegaogamon-bm",
-     "when": {
-      "bondMin": 95,
-      "winsMin": 10
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/miragegaogamon-bm",
-   "level": "me/level/2i3izf",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/blackgaogamon",
-   "level": "adult",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/blackmachgaogamon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/blackmachgaogamon",
-   "level": "elder",
    "hours": null,
    "next": []
   },
