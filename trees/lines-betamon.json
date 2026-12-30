@@ -10,24 +10,24 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/pichimon",
+     "to": "v-tama/digimon/botamon",
      "when": {}
     }
    ]
   },
   {
-   "m": "v-tama/digimon/pichimon",
+   "m": "v-tama/digimon/botamon",
    "level": "hatchling",
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/bukamon",
+     "to": "v-tama/digimon/koromon",
      "when": {}
     }
    ]
   },
   {
-   "m": "v-tama/digimon/bukamon",
+   "m": "v-tama/digimon/koromon",
    "level": "toddler",
    "hours": null,
    "next": [
