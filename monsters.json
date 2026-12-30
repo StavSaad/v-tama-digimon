@@ -34399,7 +34399,7 @@
    "id": "v-tama/digimon/wanyamon",
    "name": "Wanyamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A ball of fur made from data about kittens and puppies. It is quicker than it looks and likes to run off, but it gets very attached to anyone who cuddles it. Moves: Smile Fang. More: https://digimon.net/reference_en/detail.php?directory_name=wanyamon",
    "stats": {
     "power": 3,
@@ -34413,19 +34413,43 @@
    "usual": "toddler",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-wanyamon.png#0,0,47,49",
-     "sprites/digimon-wanyamon.png#47,0,47,49",
-     "sprites/digimon-wanyamon.png#94,0,47,49",
-     "sprites/digimon-wanyamon.png#141,0,47,49",
-     "sprites/digimon-wanyamon.png#188,0,47,49",
-     "sprites/digimon-wanyamon.png#141,0,47,49",
-     "sprites/digimon-wanyamon.png#94,0,47,49",
-     "sprites/digimon-wanyamon.png#47,0,47,49"
+     "sprites/digimon-wanyamon.png#0,0,44,40",
+     "sprites/digimon-wanyamon.png#0,0,44,40",
+     "sprites/digimon-wanyamon.png#0,0,44,40",
+     "sprites/digimon-wanyamon.png#0,0,44,40",
+     "sprites/digimon-wanyamon.png#44,0,44,40",
+     "sprites/digimon-wanyamon.png#44,0,44,40",
+     "sprites/digimon-wanyamon.png#88,0,44,40",
+     "sprites/digimon-wanyamon.png#88,0,44,40",
+     "sprites/digimon-wanyamon.png#88,0,44,40",
+     "sprites/digimon-wanyamon.png#88,0,44,40",
+     "sprites/digimon-wanyamon.png#132,0,44,40",
+     "sprites/digimon-wanyamon.png#132,0,44,40",
+     "sprites/digimon-wanyamon.png#176,0,44,40",
+     "sprites/digimon-wanyamon.png#176,0,44,40",
+     "sprites/digimon-wanyamon.png#220,0,44,40",
+     "sprites/digimon-wanyamon.png#220,0,44,40",
+     "sprites/digimon-wanyamon.png#264,0,44,40",
+     "sprites/digimon-wanyamon.png#264,0,44,40",
+     "sprites/digimon-wanyamon.png#264,0,44,40",
+     "sprites/digimon-wanyamon.png#264,0,44,40",
+     "sprites/digimon-wanyamon.png#308,0,44,40",
+     "sprites/digimon-wanyamon.png#308,0,44,40",
+     "sprites/digimon-wanyamon.png#352,0,44,40",
+     "sprites/digimon-wanyamon.png#352,0,44,40",
+     "sprites/digimon-wanyamon.png#396,0,44,40",
+     "sprites/digimon-wanyamon.png#396,0,44,40",
+     "sprites/digimon-wanyamon.png#396,0,44,40",
+     "sprites/digimon-wanyamon.png#396,0,44,40",
+     "sprites/digimon-wanyamon.png#176,0,44,40",
+     "sprites/digimon-wanyamon.png#176,0,44,40",
+     "sprites/digimon-wanyamon.png#0,0,44,40",
+     "sprites/digimon-wanyamon.png#0,0,44,40"
     ]
    }
   },
