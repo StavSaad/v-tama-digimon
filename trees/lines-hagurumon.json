@@ -191,23 +191,7 @@
    "m": "v-tama/digimon/tankmon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/tankdramon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/tankdramon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/darkdramon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/clockmon",
@@ -246,28 +230,6 @@
   },
   {
    "m": "v-tama/digimon/chaosdramon",
-   "level": "me/level/2i3izf",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/darkdramon",
-   "level": "legend",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/chaosmon",
-     "when": {
-      "fuse": {
-       "by": "monster",
-       "id": "v-tama/digimon/bancholeomon"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/chaosmon",
    "level": "me/level/2i3izf",
    "hours": null,
    "next": []
