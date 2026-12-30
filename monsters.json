@@ -37439,6 +37439,1157 @@
      "sprites/egg-tidal/idle_1.png"
     ]
    }
+  },
+  {
+   "id": "v-tama/digimon/jupitermon",
+   "name": "Jupitermon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Olympos XII's god of thunder and weather. It judges good and evil on the battlefield without a trace of feeling. Anyone may fight it to overturn a verdict, but nobody has managed it yet. Moves: Mabolt, Punish Judge, Wide Plasment. More: https://digimon.net/reference_en/detail.php?directory_name=jupitermon",
+   "stats": {
+    "power": 35,
+    "guard": 30,
+    "speed": 23
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/wind-guardians",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jupitermon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/jupitermon-wm",
+   "name": "Jupitermon: Wrath Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "What Jupitermon becomes when a crime is too terrible for its calm to hold. It calls down the divine sword Keraunos, grows many times larger and wears armour and lightning. Its last strike spares the innocent. Moves: Keraunos Divide, Lightning Beam, Dios Thunder. More: https://digimon.net/reference_en/detail.php?directory_name=jupitermmon_wrath",
+   "stats": {
+    "power": 47,
+    "guard": 38,
+    "speed": 30
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/wind-guardians",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jupitermon-wm/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/junomon-hm",
+   "name": "Junomon: Hysteric Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The dark side that wakes in Junomon when jealousy over Jupitermon swallows her. Through her mask everyone looks evil, and she shows no mercy. Jupitermon never notices this side of her. Moves: Welcome Demise, Chain Lash, Liar's Banishment. More: https://digimon.net/reference_en/detail.php?directory_name=junomon_hysteric",
+   "stats": {
+    "power": 37,
+    "guard": 24,
+    "speed": 27
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-junomon-hm/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/vulcanusmon",
+   "name": "Vulcanusmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The smith of the Olympos XII, with eight arms. It made most of the Digital World's famous weapons, Beelzemon's Berenjena among them, but turns away anyone it finds unworthy. It would rather work than fight. Moves: Pinpoint Weapon Works, Appropriate Works, Bomber Art. More: https://digimon.net/reference_en/detail.php?directory_name=vulcanusmon",
+   "stats": {
+    "power": 26,
+    "guard": 29,
+    "speed": 21
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-vulcanusmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/venusmon",
+   "name": "Venusmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Olympos XII's goddess of love. Flowers bloom wherever she walks. Her blindfold lets her see through every lie, and keeps others from fainting at her beauty. The bird Olive and the scallop Hotan go everywhere with her. Moves: Healing Therapy, LOVE YOU, Peace Fantasia. More: https://digimon.net/reference_en/detail.php?directory_name=venusmon",
+   "stats": {
+    "power": 20,
+    "guard": 31,
+    "speed": 29
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-venusmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/ceresmon",
+   "name": "Ceresmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A giant bird of rock and rich soil, one of the Olympos XII. From afar it looks like a flying island. The forest on its back, Karpos Hule, grows the best fruit in the Digital World. It feeds the hungry, but never forgives harm done to nature. Moves: Island Freefall, Burning Blood Shell, Fruits Flechette. More: https://digimon.net/reference_en/detail.php?directory_name=ceresmon",
+   "stats": {
+    "power": 32,
+    "guard": 40,
+    "speed": 12
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/wind-guardians",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ceresmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/ceresmon-medium",
+   "name": "Ceresmon Medium",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The true self of Ceresmon, who sits on the great bird's head. Gentle and kind, she has almost no strength to fight, and only shows herself alone to those she trusts. Moves: Fruits Flechette. More: https://digimon.net/reference_en/detail.php?directory_name=ceresmon",
+   "stats": {
+    "power": 18,
+    "guard": 24,
+    "speed": 26
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/wind-guardians",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ceresmon-medium/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/bacchusmon",
+   "name": "Bacchusmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The cheerful host of the Olympos XII, who holds great feasts for younger Digimon at any hour. It loves fruit wine made from the forest on its close friend Ceresmon's back. Moves: Cook of the Abyss, Party of the Heavens, Reversal of the Dead. More: https://digimon.net/reference_en/detail.php?directory_name=bacchusmon",
+   "stats": {
+    "power": 30,
+    "guard": 33,
+    "speed": 17
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-bacchusmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/bacchusmon-cm",
+   "name": "Bacchusmon: Crapulence Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Bacchusmon after far too much wine. The pattern on its body turns blue, and its huge belly lets out beams of light that break enemies down into data. It swallows that data and only grows stronger. Moves: Reversal of the Dead. More: https://digimon.net/reference_en/detail.php?directory_name=bacchusmon",
+   "stats": {
+    "power": 39,
+    "guard": 33,
+    "speed": 16
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-bacchusmon-cm/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/mervamon",
+   "name": "Mervamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The grown-up form of Minervamon, calmer and more elegant after many battles. She fights as if dancing, with the greatsword Olympia Kai and the snake Medullia on her left arm, and wins fans as she does. Moves: Final Strike Roll, Night Stalker, Madness Merry-Go-Round DX. More: https://digimon.net/reference_en/detail.php?directory_name=mervamon",
+   "stats": {
+    "power": 45,
+    "guard": 26,
+    "speed": 34
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-mervamon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/minervamon-x",
+   "name": "Minervamon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Minervamon with the X-Antibody. Two locks of her hair have come alive; she named them Ulula and Serpens, and they give her clever advice in battle. She is now smaller than her own sword, but swings it faster than ever. Moves: Haunted Hair, Crazy-Go-Round, Sanctus Tormentum. More: https://digimon.net/reference_en/detail.php?directory_name=minervamon_x",
+   "stats": {
+    "power": 36,
+    "guard": 18,
+    "speed": 34
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-minervamon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/titamon",
+   "name": "Titamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A titan born from the grudges of Digimon beaten by the Olympos XII, and out for their heads. The skulls on its arms hold the power of its victims and rise as an army of ghosts, so it is called the One-Man Division. Moves: Soul Core Attack, Phantom Blade, Dark Army Pact. More: https://digimon.net/reference_en/detail.php?directory_name=titamon",
+   "stats": {
+    "power": 41,
+    "guard": 28,
+    "speed": 19
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dark-area",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-titamon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/gracenovamon",
+   "name": "GraceNovamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A legend born when Apollomon and Dianamon became one to save their world. Sun and moon collide inside its body with the force of a Big Bang, so it is thought to be a galaxy of its own. Moves: Eclipse Finger, Calydon Arcus. More: https://digimon.net/reference_en/detail.php?directory_name=gracenovamon",
+   "stats": {
+    "power": 44,
+    "guard": 34,
+    "speed": 38
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/celestial-walker",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gracenovamon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/dynasmon",
+   "name": "Dynasmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Royal Knight with the strength of a wyvern. It serves whoever shares its idea of justice and stays loyal even if the rest of the world calls that lord evil. Moves: Dragon's Roar, Wyvern's Breath. More: https://digimon.net/reference_en/detail.php?directory_name=dynasmon",
+   "stats": {
+    "power": 36,
+    "guard": 26,
+    "speed": 26
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/dragons-roar"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-dynasmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/dynasmon-x",
+   "name": "Dynasmon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Dynasmon with the X-Antibody. The wyvern in it shows more, and it looks grimmer for it. One beat of its wings lifts it high into the sky, where no other Royal Knight fights as well. Moves: Dragon's Roar, Wyvern's Breath, Dragon's Gust. More: https://digimon.net/reference_en/detail.php?directory_name=dynasmon_x",
+   "stats": {
+    "power": 37,
+    "guard": 23,
+    "speed": 28
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/dragons-roar"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-dynasmon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/lordknightmon",
+   "name": "LordKnightmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Royal Knight and the king of all Knightmon. It follows its own justice and will do anything for lasting peace, even rule by force, yet it is kind to the weak. Moves: Spiral Masquerade, Fist of Athena. More: https://digimon.net/reference_en/detail.php?directory_name=lordknightmon",
+   "stats": {
+    "power": 32,
+    "guard": 26,
+    "speed": 30
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-lordknightmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/lordknightmon-x",
+   "name": "LordKnightmon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "LordKnightmon with the X-Antibody. The red crystal in its visor reads the whole battlefield, so it leads its Knightmon like a conductor leads an orchestra. It fights with a rose shield and a rapier. Moves: Lord of Fraternity, Noblesse of Rouge, Gran Rozerio. More: https://digimon.net/reference_en/detail.php?directory_name=lordknightmon_x",
+   "stats": {
+    "power": 33,
+    "guard": 28,
+    "speed": 27
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-lordknightmon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/ulforceveedramon",
+   "name": "UlforceVeedramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The fastest of the Royal Knights, known from an ancient prophecy. Its armour is Blue Digizoid, the lightest of its kind. The bracelets on its arms grow into a sword or a shield when needed. Moves: The Ray of Victory. More: https://digimon.net/reference_en/detail.php?directory_name=ulforcevdramon",
+   "stats": {
+    "power": 28,
+    "guard": 22,
+    "speed": 38
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ulforceveedramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/ulforceveedramon-x",
+   "name": "UlforceVeedramon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "UlforceVeedramon with the X-Antibody. The power called Ulforce now heals any wound at once, so whoever does manage to hit it gets a counterattack at full strength. Moves: The Ray of Victory. More: https://digimon.net/reference_en/detail.php?directory_name=ulforcevdramon_x",
+   "stats": {
+    "power": 28,
+    "guard": 24,
+    "speed": 36
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ulforceveedramon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/ulforceveedramon-fm",
+   "name": "UlforceVeedramon: Future Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A miracle born from joy and the wish to protect loved ones. Its Ulforce rewrites its own data faster than any attack can erase it. Moves: Shining V Force, Ulforce V Saber, Tensegrity Shield. More: https://wikimon.net/Ulforce_V-dramon_Future_Mode",
+   "stats": {
+    "power": 38,
+    "guard": 34,
+    "speed": 44
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ulforceveedramon-fm/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/craniamon",
+   "name": "Craniamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The most well-mannered of the Royal Knights, and a perfectionist. It wants a fair duel, and the stronger the enemy, the happier it is. For three seconds its shield Avalon stops any attack at all. Moves: Waltz's End, Breath of the Gods. More: https://digimon.net/reference_en/detail.php?directory_name=craniummon",
+   "stats": {
+    "power": 28,
+    "guard": 41,
+    "speed": 19
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-craniamon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/craniamon-x",
+   "name": "Craniamon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Craniamon with the X-Antibody. Its Black Digizoid armour is now so hard that attackers hurt themselves on it, so it carries the shield Avalon on its back, sure that it won't need it. Moves: Grand Gridr, Hjadningar Waltz. More: https://digimon.net/reference_en/detail.php?directory_name=craniummon_x",
+   "stats": {
+    "power": 35,
+    "guard": 38,
+    "speed": 15
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-craniamon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/craniamon-enbarrmon",
+   "name": "Craniamon + Enbarrmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Craniamon riding Enbarrmon, the horse it won in a duel. After many fights against each other the two trust each other fully, and together they charge with more speed and force than either has alone. Moves: Ruthless Charge. More: https://digimon.net/reference_en/detail.php?directory_name=craniummon_enbarrmon",
+   "stats": {
+    "power": 38,
+    "guard": 42,
+    "speed": 36
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-craniamon-enbarrmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/kentaurosmon",
+   "name": "Kentaurosmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Royal Knight with the body of a beast. Its red armour is hard even for a Mega to scratch, and its six legs make it amazingly quick for its size. It guards ancient ruins under the ice of the far north. Moves: Bifrost, Odin's Breath. More: https://digimon.net/reference_en/detail.php?directory_name=sleipmon",
+   "stats": {
+    "power": 28,
+    "guard": 30,
+    "speed": 30
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-kentaurosmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/kentaurosmon-x",
+   "name": "Kentaurosmon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Kentaurosmon with the X-Antibody. It now has four arms on top of its six legs, so it can shoot arrow after arrow at full gallop without a pause. Moves: Surtr Brander, Niflheimr Arrest. More: https://digimon.net/reference_en/detail.php?directory_name=sleipmon_x",
+   "stats": {
+    "power": 32,
+    "guard": 26,
+    "speed": 30
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-kentaurosmon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/leopardmon",
+   "name": "Leopardmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The best strategist of the Royal Knights; even the others admit it. It can lead a group of knights who each believe in something different. Moves: Extinction Wave, Black Aura Blast. More: https://digimon.net/reference_en/detail.php?directory_name=duftmon",
+   "stats": {
+    "power": 29,
+    "guard": 25,
+    "speed": 34
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-leopardmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/leopardmon-lm",
+   "name": "Leopardmon: Leopard Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The four-legged form Leopardmon takes when it has to go into battle itself. It races over the ground and through the air, and lays energy mines with its tail to trap the enemy. Moves: Vulcan Crusher, Blockade, Eroberung. More: https://digimon.net/reference_en/detail.php?directory_name=duftmonleopardmode",
+   "stats": {
+    "power": 30,
+    "guard": 20,
+    "speed": 38
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-leopardmon-lm/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/leopardmon-x",
+   "name": "Leopardmon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Leopardmon with the X-Antibody. Its armour has become springy Brown Digizoid, and it moves so gracefully that it slips past attacks from every side at once. Moves: Extinction Wave, Braun Nebel, Eine Billion. More: https://digimon.net/reference_en/detail.php?directory_name=duftmon_x",
+   "stats": {
+    "power": 30,
+    "guard": 20,
+    "speed": 38
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-leopardmon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/examon",
+   "name": "Examon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Royal Knight and the emperor of all dragons. Its data is so huge that old devices could not even show it. Its wings decide for themselves when to be a shield. Moves: Avalon's Gate, Pendragon's Glory, Dragonic Impact. More: https://digimon.net/reference_en/detail.php?directory_name=examon",
+   "stats": {
+    "power": 44,
+    "guard": 40,
+    "speed": 32
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-examon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/examon-x",
+   "name": "Examon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Examon with the X-Antibody. It looks more like a knight now, with a helmet and full armour, but its power no longer fits inside and storms around it as lightning. Moves: Pendragon Sparkle, Thunder Sword Bureiragaha. More: https://digimon.net/reference_en/detail.php?directory_name=examon_x",
+   "stats": {
+    "power": 47,
+    "guard": 38,
+    "speed": 31
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-examon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/gankoomon",
+   "name": "Gankoomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A stubborn Royal Knight who travels the Digital World to stop trouble early, and makes friends everywhere. It is hard on its pupil Huckmon, because it wants Huckmon to take its place one day. Moves: Tekken Seisai, Quake! Blast! Fire! Father!, Table Flip. More: https://digimon.net/reference_en/detail.php?directory_name=gankoomon",
+   "stats": {
+    "power": 37,
+    "guard": 29,
+    "speed": 22
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gankoomon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/gankoomon-x",
+   "name": "Gankoomon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Gankoomon with the X-Antibody, merged with its companion Hinukamuy. Its aura spreads out like wings, and it hits with its own iron clogs. Moves: Ultimate Sengi Tengyouken, Tetsu Geta Harite. More: https://digimon.net/reference_en/detail.php?directory_name=gankoomon_x",
+   "stats": {
+    "power": 38,
+    "guard": 30,
+    "speed": 20
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gankoomon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/jesmon",
+   "name": "Jesmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Huckmon's final form, a young Royal Knight taught by Gankoomon. It senses trouble before the others and likes to work with friends. Its helpers Atho, Rene and Por fight at its side. Moves: Judgment of the Blade, Weltgeist, Aus Generics. More: https://digimon.net/reference_en/detail.php?directory_name=jesmon",
+   "stats": {
+    "power": 32,
+    "guard": 24,
+    "speed": 32
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jesmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/jesmon-x",
+   "name": "Jesmon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Jesmon with the X-Antibody. All its armour has turned into blades that move by themselves, and its three helpers have become one. Its last sword takes away only the will to fight. Moves: Iron-Fist Judgment, Weltflugel, Ultimate Seibaken. More: https://digimon.net/reference_en/detail.php?directory_name=jesmon_x",
+   "stats": {
+    "power": 37,
+    "guard": 19,
+    "speed": 32
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jesmon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/jesmon-gx",
+   "name": "Jesmon GX",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Jesmon at its true peak, after it came through all of Gankoomon's training. Its body has turned as red as fire, it flies on wings of energy, and its gauntlet can be a sword, a fist or a shield. Moves: Seiken Meppa, Knights' Intruder. More: https://digimon.net/reference_en/detail.php?directory_name=jesmongx",
+   "stats": {
+    "power": 43,
+    "guard": 32,
+    "speed": 41
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jesmon-gx/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/alphamon-ouryuken",
+   "name": "Alphamon: Ouryuken",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Alphamon with the sword Ouryuken, which is the dragon Ouryumon in another shape. Every swing carries the whole strength of a Mega, so hardly anyone could lift it, and hardly anyone survives it. Moves: Ultimate Ouryuken, Digitalize of Soul. More: https://digimon.net/reference_en/detail.php?directory_name=alphamon%3Aouryuken",
+   "stats": {
+    "power": 45,
+    "guard": 34,
+    "speed": 37
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-alphamon-ouryuken/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/omnimon-x",
+   "name": "Omnimon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Omnimon with the X-Antibody. It sees what is about to happen in a fight and answers at once, so in theory nobody can beat it. In the worst danger its sword doesn't cut things but erases them. Moves: Supreme Cannon, Transcendent Sword, All Delete. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon-x",
+   "stats": {
+    "power": 42,
+    "guard": 37,
+    "speed": 37
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-omnimon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/omnimon-sw",
+   "name": "Omnimon Shuang Wu",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A special Omnimon that doubles up its weapons: it fights with two swords or with two cannons, and switches between them as the battle demands. Moves: Dual Cannon Divine Punishment, Double Annihilation Slash. More: https://wikimon.net/Omegamon_Shuang_Wu",
+   "stats": {
+    "power": 43,
+    "guard": 33,
+    "speed": 40
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "me/level/2i3izf",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-omnimon-sw/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/magnamon-x",
+   "name": "Magnamon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Magnamon with the X-Antibody. Its super-metal is part of its body now and can be trained like muscle. When it turns to Gold Digizoid, nothing gets through. Moves: Plasma Shot, Shining Gold Solar Storm. More: https://digimon.net/reference_en/detail.php?directory_name=magnamon_x",
+   "stats": {
+    "power": 28,
+    "guard": 41,
+    "speed": 19
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-magnamon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/gallantmon-x",
+   "name": "Gallantmon X",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Gallantmon with the X-Antibody. As a reward for its loyalty in many holy battles it carries armour, lance and shield of the finest metals there are. They say it gave its red cape to a heroic Leomon. Moves: Zeig Saber, Shield of the Just. More: https://digimon.net/reference_en/detail.php?directory_name=dukemon_x",
+   "stats": {
+    "power": 33,
+    "guard": 32,
+    "speed": 23
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gallantmon-x/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/gallantmon-grani",
+   "name": "Gallantmon + Grani",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Gallantmon riding Grani, a flying craft that people built as a digital weapon. The knight who fought on the ground now rules the sky as well. Moves: Dragon Driver, Yuggoth Blaster. More: https://wikimon.net/Dukemon_%2B_Grani",
+   "stats": {
+    "power": 33,
+    "guard": 28,
+    "speed": 27
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gallantmon-grani/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/medievalgallantmon",
+   "name": "MedievalGallantmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The legendary hero of Witchelny, a world of magic. Long ago it appeared from nowhere and drove off the invaders. It leads warriors who fight with wind magic, and carries the magic lance Dynas. Moves: Rage of Wyvern, Final Crest. More: https://digimon.net/reference_en/detail.php?directory_name=medievaldukemon",
+   "stats": {
+    "power": 33,
+    "guard": 26,
+    "speed": 29
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-medievalgallantmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/goldveedramon",
+   "name": "GoldVeedramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "What Veemon becomes with the Digi-Egg of Destiny, a very rare Armor form. Its golden body lights up the dark corners of the Net, and in a tight spot it is as strong as a Mega. Moves: V-Nova Blast. More: https://digimon.net/reference_en/detail.php?directory_name=goldv-dramon",
+   "stats": {
+    "power": 27,
+    "guard": 14,
+    "speed": 21
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-goldveedramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/masterveedramon",
+   "name": "MasterVeedramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Veedramon that has woken up to its true power. It is the best that a Veedramon can become without evolving further. Moves: V-Nova Blast, Hammer Punch. More: https://wikimon.net/Master_V-dramon",
+   "stats": {
+    "power": 14,
+    "guard": 10,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-masterveedramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/redveedramon",
+   "name": "RedVeedramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "They say a Veedramon swallowed up by anger starts to glow red and turns into this. Moves: V-Nova Blast, Hammer Punch. More: https://wikimon.net/Red_V-dramon",
+   "stats": {
+    "power": 16,
+    "guard": 8,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dragons-roar"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-redveedramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/veedramon-black",
+   "name": "Veedramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Veedramon in dark blue and black, and even wilder than the blue one. Moves: V-Nova Blast, Hammer Punch. More: https://wikimon.net/V-dramon_(Black)",
+   "stats": {
+    "power": 15,
+    "guard": 8,
+    "speed": 9
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-veedramon-black/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
   }
  ],
  "traits": [
