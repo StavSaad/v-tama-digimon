@@ -29986,7 +29986,7 @@
    "id": "v-tama/digimon/turuiemon",
    "name": "Turuiemon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A rabbit martial artist from the Chinese mountains who hunts the viruses that spread by e-mail. It has great talent but still much to learn, and fights with iron claws and high leaps in a style of its own. Moves: Gauntlet Claw. More: https://digimon.net/reference_en/detail.php?directory_name=turuiemon",
    "stats": {
     "power": 11,
@@ -29998,12 +29998,47 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "adult",
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-turuiemon/idle_1.png"
+     "sprites/digimon-turuiemon.png#0,0,91,91",
+     "sprites/digimon-turuiemon.png#0,0,91,91",
+     "sprites/digimon-turuiemon.png#91,0,91,91",
+     "sprites/digimon-turuiemon.png#91,0,91,91",
+     "sprites/digimon-turuiemon.png#182,0,91,91",
+     "sprites/digimon-turuiemon.png#182,0,91,91",
+     "sprites/digimon-turuiemon.png#273,0,91,91",
+     "sprites/digimon-turuiemon.png#273,0,91,91",
+     "sprites/digimon-turuiemon.png#364,0,91,91",
+     "sprites/digimon-turuiemon.png#364,0,91,91",
+     "sprites/digimon-turuiemon.png#455,0,91,91",
+     "sprites/digimon-turuiemon.png#455,0,91,91",
+     "sprites/digimon-turuiemon.png#546,0,91,91",
+     "sprites/digimon-turuiemon.png#546,0,91,91",
+     "sprites/digimon-turuiemon.png#637,0,91,91",
+     "sprites/digimon-turuiemon.png#637,0,91,91",
+     "sprites/digimon-turuiemon.png#0,0,91,91",
+     "sprites/digimon-turuiemon.png#0,0,91,91",
+     "sprites/digimon-turuiemon.png#91,0,91,91",
+     "sprites/digimon-turuiemon.png#91,0,91,91",
+     "sprites/digimon-turuiemon.png#182,0,91,91",
+     "sprites/digimon-turuiemon.png#182,0,91,91",
+     "sprites/digimon-turuiemon.png#0,91,91,91",
+     "sprites/digimon-turuiemon.png#0,91,91,91",
+     "sprites/digimon-turuiemon.png#364,0,91,91",
+     "sprites/digimon-turuiemon.png#364,0,91,91",
+     "sprites/digimon-turuiemon.png#455,0,91,91",
+     "sprites/digimon-turuiemon.png#455,0,91,91",
+     "sprites/digimon-turuiemon.png#546,0,91,91",
+     "sprites/digimon-turuiemon.png#546,0,91,91",
+     "sprites/digimon-turuiemon.png#637,0,91,91",
+     "sprites/digimon-turuiemon.png#637,0,91,91"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/wendigomon",
@@ -35286,6 +35321,200 @@
     ]
    },
    "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/ketomon",
+   "name": "Ketomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A slime baby whose big eyes can tell whether another Digimon is good or brutal, so it warns its friends early. Cornered, it bursts into tears that sting like acid. Moves: Poppin' Tear. More: https://digimon.net/reference_en/detail.php?directory_name=ketomon",
+   "stats": {
+    "power": 1,
+    "guard": 1,
+    "speed": 2
+   },
+   "traits": [
+    "v-tama/traits/attribute/no-data",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "hatchling",
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ketomon.png#0,0,46,47",
+     "sprites/digimon-ketomon.png#0,0,46,47",
+     "sprites/digimon-ketomon.png#46,0,46,47",
+     "sprites/digimon-ketomon.png#46,0,46,47",
+     "sprites/digimon-ketomon.png#92,0,46,47",
+     "sprites/digimon-ketomon.png#92,0,46,47",
+     "sprites/digimon-ketomon.png#138,0,46,47",
+     "sprites/digimon-ketomon.png#138,0,46,47",
+     "sprites/digimon-ketomon.png#184,0,46,47",
+     "sprites/digimon-ketomon.png#184,0,46,47",
+     "sprites/digimon-ketomon.png#230,0,46,47",
+     "sprites/digimon-ketomon.png#230,0,46,47",
+     "sprites/digimon-ketomon.png#276,0,46,47",
+     "sprites/digimon-ketomon.png#276,0,46,47",
+     "sprites/digimon-ketomon.png#322,0,46,47",
+     "sprites/digimon-ketomon.png#322,0,46,47",
+     "sprites/digimon-ketomon.png#0,0,46,47",
+     "sprites/digimon-ketomon.png#0,0,46,47",
+     "sprites/digimon-ketomon.png#46,0,46,47",
+     "sprites/digimon-ketomon.png#46,0,46,47",
+     "sprites/digimon-ketomon.png#92,0,46,47",
+     "sprites/digimon-ketomon.png#92,0,46,47",
+     "sprites/digimon-ketomon.png#0,47,46,47",
+     "sprites/digimon-ketomon.png#0,47,46,47",
+     "sprites/digimon-ketomon.png#184,0,46,47",
+     "sprites/digimon-ketomon.png#184,0,46,47",
+     "sprites/digimon-ketomon.png#230,0,46,47",
+     "sprites/digimon-ketomon.png#230,0,46,47",
+     "sprites/digimon-ketomon.png#276,0,46,47",
+     "sprites/digimon-ketomon.png#276,0,46,47",
+     "sprites/digimon-ketomon.png#322,0,46,47",
+     "sprites/digimon-ketomon.png#322,0,46,47"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/hopmon",
+   "name": "Hopmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A baby dragon covered in scales too tiny to see, so it is tougher than it looks. It has got over its fears and already can't stand anything wicked. It bounces like a rubber ball and hits with its bottom. Moves: Hop Hip. More: https://digimon.net/reference_en/detail.php?directory_name=hopmon",
+   "stats": {
+    "power": 3,
+    "guard": 3,
+    "speed": 2
+   },
+   "traits": [
+    "v-tama/traits/attribute/no-data",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "toddler",
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-hopmon.png#0,0,50,50",
+     "sprites/digimon-hopmon.png#0,0,50,50",
+     "sprites/digimon-hopmon.png#50,0,50,50",
+     "sprites/digimon-hopmon.png#50,0,50,50",
+     "sprites/digimon-hopmon.png#100,0,50,50",
+     "sprites/digimon-hopmon.png#100,0,50,50",
+     "sprites/digimon-hopmon.png#150,0,50,50",
+     "sprites/digimon-hopmon.png#150,0,50,50",
+     "sprites/digimon-hopmon.png#200,0,50,50",
+     "sprites/digimon-hopmon.png#200,0,50,50",
+     "sprites/digimon-hopmon.png#250,0,50,50",
+     "sprites/digimon-hopmon.png#250,0,50,50",
+     "sprites/digimon-hopmon.png#300,0,50,50",
+     "sprites/digimon-hopmon.png#300,0,50,50",
+     "sprites/digimon-hopmon.png#350,0,50,50",
+     "sprites/digimon-hopmon.png#350,0,50,50",
+     "sprites/digimon-hopmon.png#0,0,50,50",
+     "sprites/digimon-hopmon.png#0,0,50,50",
+     "sprites/digimon-hopmon.png#50,0,50,50",
+     "sprites/digimon-hopmon.png#50,0,50,50",
+     "sprites/digimon-hopmon.png#0,50,50,50",
+     "sprites/digimon-hopmon.png#0,50,50,50",
+     "sprites/digimon-hopmon.png#50,50,50,50",
+     "sprites/digimon-hopmon.png#50,50,50,50",
+     "sprites/digimon-hopmon.png#100,50,50,50",
+     "sprites/digimon-hopmon.png#100,50,50,50",
+     "sprites/digimon-hopmon.png#150,50,50,50",
+     "sprites/digimon-hopmon.png#150,50,50,50",
+     "sprites/digimon-hopmon.png#200,50,50,50",
+     "sprites/digimon-hopmon.png#200,50,50,50",
+     "sprites/digimon-hopmon.png#350,0,50,50",
+     "sprites/digimon-hopmon.png#350,0,50,50"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/strikedramon",
+   "name": "Strikedramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A dragon commando that hopes to join the Virus Busters. It is kind at heart, but the sight of a Virus Digimon sends it into a rage that only ends when nothing is left. Its red hair then burns with pale fire. Moves: Fang Strike. More: https://digimon.net/reference_en/detail.php?directory_name=strikedramon",
+   "stats": {
+    "power": 13,
+    "guard": 8,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "adult",
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-strikedramon.png#0,0,68,89",
+     "sprites/digimon-strikedramon.png#0,0,68,89",
+     "sprites/digimon-strikedramon.png#68,0,68,89",
+     "sprites/digimon-strikedramon.png#68,0,68,89",
+     "sprites/digimon-strikedramon.png#136,0,68,89",
+     "sprites/digimon-strikedramon.png#136,0,68,89",
+     "sprites/digimon-strikedramon.png#204,0,68,89",
+     "sprites/digimon-strikedramon.png#204,0,68,89",
+     "sprites/digimon-strikedramon.png#272,0,68,89",
+     "sprites/digimon-strikedramon.png#272,0,68,89",
+     "sprites/digimon-strikedramon.png#340,0,68,89",
+     "sprites/digimon-strikedramon.png#340,0,68,89",
+     "sprites/digimon-strikedramon.png#408,0,68,89",
+     "sprites/digimon-strikedramon.png#408,0,68,89",
+     "sprites/digimon-strikedramon.png#476,0,68,89",
+     "sprites/digimon-strikedramon.png#476,0,68,89",
+     "sprites/digimon-strikedramon.png#0,0,68,89",
+     "sprites/digimon-strikedramon.png#0,0,68,89",
+     "sprites/digimon-strikedramon.png#68,0,68,89",
+     "sprites/digimon-strikedramon.png#68,0,68,89",
+     "sprites/digimon-strikedramon.png#136,0,68,89",
+     "sprites/digimon-strikedramon.png#136,0,68,89",
+     "sprites/digimon-strikedramon.png#204,0,68,89",
+     "sprites/digimon-strikedramon.png#204,0,68,89",
+     "sprites/digimon-strikedramon.png#272,0,68,89",
+     "sprites/digimon-strikedramon.png#272,0,68,89",
+     "sprites/digimon-strikedramon.png#340,0,68,89",
+     "sprites/digimon-strikedramon.png#340,0,68,89",
+     "sprites/digimon-strikedramon.png#408,0,68,89",
+     "sprites/digimon-strikedramon.png#408,0,68,89",
+     "sprites/digimon-strikedramon.png#476,0,68,89",
+     "sprites/digimon-strikedramon.png#476,0,68,89"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/egg/fearless",
+   "name": "Fearless Egg",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "",
+   "stats": {
+    "power": 0,
+    "guard": 0,
+    "speed": 0
+   },
+   "traits": [],
+   "usual": "egg",
+   "sprites": {
+    "idle": [
+     "sprites/egg-fearless/idle_1.png"
+    ]
+   }
   }
  ],
  "traits": [
