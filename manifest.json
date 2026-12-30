@@ -7,8 +7,8 @@
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
-  "monsters": 473,
-  "trees": 23,
+  "monsters": 477,
+  "trees": 24,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -39,7 +39,8 @@
    "v-tama/lines/falcomon",
    "v-tama/line/starry",
    "v-tama/line/d-brigade",
-   "v-tama/line/leomon"
+   "v-tama/line/leomon",
+   "v-tama/line/monodramon"
   ]
  },
  "needs": []
