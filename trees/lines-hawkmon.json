@@ -55,18 +55,6 @@
      }
     },
     {
-     "to": "v-tama/digimon/shurimon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/lillymon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
      "to": "v-tama/digimon/kokatorimon",
      "when": {
       "mistakesMin": 4
@@ -145,12 +133,6 @@
   },
   {
    "m": "v-tama/digimon/hippogryphonmon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/shurimon",
    "level": "elder",
    "hours": null,
    "next": []
