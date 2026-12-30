@@ -8,7 +8,7 @@
  "created": "2026-12-29",
  "contains": {
   "monsters": 477,
-  "trees": 24,
+  "trees": 20,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -36,11 +36,7 @@
    "v-tama/lines/ghostmon",
    "v-tama/lines/keramon",
    "v-tama/lines/armes",
-   "v-tama/lines/falcomon",
-   "v-tama/line/starry",
-   "v-tama/line/d-brigade",
-   "v-tama/line/leomon",
-   "v-tama/line/monodramon"
+   "v-tama/line/leomon"
   ]
  },
  "needs": []
