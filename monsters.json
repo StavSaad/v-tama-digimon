@@ -2283,7 +2283,7 @@
    "id": "v-tama/digimon/omnimon",
    "name": "Omnimon",
    "creator": "v-tama",
-   "version": 16,
+   "version": 17,
    "look": "A Royal Knight born when WarGreymon and MetalGarurumon fused through the wish of people who hoped for good. It carries a sword on one arm and a freezing cannon on the other, and suits any battle. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon",
    "stats": {
     "power": 37,
@@ -2336,6 +2336,9 @@
       1,
       8
      ]
+    },
+    "attack": {
+     "fps": 12
     }
    },
    "sprites": {
@@ -2397,6 +2400,41 @@
      "sprites/digimon-omnimon.png#399,682,133,106",
      "sprites/digimon-omnimon.png#532,682,133,106",
      "sprites/digimon-omnimon.png#665,682,133,106"
+    ],
+    "attack": [
+     "sprites/digimon-omnimon.png#0,788,995,163",
+     "sprites/digimon-omnimon.png#0,951,995,163",
+     "sprites/digimon-omnimon.png#0,1114,995,163",
+     "sprites/digimon-omnimon.png#0,1277,995,163",
+     "sprites/digimon-omnimon.png#0,1440,995,163",
+     "sprites/digimon-omnimon.png#0,1603,995,163",
+     "sprites/digimon-omnimon.png#0,1766,995,163",
+     "sprites/digimon-omnimon.png#0,1929,995,163",
+     "sprites/digimon-omnimon.png#0,2092,995,163",
+     "sprites/digimon-omnimon.png#0,2255,995,163",
+     "sprites/digimon-omnimon.png#0,2418,995,163",
+     "sprites/digimon-omnimon.png#0,2581,995,163",
+     "sprites/digimon-omnimon.png#0,2744,995,163",
+     "sprites/digimon-omnimon.png#0,2907,995,163",
+     "sprites/digimon-omnimon.png#0,3070,995,163",
+     "sprites/digimon-omnimon.png#0,3233,995,163",
+     "sprites/digimon-omnimon.png#0,3396,995,163",
+     "sprites/digimon-omnimon.png#0,3559,995,163",
+     "sprites/digimon-omnimon.png#0,3722,995,163",
+     "sprites/digimon-omnimon.png#0,3885,995,163",
+     "sprites/digimon-omnimon.png#0,4048,995,163",
+     "sprites/digimon-omnimon.png#0,4211,995,163",
+     "sprites/digimon-omnimon.png#0,4374,995,163",
+     "sprites/digimon-omnimon.png#0,4537,995,163",
+     "sprites/digimon-omnimon.png#0,4700,995,163",
+     "sprites/digimon-omnimon.png#0,4863,995,163",
+     "sprites/digimon-omnimon.png#0,5026,995,163",
+     "sprites/digimon-omnimon.png#0,5189,995,163",
+     "sprites/digimon-omnimon.png#0,5352,995,163",
+     "sprites/digimon-omnimon.png#0,5515,995,163",
+     "sprites/digimon-omnimon.png#0,5678,995,163",
+     "sprites/digimon-omnimon.png#0,5841,995,163",
+     "sprites/digimon-omnimon.png#0,6004,995,163"
     ]
    }
   },
