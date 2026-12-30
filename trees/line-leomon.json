@@ -34,10 +34,6 @@
      "when": {
       "trainingsMin": 6
      }
-    },
-    {
-     "to": "v-tama/digimon/grapleomon",
-     "when": {}
     }
    ]
   },
@@ -77,67 +73,7 @@
    "m": "v-tama/digimon/iceleomon",
    "level": "elder",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/saberleomon",
-     "when": {
-      "winsMin": 8
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/grapleomon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/bancholeomon",
-     "when": {
-      "rate": {
-       "min": 80,
-       "games": 10
-      }
-     }
-    },
-    {
-     "to": "v-tama/digimon/marsmon",
-     "when": {
-      "trainingsMin": 12
-     }
-    },
-    {
-     "to": "v-tama/digimon/saberleomon",
-     "when": {
-      "winsMin": 8
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/saberleomon",
-   "level": "legend",
-   "hours": null,
    "next": []
-  },
-  {
-   "m": "v-tama/digimon/bancholeomon",
-   "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/murasamemon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/habakirimon",
-     "when": {
-      "winsMin": 10
-     }
-    }
-   ]
   },
   {
    "m": "v-tama/digimon/popomon",
@@ -173,12 +109,6 @@
      }
     },
     {
-     "to": "v-tama/digimon/cougarmon",
-     "when": {
-      "winsMin": 5
-     }
-    },
-    {
      "to": "v-tama/digimon/liamon",
      "when": {
       "trainingsMin": 6
@@ -191,23 +121,6 @@
    ]
   },
   {
-   "m": "v-tama/digimon/cougarmon",
-   "level": "adult",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/murasamemon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/habakirimon",
-   "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
    "m": "v-tama/digimon/liamon",
    "level": "adult",
    "hours": null,
@@ -217,12 +130,6 @@
      "when": {}
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/marsmon",
-   "level": "legend",
-   "hours": null,
-   "next": []
   }
  ],
  "levels": {
