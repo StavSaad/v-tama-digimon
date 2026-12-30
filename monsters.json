@@ -32931,6 +32931,40 @@
    }
   },
   {
+   "id": "v-tama/digimon/blackgaogamon",
+   "name": "BlackGaogamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Gaogamon that turned black when Black Digitron got into its evolution. It takes hits better than the blue one but is not as fast. Red gloves guard its full-grown claws. Moves: Dash Double Claw, Gaoga Hound, Spiral Blow. More: https://digimon.net/reference_en/detail.php?directory_name=blackgaogamon",
+   "stats": {
+    "power": 12,
+    "guard": 9,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "adult",
+   "animation": {
+    "idle": {
+     "fps": 8
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-blackgaogamon.png#0,0,83,81",
+     "sprites/digimon-blackgaogamon.png#83,0,83,81",
+     "sprites/digimon-blackgaogamon.png#166,0,83,81",
+     "sprites/digimon-blackgaogamon.png#249,0,83,81",
+     "sprites/digimon-blackgaogamon.png#332,0,83,81",
+     "sprites/digimon-blackgaogamon.png#249,0,83,81",
+     "sprites/digimon-blackgaogamon.png#166,0,83,81",
+     "sprites/digimon-blackgaogamon.png#83,0,83,81"
+    ]
+   }
+  },
+  {
    "id": "v-tama/digimon/gaomon",
    "name": "Gaomon",
    "creator": "v-tama",
@@ -33377,6 +33411,40 @@
      "sprites/digimon-machgaogamon.png#261,0,87,99",
      "sprites/digimon-machgaogamon.png#174,0,87,99",
      "sprites/digimon-machgaogamon.png#87,0,87,99"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/blackmachgaogamon",
+   "name": "BlackMachGaogamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A MachGaogamon that turned black through Black Digitron. Its top speed is lower than the blue one's, but it can stay in the air for longer. Moves: Gaoga Tornado, Winning Knuckle, Howling Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=blackmachgaogamon",
+   "stats": {
+    "power": 20,
+    "guard": 17,
+    "speed": 19
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "elder",
+   "animation": {
+    "idle": {
+     "fps": 8
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-blackmachgaogamon.png#0,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#87,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#174,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#261,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#348,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#261,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#174,0,87,99",
+     "sprites/digimon-blackmachgaogamon.png#87,0,87,99"
     ]
    }
   },
