@@ -248,22 +248,11 @@
    "m": "v-tama/digimon/snimon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/scorpiomon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/yanmamon",
    "level": "adult",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/scorpiomon",
-   "level": "elder",
    "hours": null,
    "next": []
   }
