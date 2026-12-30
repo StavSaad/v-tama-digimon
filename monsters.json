@@ -2511,7 +2511,7 @@
    "id": "v-tama/digimon/victorygreymon",
    "name": "VictoryGreymon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A heroic cousin of WarGreymon with an enormous sword that smashes rather than cuts. The blade splits in two to arm both hands. It is thought to come from an egg given man-made data. Moves: Dramon Breaker, Trident Gaia, Victory Charge. More: https://digimon.net/reference_en/detail.php?directory_name=victorygreymon",
    "stats": {
     "power": 34,
@@ -2523,12 +2523,47 @@
     "v-tama/traits/field/dragons-roar"
    ],
    "usual": "legend",
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-victorygreymon/idle_1.png"
+     "sprites/digimon-victorygreymon.png#0,0,119,156",
+     "sprites/digimon-victorygreymon.png#0,0,119,156",
+     "sprites/digimon-victorygreymon.png#119,0,119,156",
+     "sprites/digimon-victorygreymon.png#119,0,119,156",
+     "sprites/digimon-victorygreymon.png#238,0,119,156",
+     "sprites/digimon-victorygreymon.png#238,0,119,156",
+     "sprites/digimon-victorygreymon.png#357,0,119,156",
+     "sprites/digimon-victorygreymon.png#357,0,119,156",
+     "sprites/digimon-victorygreymon.png#476,0,119,156",
+     "sprites/digimon-victorygreymon.png#476,0,119,156",
+     "sprites/digimon-victorygreymon.png#595,0,119,156",
+     "sprites/digimon-victorygreymon.png#595,0,119,156",
+     "sprites/digimon-victorygreymon.png#714,0,119,156",
+     "sprites/digimon-victorygreymon.png#714,0,119,156",
+     "sprites/digimon-victorygreymon.png#833,0,119,156",
+     "sprites/digimon-victorygreymon.png#833,0,119,156",
+     "sprites/digimon-victorygreymon.png#0,156,119,156",
+     "sprites/digimon-victorygreymon.png#0,156,119,156",
+     "sprites/digimon-victorygreymon.png#119,156,119,156",
+     "sprites/digimon-victorygreymon.png#119,156,119,156",
+     "sprites/digimon-victorygreymon.png#238,156,119,156",
+     "sprites/digimon-victorygreymon.png#238,156,119,156",
+     "sprites/digimon-victorygreymon.png#357,156,119,156",
+     "sprites/digimon-victorygreymon.png#357,156,119,156",
+     "sprites/digimon-victorygreymon.png#476,156,119,156",
+     "sprites/digimon-victorygreymon.png#476,156,119,156",
+     "sprites/digimon-victorygreymon.png#595,156,119,156",
+     "sprites/digimon-victorygreymon.png#595,156,119,156",
+     "sprites/digimon-victorygreymon.png#714,156,119,156",
+     "sprites/digimon-victorygreymon.png#714,156,119,156",
+     "sprites/digimon-victorygreymon.png#833,156,119,156",
+     "sprites/digimon-victorygreymon.png#833,156,119,156"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/blitzgreymon",

@@ -106,6 +106,13 @@
       "winsMin": 8,
       "mistakesMax": 3
      }
+    },
+    {
+     "to": "v-tama/digimon/victorygreymon",
+     "when": {
+      "trainingsMin": 8,
+      "winsMin": 5
+     }
     }
    ]
   },
@@ -124,6 +131,12 @@
      }
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/victorygreymon",
+   "level": "legend",
+   "hours": null,
+   "next": []
   },
   {
    "m": "v-tama/egg/brave",
