@@ -32623,6 +32623,130 @@
    }
   },
   {
+   "id": "v-tama/digimon/modokibetamon",
+   "name": "ModokiBetamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "It looks almost exactly like Betamon, but it is very rare. It lives quietly in calm wetlands and, unlike its double, can steer the water around it. Moves: Aqua Tower, Blade Fin. More: https://digimon.net/reference_en/detail.php?directory_name=modokibetamon",
+   "stats": {
+    "power": 5,
+    "guard": 5,
+    "speed": 6
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "youngster",
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-modokibetamon.png#0,0,58,54",
+     "sprites/digimon-modokibetamon.png#0,0,58,54",
+     "sprites/digimon-modokibetamon.png#58,0,58,54",
+     "sprites/digimon-modokibetamon.png#58,0,58,54",
+     "sprites/digimon-modokibetamon.png#116,0,58,54",
+     "sprites/digimon-modokibetamon.png#116,0,58,54",
+     "sprites/digimon-modokibetamon.png#174,0,58,54",
+     "sprites/digimon-modokibetamon.png#174,0,58,54",
+     "sprites/digimon-modokibetamon.png#232,0,58,54",
+     "sprites/digimon-modokibetamon.png#232,0,58,54",
+     "sprites/digimon-modokibetamon.png#290,0,58,54",
+     "sprites/digimon-modokibetamon.png#290,0,58,54",
+     "sprites/digimon-modokibetamon.png#348,0,58,54",
+     "sprites/digimon-modokibetamon.png#348,0,58,54",
+     "sprites/digimon-modokibetamon.png#406,0,58,54",
+     "sprites/digimon-modokibetamon.png#406,0,58,54"
+    ],
+    "walk": [
+     "sprites/digimon-modokibetamon.png#0,54,54,52",
+     "sprites/digimon-modokibetamon.png#54,54,54,52",
+     "sprites/digimon-modokibetamon.png#108,54,54,52",
+     "sprites/digimon-modokibetamon.png#162,54,54,52",
+     "sprites/digimon-modokibetamon.png#216,54,54,52",
+     "sprites/digimon-modokibetamon.png#270,54,54,52",
+     "sprites/digimon-modokibetamon.png#324,54,54,52",
+     "sprites/digimon-modokibetamon.png#378,54,54,52",
+     "sprites/digimon-modokibetamon.png#432,54,54,52",
+     "sprites/digimon-modokibetamon.png#486,54,54,52",
+     "sprites/digimon-modokibetamon.png#540,54,54,52",
+     "sprites/digimon-modokibetamon.png#594,54,54,52"
+    ],
+    "attack": [
+     "sprites/digimon-modokibetamon.png#0,106,208,156",
+     "sprites/digimon-modokibetamon.png#208,106,208,156",
+     "sprites/digimon-modokibetamon.png#416,106,208,156",
+     "sprites/digimon-modokibetamon.png#624,106,208,156",
+     "sprites/digimon-modokibetamon.png#832,106,208,156",
+     "sprites/digimon-modokibetamon.png#0,262,208,156",
+     "sprites/digimon-modokibetamon.png#208,262,208,156",
+     "sprites/digimon-modokibetamon.png#416,262,208,156",
+     "sprites/digimon-modokibetamon.png#624,262,208,156",
+     "sprites/digimon-modokibetamon.png#832,262,208,156",
+     "sprites/digimon-modokibetamon.png#0,418,208,156",
+     "sprites/digimon-modokibetamon.png#208,418,208,156",
+     "sprites/digimon-modokibetamon.png#416,418,208,156",
+     "sprites/digimon-modokibetamon.png#624,418,208,156",
+     "sprites/digimon-modokibetamon.png#832,418,208,156",
+     "sprites/digimon-modokibetamon.png#0,106,208,156"
+    ],
+    "defeat": [
+     "sprites/digimon-modokibetamon.png#0,574,74,70",
+     "sprites/digimon-modokibetamon.png#74,574,74,70",
+     "sprites/digimon-modokibetamon.png#148,574,74,70",
+     "sprites/digimon-modokibetamon.png#222,574,74,70",
+     "sprites/digimon-modokibetamon.png#296,574,74,70",
+     "sprites/digimon-modokibetamon.png#370,574,74,70",
+     "sprites/digimon-modokibetamon.png#444,574,74,70",
+     "sprites/digimon-modokibetamon.png#518,574,74,70",
+     "sprites/digimon-modokibetamon.png#592,574,74,70",
+     "sprites/digimon-modokibetamon.png#666,574,74,70",
+     "sprites/digimon-modokibetamon.png#740,574,74,70",
+     "sprites/digimon-modokibetamon.png#814,574,74,70",
+     "sprites/digimon-modokibetamon.png#814,574,74,70",
+     "sprites/digimon-modokibetamon.png#814,574,74,70",
+     "sprites/digimon-modokibetamon.png#888,574,74,70",
+     "sprites/digimon-modokibetamon.png#962,574,74,70",
+     "sprites/digimon-modokibetamon.png#1036,574,74,70",
+     "sprites/digimon-modokibetamon.png#1110,574,74,70"
+    ]
+   }
+  },
+  {
    "id": "v-tama/digimon/blossomon",
    "name": "Blossomon",
    "creator": "v-tama",
