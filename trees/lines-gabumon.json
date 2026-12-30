@@ -215,6 +215,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/blackgaogamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/gaogamon",
      "when": {}
     }
@@ -263,6 +269,23 @@
   {
    "m": "v-tama/digimon/miragegaogamon-bm",
    "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/blackgaogamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/blackmachgaogamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/blackmachgaogamon",
+   "level": "elder",
    "hours": null,
    "next": []
   },
