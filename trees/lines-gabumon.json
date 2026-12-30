@@ -163,7 +163,17 @@
    "m": "v-tama/digimon/blackmetalgarurumon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/omnimon-zwart",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/blackwargreymon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/psychemon",
@@ -280,6 +290,12 @@
   },
   {
    "m": "v-tama/digimon/omnimon",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/omnimon-zwart",
    "level": "me/level/2i3izf",
    "hours": null,
    "next": []
