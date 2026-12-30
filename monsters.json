@@ -13808,7 +13808,7 @@
    "id": "v-tama/digimon/chrysalimon",
    "name": "Chrysalimon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A cocoon stage in which Keramon stores energy for a stronger form. It cannot move, but it has a hard shell and tentacles that destroy data. Moves: Data Crusher. More: https://digimon.net/reference_en/detail.php?directory_name=chrysalimon",
    "stats": {
     "power": 3,
@@ -13823,19 +13823,108 @@
    "usual": "adult",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-chrysalimon.png#0,0,71,77",
-     "sprites/digimon-chrysalimon.png#71,0,71,77",
-     "sprites/digimon-chrysalimon.png#142,0,71,77",
-     "sprites/digimon-chrysalimon.png#213,0,71,77",
-     "sprites/digimon-chrysalimon.png#284,0,71,77",
-     "sprites/digimon-chrysalimon.png#355,0,71,77",
-     "sprites/digimon-chrysalimon.png#426,0,71,77",
-     "sprites/digimon-chrysalimon.png#497,0,71,77"
+     "sprites/digimon-chrysalimon.png#0,0,80,80",
+     "sprites/digimon-chrysalimon.png#0,0,80,80",
+     "sprites/digimon-chrysalimon.png#80,0,80,80",
+     "sprites/digimon-chrysalimon.png#80,0,80,80",
+     "sprites/digimon-chrysalimon.png#160,0,80,80",
+     "sprites/digimon-chrysalimon.png#160,0,80,80",
+     "sprites/digimon-chrysalimon.png#240,0,80,80",
+     "sprites/digimon-chrysalimon.png#240,0,80,80",
+     "sprites/digimon-chrysalimon.png#320,0,80,80",
+     "sprites/digimon-chrysalimon.png#320,0,80,80",
+     "sprites/digimon-chrysalimon.png#240,0,80,80",
+     "sprites/digimon-chrysalimon.png#240,0,80,80",
+     "sprites/digimon-chrysalimon.png#160,0,80,80",
+     "sprites/digimon-chrysalimon.png#160,0,80,80",
+     "sprites/digimon-chrysalimon.png#80,0,80,80",
+     "sprites/digimon-chrysalimon.png#80,0,80,80"
+    ],
+    "walk": [
+     "sprites/digimon-chrysalimon.png#0,80,210,84",
+     "sprites/digimon-chrysalimon.png#210,80,210,84",
+     "sprites/digimon-chrysalimon.png#420,80,210,84",
+     "sprites/digimon-chrysalimon.png#630,80,210,84",
+     "sprites/digimon-chrysalimon.png#840,80,210,84",
+     "sprites/digimon-chrysalimon.png#0,164,210,84",
+     "sprites/digimon-chrysalimon.png#210,164,210,84",
+     "sprites/digimon-chrysalimon.png#420,164,210,84",
+     "sprites/digimon-chrysalimon.png#630,164,210,84",
+     "sprites/digimon-chrysalimon.png#840,164,210,84",
+     "sprites/digimon-chrysalimon.png#0,248,210,84",
+     "sprites/digimon-chrysalimon.png#210,248,210,84"
+    ],
+    "attack": [
+     "sprites/digimon-chrysalimon.png#0,332,210,84",
+     "sprites/digimon-chrysalimon.png#210,332,210,84",
+     "sprites/digimon-chrysalimon.png#420,332,210,84",
+     "sprites/digimon-chrysalimon.png#420,332,210,84",
+     "sprites/digimon-chrysalimon.png#630,332,210,84",
+     "sprites/digimon-chrysalimon.png#840,332,210,84",
+     "sprites/digimon-chrysalimon.png#0,416,210,84",
+     "sprites/digimon-chrysalimon.png#210,416,210,84",
+     "sprites/digimon-chrysalimon.png#420,416,210,84",
+     "sprites/digimon-chrysalimon.png#630,416,210,84",
+     "sprites/digimon-chrysalimon.png#840,416,210,84",
+     "sprites/digimon-chrysalimon.png#0,500,210,84",
+     "sprites/digimon-chrysalimon.png#210,500,210,84",
+     "sprites/digimon-chrysalimon.png#420,500,210,84",
+     "sprites/digimon-chrysalimon.png#630,500,210,84",
+     "sprites/digimon-chrysalimon.png#840,500,210,84"
+    ],
+    "defeat": [
+     "sprites/digimon-chrysalimon.png#0,584,210,84",
+     "sprites/digimon-chrysalimon.png#210,584,210,84",
+     "sprites/digimon-chrysalimon.png#210,584,210,84",
+     "sprites/digimon-chrysalimon.png#420,584,210,84",
+     "sprites/digimon-chrysalimon.png#630,584,210,84",
+     "sprites/digimon-chrysalimon.png#840,584,210,84",
+     "sprites/digimon-chrysalimon.png#0,668,210,84",
+     "sprites/digimon-chrysalimon.png#210,668,210,84",
+     "sprites/digimon-chrysalimon.png#420,668,210,84",
+     "sprites/digimon-chrysalimon.png#0,668,210,84",
+     "sprites/digimon-chrysalimon.png#0,668,210,84",
+     "sprites/digimon-chrysalimon.png#0,668,210,84",
+     "sprites/digimon-chrysalimon.png#0,668,210,84",
+     "sprites/digimon-chrysalimon.png#0,668,210,84",
+     "sprites/digimon-chrysalimon.png#630,668,210,84",
+     "sprites/digimon-chrysalimon.png#840,668,210,84",
+     "sprites/digimon-chrysalimon.png#0,752,210,84",
+     "sprites/digimon-chrysalimon.png#210,752,210,84"
     ]
    }
   },
