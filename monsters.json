@@ -29758,7 +29758,7 @@
    "id": "v-tama/digimon/goldramon",
    "name": "Goldramon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A golden, six-winged holy dragon and one of the Four Great Dragons. Two smaller dragons sleep in its armguards: one of fire that destroys and one of thunder that restores. Moves: God Flame. More: https://digimon.net/reference_en/detail.php?directory_name=goddramon",
    "stats": {
     "power": 32,
@@ -29774,19 +29774,108 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-goldramon.png#0,0,93,122",
-     "sprites/digimon-goldramon.png#93,0,93,122",
-     "sprites/digimon-goldramon.png#186,0,93,122",
-     "sprites/digimon-goldramon.png#279,0,93,122",
-     "sprites/digimon-goldramon.png#372,0,93,122",
-     "sprites/digimon-goldramon.png#465,0,93,122",
-     "sprites/digimon-goldramon.png#558,0,93,122",
-     "sprites/digimon-goldramon.png#651,0,93,122"
+     "sprites/digimon-goldramon.png#0,0,328,293",
+     "sprites/digimon-goldramon.png#328,0,328,293",
+     "sprites/digimon-goldramon.png#656,0,328,293",
+     "sprites/digimon-goldramon.png#984,0,328,293",
+     "sprites/digimon-goldramon.png#1312,0,328,293",
+     "sprites/digimon-goldramon.png#1640,0,328,293",
+     "sprites/digimon-goldramon.png#1968,0,328,293",
+     "sprites/digimon-goldramon.png#2296,0,328,293",
+     "sprites/digimon-goldramon.png#0,293,328,293",
+     "sprites/digimon-goldramon.png#328,293,328,293",
+     "sprites/digimon-goldramon.png#656,293,328,293",
+     "sprites/digimon-goldramon.png#984,293,328,293",
+     "sprites/digimon-goldramon.png#1312,293,328,293",
+     "sprites/digimon-goldramon.png#1640,293,328,293",
+     "sprites/digimon-goldramon.png#1968,293,328,293",
+     "sprites/digimon-goldramon.png#2296,293,328,293"
+    ],
+    "walk": [
+     "sprites/digimon-goldramon.png#0,586,328,293",
+     "sprites/digimon-goldramon.png#328,586,328,293",
+     "sprites/digimon-goldramon.png#656,586,328,293",
+     "sprites/digimon-goldramon.png#984,586,328,293",
+     "sprites/digimon-goldramon.png#1312,586,328,293",
+     "sprites/digimon-goldramon.png#1640,586,328,293",
+     "sprites/digimon-goldramon.png#1968,586,328,293",
+     "sprites/digimon-goldramon.png#2296,586,328,293",
+     "sprites/digimon-goldramon.png#0,879,328,293",
+     "sprites/digimon-goldramon.png#328,879,328,293",
+     "sprites/digimon-goldramon.png#656,879,328,293",
+     "sprites/digimon-goldramon.png#984,879,328,293"
+    ],
+    "attack": [
+     "sprites/digimon-goldramon.png#1312,879,328,293",
+     "sprites/digimon-goldramon.png#1640,879,328,293",
+     "sprites/digimon-goldramon.png#1968,879,328,293",
+     "sprites/digimon-goldramon.png#2296,879,328,293",
+     "sprites/digimon-goldramon.png#0,1172,328,293",
+     "sprites/digimon-goldramon.png#328,1172,328,293",
+     "sprites/digimon-goldramon.png#656,1172,328,293",
+     "sprites/digimon-goldramon.png#984,1172,328,293",
+     "sprites/digimon-goldramon.png#1312,1172,328,293",
+     "sprites/digimon-goldramon.png#1640,1172,328,293",
+     "sprites/digimon-goldramon.png#1968,1172,328,293",
+     "sprites/digimon-goldramon.png#2296,1172,328,293",
+     "sprites/digimon-goldramon.png#0,1465,328,293",
+     "sprites/digimon-goldramon.png#328,1465,328,293",
+     "sprites/digimon-goldramon.png#656,1465,328,293",
+     "sprites/digimon-goldramon.png#984,1465,328,293"
+    ],
+    "defeat": [
+     "sprites/digimon-goldramon.png#1312,1465,328,293",
+     "sprites/digimon-goldramon.png#1640,1465,328,293",
+     "sprites/digimon-goldramon.png#1968,1465,328,293",
+     "sprites/digimon-goldramon.png#2296,1465,328,293",
+     "sprites/digimon-goldramon.png#0,1758,328,293",
+     "sprites/digimon-goldramon.png#328,1758,328,293",
+     "sprites/digimon-goldramon.png#656,1758,328,293",
+     "sprites/digimon-goldramon.png#984,1758,328,293",
+     "sprites/digimon-goldramon.png#1312,1758,328,293",
+     "sprites/digimon-goldramon.png#1312,1758,328,293",
+     "sprites/digimon-goldramon.png#1312,1758,328,293",
+     "sprites/digimon-goldramon.png#1312,1758,328,293",
+     "sprites/digimon-goldramon.png#1312,1758,328,293",
+     "sprites/digimon-goldramon.png#1312,1758,328,293",
+     "sprites/digimon-goldramon.png#1640,1758,328,293",
+     "sprites/digimon-goldramon.png#1968,1758,328,293",
+     "sprites/digimon-goldramon.png#2296,1758,328,293",
+     "sprites/digimon-goldramon.png#0,2051,328,293"
     ]
    }
   },
