@@ -34194,7 +34194,7 @@
    "id": "v-tama/digimon/snimon",
    "name": "Snimon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A mantis built in a laboratory to hunt viruses. It has no eyes and tracks its prey with red feelers. It is so cold that even Vaccine and Data Digimon fear it. Moves: Shadow Sickle. More: https://digimon.net/reference_en/detail.php?directory_name=snimon",
    "stats": {
     "power": 13,
@@ -34209,18 +34209,102 @@
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-snimon.png#0,0,89,70",
-     "sprites/digimon-snimon.png#89,0,89,70",
-     "sprites/digimon-snimon.png#178,0,89,70",
-     "sprites/digimon-snimon.png#267,0,89,70",
-     "sprites/digimon-snimon.png#356,0,89,70",
-     "sprites/digimon-snimon.png#267,0,89,70",
-     "sprites/digimon-snimon.png#178,0,89,70",
-     "sprites/digimon-snimon.png#89,0,89,70"
+     "sprites/digimon-snimon.png#0,0,90,70",
+     "sprites/digimon-snimon.png#90,0,90,70",
+     "sprites/digimon-snimon.png#180,0,90,70",
+     "sprites/digimon-snimon.png#270,0,90,70",
+     "sprites/digimon-snimon.png#360,0,90,70",
+     "sprites/digimon-snimon.png#270,0,90,70",
+     "sprites/digimon-snimon.png#180,0,90,70",
+     "sprites/digimon-snimon.png#90,0,90,70"
+    ],
+    "walk": [
+     "sprites/digimon-snimon.png#0,70,200,104",
+     "sprites/digimon-snimon.png#200,70,200,104",
+     "sprites/digimon-snimon.png#400,70,200,104",
+     "sprites/digimon-snimon.png#600,70,200,104",
+     "sprites/digimon-snimon.png#800,70,200,104",
+     "sprites/digimon-snimon.png#0,174,200,104",
+     "sprites/digimon-snimon.png#200,174,200,104",
+     "sprites/digimon-snimon.png#400,174,200,104",
+     "sprites/digimon-snimon.png#600,174,200,104",
+     "sprites/digimon-snimon.png#800,174,200,104",
+     "sprites/digimon-snimon.png#0,278,200,104",
+     "sprites/digimon-snimon.png#200,278,200,104"
+    ],
+    "attack": [
+     "sprites/digimon-snimon.png#0,382,200,104",
+     "sprites/digimon-snimon.png#200,382,200,104",
+     "sprites/digimon-snimon.png#400,382,200,104",
+     "sprites/digimon-snimon.png#600,382,200,104",
+     "sprites/digimon-snimon.png#800,382,200,104",
+     "sprites/digimon-snimon.png#0,486,200,104",
+     "sprites/digimon-snimon.png#200,486,200,104",
+     "sprites/digimon-snimon.png#400,486,200,104",
+     "sprites/digimon-snimon.png#600,486,200,104",
+     "sprites/digimon-snimon.png#800,486,200,104",
+     "sprites/digimon-snimon.png#0,590,200,104",
+     "sprites/digimon-snimon.png#200,590,200,104",
+     "sprites/digimon-snimon.png#400,590,200,104",
+     "sprites/digimon-snimon.png#600,590,200,104",
+     "sprites/digimon-snimon.png#800,590,200,104",
+     "sprites/digimon-snimon.png#0,694,200,104",
+     "sprites/digimon-snimon.png#0,382,200,104"
+    ],
+    "defeat": [
+     "sprites/digimon-snimon.png#0,798,200,104",
+     "sprites/digimon-snimon.png#0,798,200,104",
+     "sprites/digimon-snimon.png#200,798,200,104",
+     "sprites/digimon-snimon.png#400,798,200,104",
+     "sprites/digimon-snimon.png#600,798,200,104",
+     "sprites/digimon-snimon.png#800,798,200,104",
+     "sprites/digimon-snimon.png#0,902,200,104",
+     "sprites/digimon-snimon.png#200,902,200,104",
+     "sprites/digimon-snimon.png#400,902,200,104",
+     "sprites/digimon-snimon.png#600,902,200,104",
+     "sprites/digimon-snimon.png#800,902,200,104",
+     "sprites/digimon-snimon.png#0,1006,200,104",
+     "sprites/digimon-snimon.png#200,1006,200,104",
+     "sprites/digimon-snimon.png#400,1006,200,104",
+     "sprites/digimon-snimon.png#400,1006,200,104",
+     "sprites/digimon-snimon.png#600,1006,200,104",
+     "sprites/digimon-snimon.png#800,1006,200,104",
+     "sprites/digimon-snimon.png#0,1110,200,104",
+     "sprites/digimon-snimon.png#200,1110,200,104"
     ]
    }
   },
