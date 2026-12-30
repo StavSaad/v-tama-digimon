@@ -67,18 +67,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/ponchomon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/lillymon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
      "to": "v-tama/digimon/togemon",
      "when": {
       "bondMin": 85
@@ -380,12 +368,6 @@
   },
   {
    "m": "v-tama/digimon/blossomon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/ponchomon",
    "level": "elder",
    "hours": null,
    "next": []

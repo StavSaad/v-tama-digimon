@@ -49,18 +49,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/allomon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/metalgreymon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
      "to": "v-tama/digimon/growlmon",
      "when": {
       "bondMin": 85
@@ -175,12 +163,6 @@
   {
    "m": "v-tama/digimon/megidramon",
    "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/allomon",
-   "level": "elder",
    "hours": null,
    "next": []
   }
