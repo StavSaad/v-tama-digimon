@@ -7,8 +7,8 @@
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
-  "monsters": 478,
-  "trees": 20,
+  "monsters": 479,
+  "trees": 21,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -23,6 +23,7 @@
    "v-tama/lines/tentomon",
    "v-tama/lines/palmon",
    "v-tama/lines/gomamon",
+   "v-tama/lines/betamon",
    "v-tama/lines/patamon",
    "v-tama/lines/salamon",
    "v-tama/lines/veemon",
