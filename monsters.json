@@ -33273,7 +33273,7 @@
    "id": "v-tama/digimon/floramon",
    "name": "Floramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A rare plant Digimon with a flower for a face. It sees Palmon as its rival and thinks very highly of itself. Its pollen makes even big Digimon lose the will to fight. Moves: Rain of Pollen. More: https://digimon.net/reference_en/detail.php?directory_name=floramon",
    "stats": {
     "power": 5,
@@ -33288,19 +33288,106 @@
    "usual": "youngster",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-floramon.png#0,0,69,63",
-     "sprites/digimon-floramon.png#69,0,69,63",
-     "sprites/digimon-floramon.png#138,0,69,63",
-     "sprites/digimon-floramon.png#207,0,69,63",
-     "sprites/digimon-floramon.png#276,0,69,63",
-     "sprites/digimon-floramon.png#207,0,69,63",
-     "sprites/digimon-floramon.png#138,0,69,63",
-     "sprites/digimon-floramon.png#69,0,69,63"
+     "sprites/digimon-floramon.png#0,0,354,73",
+     "sprites/digimon-floramon.png#0,0,354,73",
+     "sprites/digimon-floramon.png#354,0,354,73",
+     "sprites/digimon-floramon.png#354,0,354,73",
+     "sprites/digimon-floramon.png#708,0,354,73",
+     "sprites/digimon-floramon.png#708,0,354,73",
+     "sprites/digimon-floramon.png#1062,0,354,73",
+     "sprites/digimon-floramon.png#1062,0,354,73",
+     "sprites/digimon-floramon.png#1416,0,354,73",
+     "sprites/digimon-floramon.png#1416,0,354,73",
+     "sprites/digimon-floramon.png#0,73,354,73",
+     "sprites/digimon-floramon.png#0,73,354,73",
+     "sprites/digimon-floramon.png#354,73,354,73",
+     "sprites/digimon-floramon.png#354,73,354,73",
+     "sprites/digimon-floramon.png#708,73,354,73",
+     "sprites/digimon-floramon.png#708,73,354,73"
+    ],
+    "walk": [
+     "sprites/digimon-floramon.png#0,146,354,73",
+     "sprites/digimon-floramon.png#354,146,354,73",
+     "sprites/digimon-floramon.png#708,146,354,73",
+     "sprites/digimon-floramon.png#1062,146,354,73",
+     "sprites/digimon-floramon.png#1416,146,354,73",
+     "sprites/digimon-floramon.png#0,219,354,73",
+     "sprites/digimon-floramon.png#354,219,354,73",
+     "sprites/digimon-floramon.png#708,219,354,73",
+     "sprites/digimon-floramon.png#1062,219,354,73",
+     "sprites/digimon-floramon.png#1416,219,354,73"
+    ],
+    "attack": [
+     "sprites/digimon-floramon.png#0,292,354,73",
+     "sprites/digimon-floramon.png#354,292,354,73",
+     "sprites/digimon-floramon.png#708,292,354,73",
+     "sprites/digimon-floramon.png#708,292,354,73",
+     "sprites/digimon-floramon.png#1062,292,354,73",
+     "sprites/digimon-floramon.png#1416,292,354,73",
+     "sprites/digimon-floramon.png#0,365,354,73",
+     "sprites/digimon-floramon.png#354,365,354,73",
+     "sprites/digimon-floramon.png#708,365,354,73",
+     "sprites/digimon-floramon.png#1062,365,354,73",
+     "sprites/digimon-floramon.png#1416,365,354,73",
+     "sprites/digimon-floramon.png#0,438,354,73",
+     "sprites/digimon-floramon.png#354,438,354,73",
+     "sprites/digimon-floramon.png#708,438,354,73",
+     "sprites/digimon-floramon.png#1062,438,354,73",
+     "sprites/digimon-floramon.png#0,292,354,73"
+    ],
+    "defeat": [
+     "sprites/digimon-floramon.png#0,511,354,73",
+     "sprites/digimon-floramon.png#0,511,354,73",
+     "sprites/digimon-floramon.png#354,511,354,73",
+     "sprites/digimon-floramon.png#708,511,354,73",
+     "sprites/digimon-floramon.png#1062,511,354,73",
+     "sprites/digimon-floramon.png#1416,511,354,73",
+     "sprites/digimon-floramon.png#0,584,354,73",
+     "sprites/digimon-floramon.png#354,584,354,73",
+     "sprites/digimon-floramon.png#708,584,354,73",
+     "sprites/digimon-floramon.png#1062,584,354,73",
+     "sprites/digimon-floramon.png#1062,584,354,73",
+     "sprites/digimon-floramon.png#1062,584,354,73",
+     "sprites/digimon-floramon.png#1062,584,354,73",
+     "sprites/digimon-floramon.png#1062,584,354,73",
+     "sprites/digimon-floramon.png#1416,584,354,73",
+     "sprites/digimon-floramon.png#0,657,354,73",
+     "sprites/digimon-floramon.png#354,657,354,73",
+     "sprites/digimon-floramon.png#708,657,354,73"
     ]
    }
   },
