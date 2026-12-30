@@ -97,7 +97,17 @@
    "m": "v-tama/digimon/darkdramon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/chaosmon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/bancholeomon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/cargodramon",
@@ -126,6 +136,12 @@
   {
    "m": "v-tama/digimon/brigadramon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/chaosmon",
+   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }

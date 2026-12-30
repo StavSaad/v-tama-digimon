@@ -140,6 +140,22 @@
    "m": "v-tama/digimon/varodurumon",
    "level": "legend",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/chaosmon-va",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/bancholeomon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/chaosmon-va",
+   "level": "me/level/2i3izf",
+   "hours": null,
    "next": []
   }
  ],

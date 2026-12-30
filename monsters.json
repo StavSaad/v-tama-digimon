@@ -34520,6 +34520,52 @@
    "drawn": 3495920748
   },
   {
+   "id": "v-tama/digimon/chaosmon",
+   "name": "Chaosmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "BanchoLeomon and Darkdramon joined in one unstable body. Their two cores never fully merged, so each arm still carries a trace of its old owner. The Digital World treats it as a bug, and it does not live long. Moves: Bancho Blade, Dark Prominence. More: https://digimon.net/reference_en/detail.php?directory_name=chaosmon",
+   "stats": {
+    "power": 45,
+    "guard": 36,
+    "speed": 35
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "me/level/2i3izf",
+   "sprites": {
+    "idle": [
+     "sprites/digimon-chaosmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/chaosmon-va",
+   "name": "Chaosmon: Valdur Arm",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Chaosmon born from BanchoLeomon and Valdurmon. One arm holds the lion's blade and the other is the holy bird, whose wings it also wears. Like every Chaosmon it is unstable and short-lived. Moves: Bancho Blade, Aurora Blaster. More: https://digimon.net/reference_en/detail.php?directory_name=chaosmonvaldurarm",
+   "stats": {
+    "power": 40,
+    "guard": 37,
+    "speed": 39
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "me/level/2i3izf",
+   "sprites": {
+    "idle": [
+     "sprites/digimon-chaosmon-va/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
    "id": "v-tama/egg/proud",
    "name": "Proud Egg",
    "creator": "v-tama",
