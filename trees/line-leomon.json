@@ -124,26 +124,7 @@
    "m": "v-tama/digimon/bancholeomon",
    "level": "legend",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/chaosmon",
-     "when": {
-      "fuse": {
-       "by": "monster",
-       "id": "v-tama/digimon/darkdramon"
-      }
-     }
-    },
-    {
-     "to": "v-tama/digimon/chaosmon-va",
-     "when": {
-      "fuse": {
-       "by": "monster",
-       "id": "v-tama/digimon/varodurumon"
-      }
-     }
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/murasamemon",
@@ -240,18 +221,6 @@
   {
    "m": "v-tama/digimon/marsmon",
    "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/chaosmon",
-   "level": "me/level/2i3izf",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/chaosmon-va",
-   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }
