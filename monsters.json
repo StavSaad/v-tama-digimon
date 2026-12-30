@@ -32414,7 +32414,7 @@
    "id": "v-tama/digimon/betamon",
    "name": "Betamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A gentle amphibian on four legs. It is calm and friendly, but if you make it angry it gives off more than a million volts. Moves: Electric Shock. More: https://digimon.net/reference_en/detail.php?directory_name=betamon",
    "stats": {
     "power": 7,
@@ -32428,19 +32428,108 @@
    "usual": "youngster",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-betamon.png#0,0,62,58",
-     "sprites/digimon-betamon.png#62,0,62,58",
-     "sprites/digimon-betamon.png#124,0,62,58",
-     "sprites/digimon-betamon.png#186,0,62,58",
-     "sprites/digimon-betamon.png#248,0,62,58",
-     "sprites/digimon-betamon.png#186,0,62,58",
-     "sprites/digimon-betamon.png#124,0,62,58",
-     "sprites/digimon-betamon.png#62,0,62,58"
+     "sprites/digimon-betamon.png#0,0,90,70",
+     "sprites/digimon-betamon.png#0,0,90,70",
+     "sprites/digimon-betamon.png#90,0,90,70",
+     "sprites/digimon-betamon.png#90,0,90,70",
+     "sprites/digimon-betamon.png#180,0,90,70",
+     "sprites/digimon-betamon.png#180,0,90,70",
+     "sprites/digimon-betamon.png#270,0,90,70",
+     "sprites/digimon-betamon.png#270,0,90,70",
+     "sprites/digimon-betamon.png#360,0,90,70",
+     "sprites/digimon-betamon.png#360,0,90,70",
+     "sprites/digimon-betamon.png#450,0,90,70",
+     "sprites/digimon-betamon.png#450,0,90,70",
+     "sprites/digimon-betamon.png#540,0,90,70",
+     "sprites/digimon-betamon.png#540,0,90,70",
+     "sprites/digimon-betamon.png#630,0,90,70",
+     "sprites/digimon-betamon.png#630,0,90,70"
+    ],
+    "walk": [
+     "sprites/digimon-betamon.png#0,70,152,68",
+     "sprites/digimon-betamon.png#152,70,152,68",
+     "sprites/digimon-betamon.png#304,70,152,68",
+     "sprites/digimon-betamon.png#456,70,152,68",
+     "sprites/digimon-betamon.png#608,70,152,68",
+     "sprites/digimon-betamon.png#760,70,152,68",
+     "sprites/digimon-betamon.png#0,138,152,68",
+     "sprites/digimon-betamon.png#152,138,152,68",
+     "sprites/digimon-betamon.png#304,138,152,68",
+     "sprites/digimon-betamon.png#456,138,152,68",
+     "sprites/digimon-betamon.png#608,138,152,68",
+     "sprites/digimon-betamon.png#760,138,152,68"
+    ],
+    "attack": [
+     "sprites/digimon-betamon.png#0,206,152,68",
+     "sprites/digimon-betamon.png#152,206,152,68",
+     "sprites/digimon-betamon.png#304,206,152,68",
+     "sprites/digimon-betamon.png#456,206,152,68",
+     "sprites/digimon-betamon.png#608,206,152,68",
+     "sprites/digimon-betamon.png#760,206,152,68",
+     "sprites/digimon-betamon.png#0,274,152,68",
+     "sprites/digimon-betamon.png#152,274,152,68",
+     "sprites/digimon-betamon.png#304,274,152,68",
+     "sprites/digimon-betamon.png#456,274,152,68",
+     "sprites/digimon-betamon.png#608,274,152,68",
+     "sprites/digimon-betamon.png#760,274,152,68",
+     "sprites/digimon-betamon.png#0,342,152,68",
+     "sprites/digimon-betamon.png#152,342,152,68",
+     "sprites/digimon-betamon.png#304,342,152,68",
+     "sprites/digimon-betamon.png#0,206,152,68"
+    ],
+    "defeat": [
+     "sprites/digimon-betamon.png#0,410,152,68",
+     "sprites/digimon-betamon.png#152,410,152,68",
+     "sprites/digimon-betamon.png#304,410,152,68",
+     "sprites/digimon-betamon.png#456,410,152,68",
+     "sprites/digimon-betamon.png#608,410,152,68",
+     "sprites/digimon-betamon.png#760,410,152,68",
+     "sprites/digimon-betamon.png#0,478,152,68",
+     "sprites/digimon-betamon.png#152,478,152,68",
+     "sprites/digimon-betamon.png#304,478,152,68",
+     "sprites/digimon-betamon.png#456,478,152,68",
+     "sprites/digimon-betamon.png#608,478,152,68",
+     "sprites/digimon-betamon.png#760,478,152,68",
+     "sprites/digimon-betamon.png#760,478,152,68",
+     "sprites/digimon-betamon.png#760,478,152,68",
+     "sprites/digimon-betamon.png#0,546,152,68",
+     "sprites/digimon-betamon.png#152,546,152,68",
+     "sprites/digimon-betamon.png#304,546,152,68",
+     "sprites/digimon-betamon.png#456,546,152,68"
     ]
    }
   },
