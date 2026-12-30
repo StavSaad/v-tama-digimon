@@ -32,12 +32,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/monodramon",
-     "when": {
-      "winsMin": 3
-     }
-    },
-    {
      "to": "v-tama/digimon/veemon",
      "when": {}
     }
@@ -227,47 +221,6 @@
    "level": "elder",
    "hours": null,
    "next": []
-  },
-  {
-   "m": "v-tama/digimon/monodramon",
-   "level": "youngster",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/raptordramon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/cyberdramon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/justimon",
-     "when": {
-      "bondMin": 95
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/justimon",
-   "level": "legend",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/raptordramon",
-   "level": "adult",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/cyberdramon",
-     "when": {}
-    }
-   ]
   }
  ],
  "levels": {
