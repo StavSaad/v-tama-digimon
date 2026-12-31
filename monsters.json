@@ -36348,7 +36348,7 @@
    "id": "v-tama/digimon/lilithmon",
    "name": "Lilithmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "One of the Seven Great Demon Lords, the Goddess of Darkness, and once perhaps an Ophanimon. She rewards the wicked and torments the good. Her Nazar Nail rots whatever it touches. Moves: Phantom Pain. More: https://digimon.net/reference_en/detail.php?directory_name=lilithmon",
    "stats": {
     "power": 32,
@@ -36361,22 +36361,111 @@
     "v-tama/traits/field/nightmare-soldiers"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-lilithmon.png#0,0,74,100",
-     "sprites/digimon-lilithmon.png#74,0,74,100",
-     "sprites/digimon-lilithmon.png#148,0,74,100",
-     "sprites/digimon-lilithmon.png#222,0,74,100",
-     "sprites/digimon-lilithmon.png#296,0,74,100",
-     "sprites/digimon-lilithmon.png#222,0,74,100",
-     "sprites/digimon-lilithmon.png#148,0,74,100",
-     "sprites/digimon-lilithmon.png#74,0,74,100"
+     "sprites/digimon-lilithmon.png#0,0,262,107",
+     "sprites/digimon-lilithmon.png#262,0,262,107",
+     "sprites/digimon-lilithmon.png#262,0,262,107",
+     "sprites/digimon-lilithmon.png#524,0,262,107",
+     "sprites/digimon-lilithmon.png#786,0,262,107",
+     "sprites/digimon-lilithmon.png#0,107,262,107",
+     "sprites/digimon-lilithmon.png#262,107,262,107",
+     "sprites/digimon-lilithmon.png#262,107,262,107",
+     "sprites/digimon-lilithmon.png#524,107,262,107",
+     "sprites/digimon-lilithmon.png#786,107,262,107",
+     "sprites/digimon-lilithmon.png#786,107,262,107",
+     "sprites/digimon-lilithmon.png#0,214,262,107",
+     "sprites/digimon-lilithmon.png#262,214,262,107",
+     "sprites/digimon-lilithmon.png#524,214,262,107",
+     "sprites/digimon-lilithmon.png#786,214,262,107",
+     "sprites/digimon-lilithmon.png#786,214,262,107"
+    ],
+    "walk": [
+     "sprites/digimon-lilithmon.png#0,321,262,107",
+     "sprites/digimon-lilithmon.png#262,321,262,107",
+     "sprites/digimon-lilithmon.png#524,321,262,107",
+     "sprites/digimon-lilithmon.png#786,321,262,107",
+     "sprites/digimon-lilithmon.png#0,428,262,107",
+     "sprites/digimon-lilithmon.png#262,428,262,107",
+     "sprites/digimon-lilithmon.png#524,428,262,107",
+     "sprites/digimon-lilithmon.png#786,428,262,107",
+     "sprites/digimon-lilithmon.png#0,535,262,107",
+     "sprites/digimon-lilithmon.png#262,535,262,107",
+     "sprites/digimon-lilithmon.png#524,535,262,107",
+     "sprites/digimon-lilithmon.png#786,535,262,107"
+    ],
+    "attack": [
+     "sprites/digimon-lilithmon.png#0,642,262,107",
+     "sprites/digimon-lilithmon.png#262,642,262,107",
+     "sprites/digimon-lilithmon.png#524,642,262,107",
+     "sprites/digimon-lilithmon.png#786,642,262,107",
+     "sprites/digimon-lilithmon.png#0,749,262,107",
+     "sprites/digimon-lilithmon.png#262,749,262,107",
+     "sprites/digimon-lilithmon.png#524,749,262,107",
+     "sprites/digimon-lilithmon.png#786,749,262,107",
+     "sprites/digimon-lilithmon.png#0,856,262,107",
+     "sprites/digimon-lilithmon.png#262,856,262,107",
+     "sprites/digimon-lilithmon.png#524,856,262,107",
+     "sprites/digimon-lilithmon.png#786,856,262,107",
+     "sprites/digimon-lilithmon.png#0,963,262,107",
+     "sprites/digimon-lilithmon.png#262,963,262,107",
+     "sprites/digimon-lilithmon.png#524,963,262,107",
+     "sprites/digimon-lilithmon.png#786,963,262,107",
+     "sprites/digimon-lilithmon.png#0,642,262,107"
+    ],
+    "defeat": [
+     "sprites/digimon-lilithmon.png#0,1070,262,107",
+     "sprites/digimon-lilithmon.png#262,1070,262,107",
+     "sprites/digimon-lilithmon.png#524,1070,262,107",
+     "sprites/digimon-lilithmon.png#786,1070,262,107",
+     "sprites/digimon-lilithmon.png#0,1177,262,107",
+     "sprites/digimon-lilithmon.png#262,1177,262,107",
+     "sprites/digimon-lilithmon.png#524,1177,262,107",
+     "sprites/digimon-lilithmon.png#786,1177,262,107",
+     "sprites/digimon-lilithmon.png#0,1284,262,107",
+     "sprites/digimon-lilithmon.png#262,1284,262,107",
+     "sprites/digimon-lilithmon.png#524,1284,262,107",
+     "sprites/digimon-lilithmon.png#786,1284,262,107",
+     "sprites/digimon-lilithmon.png#0,1391,262,107",
+     "sprites/digimon-lilithmon.png#786,1284,262,107",
+     "sprites/digimon-lilithmon.png#262,1391,262,107",
+     "sprites/digimon-lilithmon.png#524,1391,262,107",
+     "sprites/digimon-lilithmon.png#786,1391,262,107",
+     "sprites/digimon-lilithmon.png#0,1498,262,107"
     ]
    }
   },
