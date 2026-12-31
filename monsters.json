@@ -3213,7 +3213,7 @@
    "id": "v-tama/digimon/zeedgarurumon",
    "name": "ZeedGarurumon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 15,
    "look": "A walking artillery beast related to MetalGarurumon. It can lock on to hundreds of targets, fire live rounds for hours and finish with the giant cannon on its back. Moves: Zeed Cannon, Fullmetal Blaze, Blowback Breath. More: https://digimon.net/reference_en/detail.php?directory_name=zdgarurumon",
    "stats": {
     "power": 36,
@@ -3227,13 +3227,115 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "legend",
-   "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-zeedgarurumon/idle_1.png"
+     "sprites/digimon-zeedgarurumon.png#0,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#6600,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#7920,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#9240,0,1320,188",
+     "sprites/digimon-zeedgarurumon.png#0,188,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,188,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,188,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,188,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,188,1320,188"
+    ],
+    "walk": [
+     "sprites/digimon-zeedgarurumon.png#0,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#6600,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#7920,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#9240,376,1320,188",
+     "sprites/digimon-zeedgarurumon.png#0,564,1320,188"
+    ],
+    "attack": [
+     "sprites/digimon-zeedgarurumon.png#0,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#6600,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#7920,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#9240,752,1320,188",
+     "sprites/digimon-zeedgarurumon.png#0,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#6600,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#7920,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#9240,940,1320,188",
+     "sprites/digimon-zeedgarurumon.png#0,1128,1320,188"
+    ],
+    "defeat": [
+     "sprites/digimon-zeedgarurumon.png#0,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#6600,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#7920,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#9240,1316,1320,188",
+     "sprites/digimon-zeedgarurumon.png#0,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#3960,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#5280,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#6600,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#7920,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#9240,1504,1320,188",
+     "sprites/digimon-zeedgarurumon.png#0,1692,1320,188",
+     "sprites/digimon-zeedgarurumon.png#1320,1692,1320,188",
+     "sprites/digimon-zeedgarurumon.png#2640,1692,1320,188"
     ]
    },
-   "drawn": 3495920748
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   }
   },
   {
    "id": "v-tama/digimon/metalgreymon-am",
