@@ -30125,7 +30125,7 @@
    "id": "v-tama/digimon/ophanimon-fm",
    "name": "Ophanimon: Falldown Mode",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "Ophanimon after anger at endless evil hardened her heart. She now wants to build a new world by her own idea of justice, and cuts down anyone in the way with a burning scythe. Moves: Flame Hellscythe, Demonic Crystal. More: https://digimon.net/reference_en/detail.php?directory_name=ofanimonfalldownmode",
    "stats": {
     "power": 34,
@@ -30137,22 +30137,116 @@
     "v-tama/traits/field/dark-area"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-ophanimon-fm.png#0,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#105,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#210,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#315,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#420,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#525,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#630,0,105,109",
-     "sprites/digimon-ophanimon-fm.png#735,0,105,109"
+     "sprites/digimon-ophanimon-fm.png#0,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#0,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,135,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,135,192,135"
+    ],
+    "walk": [
+     "sprites/digimon-ophanimon-fm.png#0,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,270,192,135",
+     "sprites/digimon-ophanimon-fm.png#0,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,405,192,135"
+    ],
+    "attack": [
+     "sprites/digimon-ophanimon-fm.png#0,0,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,405,192,135",
+     "sprites/digimon-ophanimon-fm.png#0,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,540,192,135",
+     "sprites/digimon-ophanimon-fm.png#0,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,135,192,135"
+    ],
+    "defeat": [
+     "sprites/digimon-ophanimon-fm.png#384,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,675,192,135",
+     "sprites/digimon-ophanimon-fm.png#0,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#1344,810,192,135",
+     "sprites/digimon-ophanimon-fm.png#0,945,192,135",
+     "sprites/digimon-ophanimon-fm.png#192,945,192,135",
+     "sprites/digimon-ophanimon-fm.png#384,945,192,135",
+     "sprites/digimon-ophanimon-fm.png#576,945,192,135",
+     "sprites/digimon-ophanimon-fm.png#768,945,192,135",
+     "sprites/digimon-ophanimon-fm.png#960,945,192,135",
+     "sprites/digimon-ophanimon-fm.png#1152,945,192,135"
     ]
    }
   },
