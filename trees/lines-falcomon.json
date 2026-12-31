@@ -99,10 +99,22 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/karatenmon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/crowmon-2006",
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/karatenmon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   },
   {
    "m": "v-tama/digimon/crowmon-2006",
