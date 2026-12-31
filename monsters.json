@@ -40841,7 +40841,7 @@
    "id": "v-tama/digimon/metalgreymon-xw",
    "name": "MetalGreymon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "The blue Greymon of the Xros Wars series, wearing the armour of MailBirdramon. Greymon was at its best one on one; with burning claws and homing beams it can now take on a whole crowd. Moves: Trident Arm, Giga Destroyer. More: https://digimon.net/reference_en/detail.php?directory_name=metalgreymon",
    "stats": {
     "power": 25,
@@ -40854,30 +40854,111 @@
     "v-tama/traits/field/dragons-roar"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-metalgreymon-xw.png#0,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#0,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#111,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#111,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#444,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#444,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#111,0,111,96",
-     "sprites/digimon-metalgreymon-xw.png#111,0,111,96"
+     "sprites/digimon-metalgreymon-xw.png#0,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2436,0,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,135,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,135,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,135,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,135,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,135,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,135,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,135,348,135"
+    ],
+    "walk": [
+     "sprites/digimon-metalgreymon-xw.png#0,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2436,270,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,405,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,405,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,405,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,405,348,135"
+    ],
+    "attack": [
+     "sprites/digimon-metalgreymon-xw.png#0,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2436,540,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2436,675,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,540,348,135"
+    ],
+    "defeat": [
+     "sprites/digimon-metalgreymon-xw.png#0,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2436,810,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#696,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1044,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1392,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#1740,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2088,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#2436,945,348,135",
+     "sprites/digimon-metalgreymon-xw.png#0,1080,348,135",
+     "sprites/digimon-metalgreymon-xw.png#348,1080,348,135"
     ]
    }
   },

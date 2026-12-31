@@ -272,7 +272,12 @@
    "m": "v-tama/digimon/greymon-xw",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/metalgreymon-xw",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/greymon-xw-orange",
@@ -316,6 +321,12 @@
   },
   {
    "m": "v-tama/digimon/metaltyrannomon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/metalgreymon-xw",
    "level": "elder",
    "hours": null,
    "next": []
