@@ -38535,6 +38535,179 @@
     ]
    },
    "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/babydmon",
+   "name": "Babydmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A baby dragon that was found only recently. Its data holds traces of the Ancient Digimon, so it must be related to a species that is long gone. One careless move near it and it spits hot gas that stings the eyes. Moves: Hot Gas. More: https://digimon.net/reference_en/detail.php?directory_name=babydmon",
+   "stats": {
+    "power": 3,
+    "guard": 2,
+    "speed": 3
+   },
+   "traits": [
+    "v-tama/traits/attribute/no-data",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "toddler",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-babydmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/dracomon",
+   "name": "Dracomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A small dragon of a very old bloodline, among the strongest and fastest of all Rookies. Its wings are too small to fly. It loves shiny things and eats the ones it likes best. Touch the one fury scale on its body and it attacks everything in sight. Moves: Baby Breath, Tail Smash, Great Strike. More: https://digimon.net/reference_en/detail.php?directory_name=dracomon",
+   "stats": {
+    "power": 7,
+    "guard": 4,
+    "speed": 6
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/dragons-roar"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-dracomon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/coredramon-blue",
+   "name": "Coredramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A pure-blooded dragon, blue because as a Dracomon it ate Blue Diamante, a gem from the highest peaks. Life among the cliffs gave it strong wings, and it flies at great speed. It still has a fury scale that nobody should touch. Moves: Blue Flare Breath, Strike Bomber, Great Strike II. More: https://digimon.net/reference_en/detail.php?directory_name=coredramon_b",
+   "stats": {
+    "power": 13,
+    "guard": 9,
+    "speed": 13
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-coredramon-blue/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/coredramon-green",
+   "name": "Coredramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A pure-blooded dragon, green because as a Dracomon it ate Green Malachite, a gem from very old forests. It is a poor flyer, but its powerful legs make it far faster on the ground than its size suggests. It still has a fury scale that nobody should touch. Moves: Green Flare Breath, Strike Bomber, Great Strike II. More: https://digimon.net/reference_en/detail.php?directory_name=coredramon_g",
+   "stats": {
+    "power": 14,
+    "guard": 12,
+    "speed": 9
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-coredramon-green/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/groundramon",
+   "name": "Groundramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "An earth dragon whose wings have turned into two huge arms for digging. It hides in deep tunnels, close to veins of rare Huanglong Ore, and its scales are probably made of the same stuff. It is brutal, and few who meet it live to tell. Moves: Scrapless Claw, Megaton Hammer Crush, Giga Crack. More: https://digimon.net/reference_en/detail.php?directory_name=groundramon",
+   "stats": {
+    "power": 23,
+    "guard": 23,
+    "speed": 10
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-groundramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/slayerdramon",
+   "name": "Slayerdramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A dragon warrior in Chrondigizoid scale armour, a form reached only by dragons that pass the Trial of the Four Great Dragons. It wields Fragarach, a greatsword that stretches, with a three-part sword style of its own. Moves: Tenryu Slash, Shoryu Slash, Koryu Slash. More: https://digimon.net/reference_en/detail.php?directory_name=slayerdramon",
+   "stats": {
+    "power": 32,
+    "guard": 22,
+    "speed": 26
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-slayerdramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/breakdramon",
+   "name": "Breakdramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A giant machine dragon that exists to destroy everything on the face of the earth. It built itself from stolen plans of construction machines, and has almost no living parts, will or feelings left. It keeps going until it falls to dust. Moves: Destroyed Rush, Infinity Bowling, Gravity Crush. More: https://digimon.net/reference_en/detail.php?directory_name=breakdramon",
+   "stats": {
+    "power": 37,
+    "guard": 33,
+    "speed": 10
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-breakdramon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
   }
  ],
  "traits": [
