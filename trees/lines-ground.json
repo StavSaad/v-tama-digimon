@@ -171,6 +171,21 @@
    "m": "v-tama/digimon/digitamamon",
    "level": "elder",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/titamon",
+     "when": {
+      "winsMin": 8,
+      "mistakesMax": 3,
+      "bondMin": 95
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/titamon",
+   "level": "legend",
+   "hours": null,
    "next": []
   }
  ],
