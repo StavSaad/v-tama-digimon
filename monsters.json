@@ -34863,7 +34863,7 @@
    "id": "v-tama/digimon/diatrymon",
    "name": "Diatrymon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A living fossil of a bird. It can't fly, but it runs at almost 200 km an hour and attacks anything that moves. There is metal in its feathers, so most hits do nothing. Moves: Mega Dash Impact, Destruction Roar. More: https://digimon.net/reference_en/detail.php?directory_name=diatrymon",
    "stats": {
     "power": 11,
@@ -34875,22 +34875,106 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-diatrymon.png#0,0,87,79",
-     "sprites/digimon-diatrymon.png#87,0,87,79",
-     "sprites/digimon-diatrymon.png#174,0,87,79",
-     "sprites/digimon-diatrymon.png#261,0,87,79",
-     "sprites/digimon-diatrymon.png#348,0,87,79",
-     "sprites/digimon-diatrymon.png#261,0,87,79",
-     "sprites/digimon-diatrymon.png#174,0,87,79",
-     "sprites/digimon-diatrymon.png#87,0,87,79"
+     "sprites/digimon-diatrymon.png#0,0,92,81",
+     "sprites/digimon-diatrymon.png#0,0,92,81",
+     "sprites/digimon-diatrymon.png#92,0,92,81",
+     "sprites/digimon-diatrymon.png#92,0,92,81",
+     "sprites/digimon-diatrymon.png#184,0,92,81",
+     "sprites/digimon-diatrymon.png#184,0,92,81",
+     "sprites/digimon-diatrymon.png#276,0,92,81",
+     "sprites/digimon-diatrymon.png#276,0,92,81",
+     "sprites/digimon-diatrymon.png#368,0,92,81",
+     "sprites/digimon-diatrymon.png#368,0,92,81",
+     "sprites/digimon-diatrymon.png#460,0,92,81",
+     "sprites/digimon-diatrymon.png#552,0,92,81",
+     "sprites/digimon-diatrymon.png#644,0,92,81",
+     "sprites/digimon-diatrymon.png#644,0,92,81",
+     "sprites/digimon-diatrymon.png#736,0,92,81",
+     "sprites/digimon-diatrymon.png#736,0,92,81"
+    ],
+    "walk": [
+     "sprites/digimon-diatrymon.png#0,81,90,76",
+     "sprites/digimon-diatrymon.png#90,81,90,76",
+     "sprites/digimon-diatrymon.png#180,81,90,76",
+     "sprites/digimon-diatrymon.png#270,81,90,76",
+     "sprites/digimon-diatrymon.png#360,81,90,76",
+     "sprites/digimon-diatrymon.png#450,81,90,76",
+     "sprites/digimon-diatrymon.png#540,81,90,76",
+     "sprites/digimon-diatrymon.png#630,81,90,76"
+    ],
+    "attack": [
+     "sprites/digimon-diatrymon.png#0,157,278,92",
+     "sprites/digimon-diatrymon.png#278,157,278,92",
+     "sprites/digimon-diatrymon.png#556,157,278,92",
+     "sprites/digimon-diatrymon.png#834,157,278,92",
+     "sprites/digimon-diatrymon.png#0,249,278,92",
+     "sprites/digimon-diatrymon.png#278,249,278,92",
+     "sprites/digimon-diatrymon.png#556,249,278,92",
+     "sprites/digimon-diatrymon.png#834,249,278,92",
+     "sprites/digimon-diatrymon.png#0,341,278,92",
+     "sprites/digimon-diatrymon.png#278,341,278,92",
+     "sprites/digimon-diatrymon.png#556,341,278,92",
+     "sprites/digimon-diatrymon.png#834,341,278,92",
+     "sprites/digimon-diatrymon.png#0,433,278,92",
+     "sprites/digimon-diatrymon.png#278,433,278,92",
+     "sprites/digimon-diatrymon.png#556,433,278,92",
+     "sprites/digimon-diatrymon.png#0,157,278,92"
+    ],
+    "defeat": [
+     "sprites/digimon-diatrymon.png#0,525,278,92",
+     "sprites/digimon-diatrymon.png#278,525,278,92",
+     "sprites/digimon-diatrymon.png#556,525,278,92",
+     "sprites/digimon-diatrymon.png#834,525,278,92",
+     "sprites/digimon-diatrymon.png#0,617,278,92",
+     "sprites/digimon-diatrymon.png#278,617,278,92",
+     "sprites/digimon-diatrymon.png#556,617,278,92",
+     "sprites/digimon-diatrymon.png#834,617,278,92",
+     "sprites/digimon-diatrymon.png#0,709,278,92",
+     "sprites/digimon-diatrymon.png#556,617,278,92",
+     "sprites/digimon-diatrymon.png#556,617,278,92",
+     "sprites/digimon-diatrymon.png#556,617,278,92",
+     "sprites/digimon-diatrymon.png#556,617,278,92",
+     "sprites/digimon-diatrymon.png#556,617,278,92",
+     "sprites/digimon-diatrymon.png#278,709,278,92",
+     "sprites/digimon-diatrymon.png#556,709,278,92",
+     "sprites/digimon-diatrymon.png#834,709,278,92",
+     "sprites/digimon-diatrymon.png#0,801,278,92"
     ]
    }
   },
