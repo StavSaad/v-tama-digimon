@@ -152,12 +152,7 @@
    "m": "v-tama/digimon/gesomon",
    "level": "adult",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/marinebullmon",
-     "when": {}
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/crabmon",
