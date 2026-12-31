@@ -213,6 +213,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/skullgreymon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/metalgreymon-virus",
      "when": {}
     }
@@ -280,6 +286,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/skullgreymon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/metalgreymon-xw",
      "when": {}
     }
@@ -289,7 +301,14 @@
    "m": "v-tama/digimon/greymon-xw-orange",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/skullgreymon",
+     "when": {
+      "mistakesMin": 4
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/numemon",
