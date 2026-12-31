@@ -49,6 +49,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/growlmon",
      "when": {
       "bondMin": 85
@@ -138,6 +144,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/blackgrowlmon",
      "when": {}
     }
@@ -163,6 +175,28 @@
   {
    "m": "v-tama/digimon/megidramon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/raremon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/monzaemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/monzaemon",
+   "level": "elder",
    "hours": null,
    "next": []
   }

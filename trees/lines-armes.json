@@ -32,6 +32,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/platinumsukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/tialudomon",
      "when": {}
     }
@@ -104,6 +110,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/platinumsukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/zubaeagermon",
      "when": {}
     }
@@ -153,6 +165,28 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/platinumsukamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/etemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/etemon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {

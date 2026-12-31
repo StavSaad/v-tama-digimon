@@ -67,6 +67,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/dolphmon",
      "when": {
       "bondMin": 85
@@ -193,6 +199,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/octmon",
      "when": {
       "winsMin": 5
@@ -233,6 +245,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/gekomon",
      "when": {}
     }
@@ -261,10 +279,38 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/gekomon",
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/raremon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/monzaemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/monzaemon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {

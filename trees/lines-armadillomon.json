@@ -55,6 +55,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/sukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/ankylomon",
      "when": {}
     }
@@ -98,6 +104,28 @@
   {
    "m": "v-tama/digimon/slashangemon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/sukamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/etemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/etemon",
+   "level": "elder",
    "hours": null,
    "next": []
   }
