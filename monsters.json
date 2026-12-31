@@ -38397,7 +38397,7 @@
    "id": "v-tama/digimon/ulforceveedramon",
    "name": "UlforceVeedramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The fastest of the Royal Knights, known from an ancient prophecy. Its armour is Blue Digizoid, the lightest of its kind. The bracelets on its arms grow into a sword or a shield when needed. Moves: The Ray of Victory. More: https://digimon.net/reference_en/detail.php?directory_name=ulforcevdramon",
    "stats": {
     "power": 28,
@@ -38416,26 +38416,43 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-ulforceveedramon.png#0,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#0,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#78,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#78,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#312,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#312,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#78,0,78,104",
-     "sprites/digimon-ulforceveedramon.png#78,0,78,104"
+     "sprites/digimon-ulforceveedramon.png#0,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#0,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#124,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#124,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#248,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#248,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#372,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#372,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#496,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#496,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#372,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#372,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#248,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#248,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#124,0,124,101",
+     "sprites/digimon-ulforceveedramon.png#124,0,124,101"
+    ],
+    "walk": [
+     "sprites/digimon-ulforceveedramon.png#0,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#124,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#248,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#372,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#496,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#620,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#744,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#868,101,124,101",
+     "sprites/digimon-ulforceveedramon.png#0,202,124,101",
+     "sprites/digimon-ulforceveedramon.png#124,202,124,101",
+     "sprites/digimon-ulforceveedramon.png#248,202,124,101",
+     "sprites/digimon-ulforceveedramon.png#372,202,124,101"
     ]
    }
   },
