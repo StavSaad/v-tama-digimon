@@ -39273,7 +39273,7 @@
    "id": "v-tama/digimon/mastertyrannomon",
    "name": "MasterTyrannomon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A Tyrannomon that came through many hard battles, as the scars all over its body show. Now it teaches the young Tyrannomon that follow it how to become real warriors. Moves: Master Fire. More: https://digimon.net/reference_en/detail.php?directory_name=mastertyranomon",
    "stats": {
     "power": 24,
@@ -39285,30 +39285,110 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-mastertyrannomon.png#0,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#0,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#92,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#92,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#368,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#368,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#92,0,92,93",
-     "sprites/digimon-mastertyrannomon.png#92,0,92,93"
+     "sprites/digimon-mastertyrannomon.png#0,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#0,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#96,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#96,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#192,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#192,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#288,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#288,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#384,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#384,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#480,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#480,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#576,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#576,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#672,0,96,94",
+     "sprites/digimon-mastertyrannomon.png#672,0,96,94"
+    ],
+    "walk": [
+     "sprites/digimon-mastertyrannomon.png#0,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#96,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#192,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#288,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#384,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#480,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#576,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#672,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#768,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#864,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#960,94,96,94",
+     "sprites/digimon-mastertyrannomon.png#0,188,96,94"
+    ],
+    "attack": [
+     "sprites/digimon-mastertyrannomon.png#0,282,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,282,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,282,160,94",
+     "sprites/digimon-mastertyrannomon.png#480,282,160,94",
+     "sprites/digimon-mastertyrannomon.png#640,282,160,94",
+     "sprites/digimon-mastertyrannomon.png#800,282,160,94",
+     "sprites/digimon-mastertyrannomon.png#0,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#480,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#640,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#800,376,160,94",
+     "sprites/digimon-mastertyrannomon.png#0,470,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,470,160,94",
+     "sprites/digimon-mastertyrannomon.png#0,282,160,94"
+    ],
+    "defeat": [
+     "sprites/digimon-mastertyrannomon.png#0,564,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,564,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,564,160,94",
+     "sprites/digimon-mastertyrannomon.png#480,564,160,94",
+     "sprites/digimon-mastertyrannomon.png#640,564,160,94",
+     "sprites/digimon-mastertyrannomon.png#800,564,160,94",
+     "sprites/digimon-mastertyrannomon.png#0,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#480,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#640,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#800,658,160,94",
+     "sprites/digimon-mastertyrannomon.png#0,752,160,94",
+     "sprites/digimon-mastertyrannomon.png#160,752,160,94",
+     "sprites/digimon-mastertyrannomon.png#320,752,160,94"
     ]
    }
   },
