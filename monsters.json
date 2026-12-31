@@ -4593,7 +4593,7 @@
    "id": "v-tama/digimon/karatenmon",
    "name": "Karatenmon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 13,
    "look": "A crow-faced mountain monk who serves the Tengu and has mastered its own spirit through training. It carries two mystic swords and can read an enemy's next move from its heart. Moves: Satori, Shōgekiha. More: https://digimon.net/reference_en/detail.php?directory_name=karatenmon",
    "stats": {
     "power": 21,
@@ -4607,22 +4607,110 @@
     "v-tama/traits/field/toho-braves"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-karatenmon.png#0,0,93,102",
-     "sprites/digimon-karatenmon.png#93,0,93,102",
-     "sprites/digimon-karatenmon.png#186,0,93,102",
-     "sprites/digimon-karatenmon.png#279,0,93,102",
-     "sprites/digimon-karatenmon.png#372,0,93,102",
-     "sprites/digimon-karatenmon.png#279,0,93,102",
-     "sprites/digimon-karatenmon.png#186,0,93,102",
-     "sprites/digimon-karatenmon.png#93,0,93,102"
+     "sprites/digimon-karatenmon.png#0,0,84,100",
+     "sprites/digimon-karatenmon.png#84,0,84,100",
+     "sprites/digimon-karatenmon.png#168,0,84,100",
+     "sprites/digimon-karatenmon.png#252,0,84,100",
+     "sprites/digimon-karatenmon.png#336,0,84,100",
+     "sprites/digimon-karatenmon.png#420,0,84,100",
+     "sprites/digimon-karatenmon.png#504,0,84,100",
+     "sprites/digimon-karatenmon.png#588,0,84,100",
+     "sprites/digimon-karatenmon.png#672,0,84,100",
+     "sprites/digimon-karatenmon.png#756,0,84,100",
+     "sprites/digimon-karatenmon.png#840,0,84,100",
+     "sprites/digimon-karatenmon.png#924,0,84,100",
+     "sprites/digimon-karatenmon.png#1008,0,84,100",
+     "sprites/digimon-karatenmon.png#1092,0,84,100",
+     "sprites/digimon-karatenmon.png#0,100,84,100",
+     "sprites/digimon-karatenmon.png#84,100,84,100"
+    ],
+    "walk": [
+     "sprites/digimon-karatenmon.png#0,200,84,111",
+     "sprites/digimon-karatenmon.png#84,200,84,111",
+     "sprites/digimon-karatenmon.png#168,200,84,111",
+     "sprites/digimon-karatenmon.png#252,200,84,111",
+     "sprites/digimon-karatenmon.png#336,200,84,111",
+     "sprites/digimon-karatenmon.png#420,200,84,111",
+     "sprites/digimon-karatenmon.png#504,200,84,111",
+     "sprites/digimon-karatenmon.png#420,200,84,111",
+     "sprites/digimon-karatenmon.png#588,200,84,111",
+     "sprites/digimon-karatenmon.png#672,200,84,111",
+     "sprites/digimon-karatenmon.png#756,200,84,111",
+     "sprites/digimon-karatenmon.png#840,200,84,111"
+    ],
+    "attack": [
+     "sprites/digimon-karatenmon.png#0,311,314,116",
+     "sprites/digimon-karatenmon.png#314,311,314,116",
+     "sprites/digimon-karatenmon.png#628,311,314,116",
+     "sprites/digimon-karatenmon.png#0,427,314,116",
+     "sprites/digimon-karatenmon.png#314,427,314,116",
+     "sprites/digimon-karatenmon.png#628,427,314,116",
+     "sprites/digimon-karatenmon.png#0,543,314,116",
+     "sprites/digimon-karatenmon.png#314,543,314,116",
+     "sprites/digimon-karatenmon.png#628,543,314,116",
+     "sprites/digimon-karatenmon.png#0,659,314,116",
+     "sprites/digimon-karatenmon.png#314,659,314,116",
+     "sprites/digimon-karatenmon.png#628,659,314,116",
+     "sprites/digimon-karatenmon.png#0,775,314,116",
+     "sprites/digimon-karatenmon.png#314,775,314,116",
+     "sprites/digimon-karatenmon.png#628,775,314,116",
+     "sprites/digimon-karatenmon.png#0,311,314,116"
+    ],
+    "defeat": [
+     "sprites/digimon-karatenmon.png#0,891,314,116",
+     "sprites/digimon-karatenmon.png#314,891,314,116",
+     "sprites/digimon-karatenmon.png#628,891,314,116",
+     "sprites/digimon-karatenmon.png#0,1007,314,116",
+     "sprites/digimon-karatenmon.png#314,1007,314,116",
+     "sprites/digimon-karatenmon.png#628,1007,314,116",
+     "sprites/digimon-karatenmon.png#0,1123,314,116",
+     "sprites/digimon-karatenmon.png#314,1123,314,116",
+     "sprites/digimon-karatenmon.png#628,1123,314,116",
+     "sprites/digimon-karatenmon.png#0,1239,314,116",
+     "sprites/digimon-karatenmon.png#0,1239,314,116",
+     "sprites/digimon-karatenmon.png#0,1239,314,116",
+     "sprites/digimon-karatenmon.png#0,1239,314,116",
+     "sprites/digimon-karatenmon.png#0,1239,314,116",
+     "sprites/digimon-karatenmon.png#314,1239,314,116",
+     "sprites/digimon-karatenmon.png#628,1239,314,116",
+     "sprites/digimon-karatenmon.png#0,1355,314,116",
+     "sprites/digimon-karatenmon.png#314,1355,314,116"
     ]
    }
   },
