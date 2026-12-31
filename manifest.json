@@ -7,9 +7,9 @@
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
-  "monsters": 572,
+  "monsters": 574,
   "secret": 157,
-  "trees": 22,
+  "trees": 24,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -39,7 +39,9 @@
    "v-tama/lines/keramon",
    "v-tama/lines/armes",
    "v-tama/line/starry",
-   "v-tama/line/leomon"
+   "v-tama/line/leomon",
+   "v-tama/lines/snow",
+   "v-tama/lines/ground"
   ]
  },
  "needs": []
