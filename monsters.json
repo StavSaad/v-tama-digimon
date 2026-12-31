@@ -36785,7 +36785,7 @@
    "id": "v-tama/digimon/chaosmon",
    "name": "Chaosmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "BanchoLeomon and Darkdramon joined in one unstable body. Their two cores never fully merged, so each arm still carries a trace of its old owner. The Digital World treats it as a bug, and it does not live long. Moves: Bancho Blade, Dark Prominence. More: https://digimon.net/reference_en/detail.php?directory_name=chaosmon",
    "stats": {
     "power": 45,
@@ -36798,12 +36798,31 @@
    ],
    "usual": "me/level/2i3izf",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-chaosmon/idle_1.png"
+     "sprites/digimon-chaosmon.png#0,0,99,140",
+     "sprites/digimon-chaosmon.png#0,0,99,140",
+     "sprites/digimon-chaosmon.png#99,0,99,140",
+     "sprites/digimon-chaosmon.png#99,0,99,140",
+     "sprites/digimon-chaosmon.png#198,0,99,140",
+     "sprites/digimon-chaosmon.png#198,0,99,140",
+     "sprites/digimon-chaosmon.png#297,0,99,140",
+     "sprites/digimon-chaosmon.png#297,0,99,140",
+     "sprites/digimon-chaosmon.png#396,0,99,140",
+     "sprites/digimon-chaosmon.png#396,0,99,140",
+     "sprites/digimon-chaosmon.png#495,0,99,140",
+     "sprites/digimon-chaosmon.png#495,0,99,140",
+     "sprites/digimon-chaosmon.png#594,0,99,140",
+     "sprites/digimon-chaosmon.png#594,0,99,140",
+     "sprites/digimon-chaosmon.png#693,0,99,140",
+     "sprites/digimon-chaosmon.png#693,0,99,140"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/chaosmon-va",
@@ -38236,7 +38255,7 @@
    "id": "v-tama/digimon/dynasmon",
    "name": "Dynasmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A Royal Knight with the strength of a wyvern. It serves whoever shares its idea of justice and stays loyal even if the rest of the world calls that lord evil. Moves: Dragon's Roar, Wyvern's Breath. More: https://digimon.net/reference_en/detail.php?directory_name=dynasmon",
    "stats": {
     "power": 36,
@@ -38250,18 +38269,37 @@
    ],
    "usual": "legend",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-dynasmon/idle_1.png"
+     "sprites/digimon-dynasmon.png#0,0,107,110",
+     "sprites/digimon-dynasmon.png#0,0,107,110",
+     "sprites/digimon-dynasmon.png#107,0,107,110",
+     "sprites/digimon-dynasmon.png#107,0,107,110",
+     "sprites/digimon-dynasmon.png#214,0,107,110",
+     "sprites/digimon-dynasmon.png#214,0,107,110",
+     "sprites/digimon-dynasmon.png#321,0,107,110",
+     "sprites/digimon-dynasmon.png#321,0,107,110",
+     "sprites/digimon-dynasmon.png#428,0,107,110",
+     "sprites/digimon-dynasmon.png#428,0,107,110",
+     "sprites/digimon-dynasmon.png#321,0,107,110",
+     "sprites/digimon-dynasmon.png#321,0,107,110",
+     "sprites/digimon-dynasmon.png#214,0,107,110",
+     "sprites/digimon-dynasmon.png#214,0,107,110",
+     "sprites/digimon-dynasmon.png#107,0,107,110",
+     "sprites/digimon-dynasmon.png#107,0,107,110"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/lordknightmon",
    "name": "LordKnightmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A Royal Knight and the king of all Knightmon. It follows its own justice and will do anything for lasting peace, even rule by force, yet it is kind to the weak. Moves: Spiral Masquerade, Fist of Athena. More: https://digimon.net/reference_en/detail.php?directory_name=lordknightmon",
    "stats": {
     "power": 32,
@@ -38274,18 +38312,37 @@
    ],
    "usual": "legend",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-lordknightmon/idle_1.png"
+     "sprites/digimon-lordknightmon.png#0,0,65,99",
+     "sprites/digimon-lordknightmon.png#0,0,65,99",
+     "sprites/digimon-lordknightmon.png#65,0,65,99",
+     "sprites/digimon-lordknightmon.png#65,0,65,99",
+     "sprites/digimon-lordknightmon.png#130,0,65,99",
+     "sprites/digimon-lordknightmon.png#130,0,65,99",
+     "sprites/digimon-lordknightmon.png#195,0,65,99",
+     "sprites/digimon-lordknightmon.png#195,0,65,99",
+     "sprites/digimon-lordknightmon.png#260,0,65,99",
+     "sprites/digimon-lordknightmon.png#260,0,65,99",
+     "sprites/digimon-lordknightmon.png#195,0,65,99",
+     "sprites/digimon-lordknightmon.png#195,0,65,99",
+     "sprites/digimon-lordknightmon.png#130,0,65,99",
+     "sprites/digimon-lordknightmon.png#130,0,65,99",
+     "sprites/digimon-lordknightmon.png#65,0,65,99",
+     "sprites/digimon-lordknightmon.png#65,0,65,99"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/ulforceveedramon",
    "name": "UlforceVeedramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The fastest of the Royal Knights, known from an ancient prophecy. Its armour is Blue Digizoid, the lightest of its kind. The bracelets on its arms grow into a sword or a shield when needed. Moves: The Ray of Victory. More: https://digimon.net/reference_en/detail.php?directory_name=ulforcevdramon",
    "stats": {
     "power": 28,
@@ -38301,12 +38358,31 @@
    ],
    "usual": "legend",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-ulforceveedramon/idle_1.png"
+     "sprites/digimon-ulforceveedramon.png#0,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#0,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#78,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#78,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#312,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#312,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#234,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#156,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#78,0,78,104",
+     "sprites/digimon-ulforceveedramon.png#78,0,78,104"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/ulforceveedramon-fm",
@@ -38339,7 +38415,7 @@
    "id": "v-tama/digimon/craniamon",
    "name": "Craniamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The most well-mannered of the Royal Knights, and a perfectionist. It wants a fair duel, and the stronger the enemy, the happier it is. For three seconds its shield Avalon stops any attack at all. Moves: Waltz's End, Breath of the Gods. More: https://digimon.net/reference_en/detail.php?directory_name=craniummon",
    "stats": {
     "power": 28,
@@ -38353,12 +38429,31 @@
    ],
    "usual": "legend",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-craniamon/idle_1.png"
+     "sprites/digimon-craniamon.png#0,0,80,129",
+     "sprites/digimon-craniamon.png#0,0,80,129",
+     "sprites/digimon-craniamon.png#80,0,80,129",
+     "sprites/digimon-craniamon.png#80,0,80,129",
+     "sprites/digimon-craniamon.png#160,0,80,129",
+     "sprites/digimon-craniamon.png#160,0,80,129",
+     "sprites/digimon-craniamon.png#240,0,80,129",
+     "sprites/digimon-craniamon.png#240,0,80,129",
+     "sprites/digimon-craniamon.png#320,0,80,129",
+     "sprites/digimon-craniamon.png#320,0,80,129",
+     "sprites/digimon-craniamon.png#240,0,80,129",
+     "sprites/digimon-craniamon.png#240,0,80,129",
+     "sprites/digimon-craniamon.png#160,0,80,129",
+     "sprites/digimon-craniamon.png#160,0,80,129",
+     "sprites/digimon-craniamon.png#80,0,80,129",
+     "sprites/digimon-craniamon.png#80,0,80,129"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/craniamon-enbarrmon",
@@ -38464,7 +38559,7 @@
    "id": "v-tama/digimon/examon",
    "name": "Examon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A Royal Knight and the emperor of all dragons. Its data is so huge that old devices could not even show it. Its wings decide for themselves when to be a shield. Moves: Avalon's Gate, Pendragon's Glory, Dragonic Impact. More: https://digimon.net/reference_en/detail.php?directory_name=examon",
    "stats": {
     "power": 44,
@@ -38478,12 +38573,31 @@
    ],
    "usual": "me/level/2i3izf",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-examon/idle_1.png"
+     "sprites/digimon-examon.png#0,0,182,141",
+     "sprites/digimon-examon.png#0,0,182,141",
+     "sprites/digimon-examon.png#182,0,182,141",
+     "sprites/digimon-examon.png#182,0,182,141",
+     "sprites/digimon-examon.png#364,0,182,141",
+     "sprites/digimon-examon.png#364,0,182,141",
+     "sprites/digimon-examon.png#546,0,182,141",
+     "sprites/digimon-examon.png#546,0,182,141",
+     "sprites/digimon-examon.png#728,0,182,141",
+     "sprites/digimon-examon.png#728,0,182,141",
+     "sprites/digimon-examon.png#910,0,182,141",
+     "sprites/digimon-examon.png#910,0,182,141",
+     "sprites/digimon-examon.png#1092,0,182,141",
+     "sprites/digimon-examon.png#1092,0,182,141",
+     "sprites/digimon-examon.png#1274,0,182,141",
+     "sprites/digimon-examon.png#1274,0,182,141"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/gankoomon",
@@ -38953,6 +39067,313 @@
     ]
    },
    "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/coelamon",
+   "name": "Coelamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "An ancient fish with tough skin, whose fins have turned into limbs. It turns up in the Net Ocean when a network that hackers wrecked is repaired. The first Digimon to walk on land may have looked like this. Moves: Fossil Bite, Variable Darts. More: https://digimon.net/reference_en/detail.php?directory_name=coelamon",
+   "stats": {
+    "power": 13,
+    "guard": 12,
+    "speed": 7
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-coelamon.png#0,0,85,82",
+     "sprites/digimon-coelamon.png#0,0,85,82",
+     "sprites/digimon-coelamon.png#85,0,85,82",
+     "sprites/digimon-coelamon.png#85,0,85,82",
+     "sprites/digimon-coelamon.png#170,0,85,82",
+     "sprites/digimon-coelamon.png#170,0,85,82",
+     "sprites/digimon-coelamon.png#255,0,85,82",
+     "sprites/digimon-coelamon.png#255,0,85,82",
+     "sprites/digimon-coelamon.png#340,0,85,82",
+     "sprites/digimon-coelamon.png#340,0,85,82",
+     "sprites/digimon-coelamon.png#425,0,85,82",
+     "sprites/digimon-coelamon.png#425,0,85,82",
+     "sprites/digimon-coelamon.png#510,0,85,82",
+     "sprites/digimon-coelamon.png#510,0,85,82",
+     "sprites/digimon-coelamon.png#595,0,85,82",
+     "sprites/digimon-coelamon.png#595,0,85,82"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/dolphmon",
+   "name": "Dolphmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A dolphin born from a strange signal in software for talking with animals. It is very clever and hard to understand, and it never leaves the sea. It dislikes pointless fights, but shows no mercy when challenged. Moves: Shaking Pulse, Pulse Blast. More: https://digimon.net/reference_en/detail.php?directory_name=rukamon",
+   "stats": {
+    "power": 9,
+    "guard": 8,
+    "speed": 15
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-dolphmon.png#0,0,59,89",
+     "sprites/digimon-dolphmon.png#0,0,59,89",
+     "sprites/digimon-dolphmon.png#59,0,59,89",
+     "sprites/digimon-dolphmon.png#59,0,59,89",
+     "sprites/digimon-dolphmon.png#118,0,59,89",
+     "sprites/digimon-dolphmon.png#118,0,59,89",
+     "sprites/digimon-dolphmon.png#177,0,59,89",
+     "sprites/digimon-dolphmon.png#177,0,59,89",
+     "sprites/digimon-dolphmon.png#236,0,59,89",
+     "sprites/digimon-dolphmon.png#236,0,59,89",
+     "sprites/digimon-dolphmon.png#295,0,59,89",
+     "sprites/digimon-dolphmon.png#295,0,59,89",
+     "sprites/digimon-dolphmon.png#354,0,59,89",
+     "sprites/digimon-dolphmon.png#354,0,59,89",
+     "sprites/digimon-dolphmon.png#413,0,59,89",
+     "sprites/digimon-dolphmon.png#413,0,59,89"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/dragomon",
+   "name": "Dragomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Sinful Priest of the Ocean Floor, feared as an evil god. It may come from a virus that led ships off course. Its body is a bundle of countless tentacles in the shape of a man. It holds its rosary and mourns those it defeats. Moves: Forbidden Trident, Tentacle Claw. More: https://digimon.net/reference_en/detail.php?directory_name=dagomon",
+   "stats": {
+    "power": 23,
+    "guard": 20,
+    "speed": 13
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-dragomon.png#0,0,73,90",
+     "sprites/digimon-dragomon.png#0,0,73,90",
+     "sprites/digimon-dragomon.png#73,0,73,90",
+     "sprites/digimon-dragomon.png#73,0,73,90",
+     "sprites/digimon-dragomon.png#146,0,73,90",
+     "sprites/digimon-dragomon.png#146,0,73,90",
+     "sprites/digimon-dragomon.png#219,0,73,90",
+     "sprites/digimon-dragomon.png#219,0,73,90",
+     "sprites/digimon-dragomon.png#292,0,73,90",
+     "sprites/digimon-dragomon.png#292,0,73,90",
+     "sprites/digimon-dragomon.png#219,0,73,90",
+     "sprites/digimon-dragomon.png#219,0,73,90",
+     "sprites/digimon-dragomon.png#146,0,73,90",
+     "sprites/digimon-dragomon.png#146,0,73,90",
+     "sprites/digimon-dragomon.png#73,0,73,90",
+     "sprites/digimon-dragomon.png#73,0,73,90"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/mastertyrannomon",
+   "name": "MasterTyrannomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Tyrannomon that came through many hard battles, as the scars all over its body show. Now it teaches the young Tyrannomon that follow it how to become real warriors. Moves: Master Fire. More: https://digimon.net/reference_en/detail.php?directory_name=mastertyranomon",
+   "stats": {
+    "power": 24,
+    "guard": 20,
+    "speed": 12
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-mastertyrannomon.png#0,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#0,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#92,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#92,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#368,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#368,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#276,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#184,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#92,0,92,93",
+     "sprites/digimon-mastertyrannomon.png#92,0,92,93"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/metalgreymon-xw",
+   "name": "MetalGreymon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The blue Greymon of the Xros Wars series, wearing the armour of MailBirdramon. Greymon was at its best one on one; with burning claws and homing beams it can now take on a whole crowd. Moves: Trident Arm, Giga Destroyer. More: https://digimon.net/reference_en/detail.php?directory_name=metalgreymon",
+   "stats": {
+    "power": 25,
+    "guard": 18,
+    "speed": 13
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-metalgreymon-xw.png#0,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#0,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#111,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#111,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#444,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#444,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#333,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#222,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#111,0,111,96",
+     "sprites/digimon-metalgreymon-xw.png#111,0,111,96"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/grankuwagamon",
+   "name": "GranKuwagamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The final form of the Kuwagamon family, called the Demon of the Deep Forest. It sleeps by day and hunts by night, and meeting it means the end. Its fight with its rival HerculesKabuterimon never stops. Moves: Dimension Scissor. More: https://digimon.net/reference_en/detail.php?directory_name=grankuwagamon",
+   "stats": {
+    "power": 36,
+    "guard": 25,
+    "speed": 19
+   },
+   "traits": [
+    "v-tama/traits/attribute/free",
+    "v-tama/traits/field/jungle-troopers",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-grankuwagamon.png#0,0,119,101",
+     "sprites/digimon-grankuwagamon.png#0,0,119,101",
+     "sprites/digimon-grankuwagamon.png#119,0,119,101",
+     "sprites/digimon-grankuwagamon.png#119,0,119,101",
+     "sprites/digimon-grankuwagamon.png#238,0,119,101",
+     "sprites/digimon-grankuwagamon.png#238,0,119,101",
+     "sprites/digimon-grankuwagamon.png#357,0,119,101",
+     "sprites/digimon-grankuwagamon.png#357,0,119,101",
+     "sprites/digimon-grankuwagamon.png#476,0,119,101",
+     "sprites/digimon-grankuwagamon.png#476,0,119,101",
+     "sprites/digimon-grankuwagamon.png#357,0,119,101",
+     "sprites/digimon-grankuwagamon.png#357,0,119,101",
+     "sprites/digimon-grankuwagamon.png#238,0,119,101",
+     "sprites/digimon-grankuwagamon.png#238,0,119,101",
+     "sprites/digimon-grankuwagamon.png#119,0,119,101",
+     "sprites/digimon-grankuwagamon.png#119,0,119,101"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/tigervespamon",
+   "name": "TigerVespamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A slim cyborg that guards the Royal Base, a secret honey base in the sky. Only the very best join its commandos and get a codename. Tiger earned that name by fighting alone, with two blades it uses like fangs. Moves: Mach Stinger V. More: https://digimon.net/reference_en/detail.php?directory_name=tigervespamon",
+   "stats": {
+    "power": 33,
+    "guard": 19,
+    "speed": 28
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/jungle-troopers",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-tigervespamon.png#0,0,107,103",
+     "sprites/digimon-tigervespamon.png#0,0,107,103",
+     "sprites/digimon-tigervespamon.png#107,0,107,103",
+     "sprites/digimon-tigervespamon.png#107,0,107,103",
+     "sprites/digimon-tigervespamon.png#214,0,107,103",
+     "sprites/digimon-tigervespamon.png#214,0,107,103",
+     "sprites/digimon-tigervespamon.png#321,0,107,103",
+     "sprites/digimon-tigervespamon.png#321,0,107,103",
+     "sprites/digimon-tigervespamon.png#428,0,107,103",
+     "sprites/digimon-tigervespamon.png#428,0,107,103",
+     "sprites/digimon-tigervespamon.png#321,0,107,103",
+     "sprites/digimon-tigervespamon.png#321,0,107,103",
+     "sprites/digimon-tigervespamon.png#214,0,107,103",
+     "sprites/digimon-tigervespamon.png#214,0,107,103",
+     "sprites/digimon-tigervespamon.png#107,0,107,103",
+     "sprites/digimon-tigervespamon.png#107,0,107,103"
+    ]
+   }
   }
  ],
  "traits": [
