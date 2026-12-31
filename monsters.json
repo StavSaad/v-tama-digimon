@@ -37273,7 +37273,7 @@
    "id": "v-tama/digimon/peckmon",
    "name": "Peckmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A bird with strong legs that runs faster than it flies. It throws steel feathers from under its wings and pecks like a woodpecker. Moves: Spiral Claw, Kunai Wing, Thousand Beaks. More: https://digimon.net/reference_en/detail.php?directory_name=peckmon",
    "stats": {
     "power": 9,
@@ -37288,22 +37288,106 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-peckmon.png#0,0,56,79",
-     "sprites/digimon-peckmon.png#56,0,56,79",
-     "sprites/digimon-peckmon.png#112,0,56,79",
-     "sprites/digimon-peckmon.png#168,0,56,79",
-     "sprites/digimon-peckmon.png#224,0,56,79",
-     "sprites/digimon-peckmon.png#168,0,56,79",
-     "sprites/digimon-peckmon.png#112,0,56,79",
-     "sprites/digimon-peckmon.png#56,0,56,79"
+     "sprites/digimon-peckmon.png#0,0,62,73",
+     "sprites/digimon-peckmon.png#0,0,62,73",
+     "sprites/digimon-peckmon.png#62,0,62,73",
+     "sprites/digimon-peckmon.png#62,0,62,73",
+     "sprites/digimon-peckmon.png#124,0,62,73",
+     "sprites/digimon-peckmon.png#124,0,62,73",
+     "sprites/digimon-peckmon.png#186,0,62,73",
+     "sprites/digimon-peckmon.png#186,0,62,73",
+     "sprites/digimon-peckmon.png#248,0,62,73",
+     "sprites/digimon-peckmon.png#248,0,62,73",
+     "sprites/digimon-peckmon.png#310,0,62,73",
+     "sprites/digimon-peckmon.png#372,0,62,73",
+     "sprites/digimon-peckmon.png#434,0,62,73",
+     "sprites/digimon-peckmon.png#434,0,62,73",
+     "sprites/digimon-peckmon.png#496,0,62,73",
+     "sprites/digimon-peckmon.png#496,0,62,73"
+    ],
+    "walk": [
+     "sprites/digimon-peckmon.png#0,73,56,73",
+     "sprites/digimon-peckmon.png#56,73,56,73",
+     "sprites/digimon-peckmon.png#112,73,56,73",
+     "sprites/digimon-peckmon.png#168,73,56,73",
+     "sprites/digimon-peckmon.png#224,73,56,73",
+     "sprites/digimon-peckmon.png#280,73,56,73",
+     "sprites/digimon-peckmon.png#336,73,56,73",
+     "sprites/digimon-peckmon.png#392,73,56,73"
+    ],
+    "attack": [
+     "sprites/digimon-peckmon.png#0,146,308,73",
+     "sprites/digimon-peckmon.png#308,146,308,73",
+     "sprites/digimon-peckmon.png#616,146,308,73",
+     "sprites/digimon-peckmon.png#0,219,308,73",
+     "sprites/digimon-peckmon.png#308,219,308,73",
+     "sprites/digimon-peckmon.png#616,219,308,73",
+     "sprites/digimon-peckmon.png#0,292,308,73",
+     "sprites/digimon-peckmon.png#308,292,308,73",
+     "sprites/digimon-peckmon.png#616,292,308,73",
+     "sprites/digimon-peckmon.png#0,365,308,73",
+     "sprites/digimon-peckmon.png#308,365,308,73",
+     "sprites/digimon-peckmon.png#616,365,308,73",
+     "sprites/digimon-peckmon.png#0,438,308,73",
+     "sprites/digimon-peckmon.png#308,438,308,73",
+     "sprites/digimon-peckmon.png#616,438,308,73",
+     "sprites/digimon-peckmon.png#0,146,308,73"
+    ],
+    "defeat": [
+     "sprites/digimon-peckmon.png#0,511,308,73",
+     "sprites/digimon-peckmon.png#308,511,308,73",
+     "sprites/digimon-peckmon.png#616,511,308,73",
+     "sprites/digimon-peckmon.png#0,584,308,73",
+     "sprites/digimon-peckmon.png#308,584,308,73",
+     "sprites/digimon-peckmon.png#616,584,308,73",
+     "sprites/digimon-peckmon.png#0,657,308,73",
+     "sprites/digimon-peckmon.png#308,657,308,73",
+     "sprites/digimon-peckmon.png#616,584,308,73",
+     "sprites/digimon-peckmon.png#616,657,308,73",
+     "sprites/digimon-peckmon.png#616,657,308,73",
+     "sprites/digimon-peckmon.png#616,657,308,73",
+     "sprites/digimon-peckmon.png#616,657,308,73",
+     "sprites/digimon-peckmon.png#616,657,308,73",
+     "sprites/digimon-peckmon.png#0,730,308,73",
+     "sprites/digimon-peckmon.png#308,730,308,73",
+     "sprites/digimon-peckmon.png#616,730,308,73",
+     "sprites/digimon-peckmon.png#0,803,308,73"
     ]
    }
   },
