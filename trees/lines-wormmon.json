@@ -21,6 +21,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/kodokugumon",
+     "when": {
+      "trainingsMin": 2
+     }
+    },
+    {
      "to": "v-tama/digimon/minomon",
      "when": {}
     }
@@ -230,6 +236,23 @@
   },
   {
    "m": "v-tama/digimon/yanmamon",
+   "level": "adult",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/kodokugumon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/dokugumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/dokugumon",
    "level": "adult",
    "hours": null,
    "next": []
