@@ -36339,7 +36339,7 @@
    "id": "v-tama/digimon/sukamon",
    "name": "Sukamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A golden pile of scrap data from a computer's trash can. It is neither strong nor smart, and other Digimon avoid it. Its small friend Chuumon talks it into mischief. Moves: Poop. More: https://digimon.net/reference_en/detail.php?directory_name=scumon",
    "stats": {
     "power": 8,
@@ -36351,10 +36351,38 @@
     "v-tama/traits/field/metal-empire"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -36375,6 +36403,58 @@
      "sprites/digimon-sukamon.png#174,0,87,80",
      "sprites/digimon-sukamon.png#87,0,87,80",
      "sprites/digimon-sukamon.png#87,0,87,80"
+    ],
+    "walk": [
+     "sprites/digimon-sukamon.png#0,80,267,97",
+     "sprites/digimon-sukamon.png#267,80,267,97",
+     "sprites/digimon-sukamon.png#534,80,267,97",
+     "sprites/digimon-sukamon.png#801,80,267,97",
+     "sprites/digimon-sukamon.png#0,177,267,97",
+     "sprites/digimon-sukamon.png#267,177,267,97",
+     "sprites/digimon-sukamon.png#534,177,267,97",
+     "sprites/digimon-sukamon.png#801,177,267,97",
+     "sprites/digimon-sukamon.png#0,274,267,97",
+     "sprites/digimon-sukamon.png#267,274,267,97",
+     "sprites/digimon-sukamon.png#534,274,267,97",
+     "sprites/digimon-sukamon.png#801,274,267,97"
+    ],
+    "attack": [
+     "sprites/digimon-sukamon.png#0,371,267,97",
+     "sprites/digimon-sukamon.png#267,371,267,97",
+     "sprites/digimon-sukamon.png#534,371,267,97",
+     "sprites/digimon-sukamon.png#801,371,267,97",
+     "sprites/digimon-sukamon.png#0,468,267,97",
+     "sprites/digimon-sukamon.png#267,468,267,97",
+     "sprites/digimon-sukamon.png#534,468,267,97",
+     "sprites/digimon-sukamon.png#801,468,267,97",
+     "sprites/digimon-sukamon.png#0,565,267,97",
+     "sprites/digimon-sukamon.png#267,565,267,97",
+     "sprites/digimon-sukamon.png#534,565,267,97",
+     "sprites/digimon-sukamon.png#801,565,267,97",
+     "sprites/digimon-sukamon.png#0,662,267,97",
+     "sprites/digimon-sukamon.png#267,662,267,97",
+     "sprites/digimon-sukamon.png#534,662,267,97",
+     "sprites/digimon-sukamon.png#0,371,267,97"
+    ],
+    "defeat": [
+     "sprites/digimon-sukamon.png#0,759,267,97",
+     "sprites/digimon-sukamon.png#267,759,267,97",
+     "sprites/digimon-sukamon.png#534,759,267,97",
+     "sprites/digimon-sukamon.png#801,759,267,97",
+     "sprites/digimon-sukamon.png#0,856,267,97",
+     "sprites/digimon-sukamon.png#267,856,267,97",
+     "sprites/digimon-sukamon.png#534,856,267,97",
+     "sprites/digimon-sukamon.png#801,856,267,97",
+     "sprites/digimon-sukamon.png#0,953,267,97",
+     "sprites/digimon-sukamon.png#267,953,267,97",
+     "sprites/digimon-sukamon.png#267,953,267,97",
+     "sprites/digimon-sukamon.png#267,953,267,97",
+     "sprites/digimon-sukamon.png#267,953,267,97",
+     "sprites/digimon-sukamon.png#267,953,267,97",
+     "sprites/digimon-sukamon.png#534,953,267,97",
+     "sprites/digimon-sukamon.png#801,953,267,97",
+     "sprites/digimon-sukamon.png#0,1050,267,97",
+     "sprites/digimon-sukamon.png#267,1050,267,97"
     ]
    }
   },
@@ -41344,7 +41424,7 @@
    "id": "v-tama/digimon/platinumsukamon",
    "name": "PlatinumSukamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A Sukamon that took in the data of rare metals and now shines like platinum. It looks very grand, but it is hardly any stronger than a normal Sukamon. Moves: Rare Metal Poop. More: https://digimon.net/reference_en/detail.php?directory_name=platinasukamon",
    "stats": {
     "power": 9,
@@ -41356,10 +41436,38 @@
     "v-tama/traits/field/metal-empire"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -41380,6 +41488,58 @@
      "sprites/digimon-platinumsukamon.png#174,0,87,80",
      "sprites/digimon-platinumsukamon.png#87,0,87,80",
      "sprites/digimon-platinumsukamon.png#87,0,87,80"
+    ],
+    "walk": [
+     "sprites/digimon-platinumsukamon.png#0,80,267,97",
+     "sprites/digimon-platinumsukamon.png#267,80,267,97",
+     "sprites/digimon-platinumsukamon.png#534,80,267,97",
+     "sprites/digimon-platinumsukamon.png#801,80,267,97",
+     "sprites/digimon-platinumsukamon.png#0,177,267,97",
+     "sprites/digimon-platinumsukamon.png#267,177,267,97",
+     "sprites/digimon-platinumsukamon.png#534,177,267,97",
+     "sprites/digimon-platinumsukamon.png#801,177,267,97",
+     "sprites/digimon-platinumsukamon.png#0,274,267,97",
+     "sprites/digimon-platinumsukamon.png#267,274,267,97",
+     "sprites/digimon-platinumsukamon.png#534,274,267,97",
+     "sprites/digimon-platinumsukamon.png#801,274,267,97"
+    ],
+    "attack": [
+     "sprites/digimon-platinumsukamon.png#0,371,267,97",
+     "sprites/digimon-platinumsukamon.png#267,371,267,97",
+     "sprites/digimon-platinumsukamon.png#534,371,267,97",
+     "sprites/digimon-platinumsukamon.png#801,371,267,97",
+     "sprites/digimon-platinumsukamon.png#0,468,267,97",
+     "sprites/digimon-platinumsukamon.png#267,468,267,97",
+     "sprites/digimon-platinumsukamon.png#534,468,267,97",
+     "sprites/digimon-platinumsukamon.png#801,468,267,97",
+     "sprites/digimon-platinumsukamon.png#0,565,267,97",
+     "sprites/digimon-platinumsukamon.png#267,565,267,97",
+     "sprites/digimon-platinumsukamon.png#534,565,267,97",
+     "sprites/digimon-platinumsukamon.png#801,565,267,97",
+     "sprites/digimon-platinumsukamon.png#0,662,267,97",
+     "sprites/digimon-platinumsukamon.png#267,662,267,97",
+     "sprites/digimon-platinumsukamon.png#534,662,267,97",
+     "sprites/digimon-platinumsukamon.png#0,371,267,97"
+    ],
+    "defeat": [
+     "sprites/digimon-platinumsukamon.png#0,759,267,97",
+     "sprites/digimon-platinumsukamon.png#267,759,267,97",
+     "sprites/digimon-platinumsukamon.png#534,759,267,97",
+     "sprites/digimon-platinumsukamon.png#801,759,267,97",
+     "sprites/digimon-platinumsukamon.png#0,856,267,97",
+     "sprites/digimon-platinumsukamon.png#267,856,267,97",
+     "sprites/digimon-platinumsukamon.png#534,856,267,97",
+     "sprites/digimon-platinumsukamon.png#801,856,267,97",
+     "sprites/digimon-platinumsukamon.png#0,953,267,97",
+     "sprites/digimon-platinumsukamon.png#267,953,267,97",
+     "sprites/digimon-platinumsukamon.png#267,953,267,97",
+     "sprites/digimon-platinumsukamon.png#267,953,267,97",
+     "sprites/digimon-platinumsukamon.png#267,953,267,97",
+     "sprites/digimon-platinumsukamon.png#267,953,267,97",
+     "sprites/digimon-platinumsukamon.png#534,953,267,97",
+     "sprites/digimon-platinumsukamon.png#801,953,267,97",
+     "sprites/digimon-platinumsukamon.png#0,1050,267,97",
+     "sprites/digimon-platinumsukamon.png#267,1050,267,97"
     ]
    }
   },
