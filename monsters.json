@@ -4718,7 +4718,7 @@
    "id": "v-tama/digimon/tengumon",
    "name": "Tengumon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A great Tengu who trains a band of Karatenmon deep in the mountains. Whoever defeats the master takes its place. One wave of its war fan raises a burning tornado. Moves: Apostate's Stiletto, Sonten Firestorm. More: https://digimon.net/reference_en/detail.php?directory_name=tengumon",
    "stats": {
     "power": 29,
@@ -4732,13 +4732,112 @@
     "v-tama/traits/field/toho-braves"
    ],
    "usual": "legend",
-   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-tengumon/idle_1.png"
+     "sprites/digimon-tengumon.png#0,0,132,138",
+     "sprites/digimon-tengumon.png#0,0,132,138",
+     "sprites/digimon-tengumon.png#0,0,132,138",
+     "sprites/digimon-tengumon.png#132,0,132,138",
+     "sprites/digimon-tengumon.png#264,0,132,138",
+     "sprites/digimon-tengumon.png#264,0,132,138",
+     "sprites/digimon-tengumon.png#396,0,132,138",
+     "sprites/digimon-tengumon.png#396,0,132,138",
+     "sprites/digimon-tengumon.png#396,0,132,138",
+     "sprites/digimon-tengumon.png#396,0,132,138",
+     "sprites/digimon-tengumon.png#396,0,132,138",
+     "sprites/digimon-tengumon.png#264,0,132,138",
+     "sprites/digimon-tengumon.png#264,0,132,138",
+     "sprites/digimon-tengumon.png#132,0,132,138",
+     "sprites/digimon-tengumon.png#0,0,132,138",
+     "sprites/digimon-tengumon.png#0,0,132,138"
+    ],
+    "walk": [
+     "sprites/digimon-tengumon.png#0,138,120,158",
+     "sprites/digimon-tengumon.png#0,138,120,158",
+     "sprites/digimon-tengumon.png#120,138,120,158",
+     "sprites/digimon-tengumon.png#240,138,120,158",
+     "sprites/digimon-tengumon.png#360,138,120,158",
+     "sprites/digimon-tengumon.png#360,138,120,158",
+     "sprites/digimon-tengumon.png#480,138,120,158",
+     "sprites/digimon-tengumon.png#480,138,120,158",
+     "sprites/digimon-tengumon.png#600,138,120,158",
+     "sprites/digimon-tengumon.png#360,138,120,158",
+     "sprites/digimon-tengumon.png#240,138,120,158",
+     "sprites/digimon-tengumon.png#240,138,120,158"
+    ],
+    "attack": [
+     "sprites/digimon-tengumon.png#0,296,490,139",
+     "sprites/digimon-tengumon.png#490,296,490,139",
+     "sprites/digimon-tengumon.png#980,296,490,139",
+     "sprites/digimon-tengumon.png#980,296,490,139",
+     "sprites/digimon-tengumon.png#0,435,490,139",
+     "sprites/digimon-tengumon.png#490,435,490,139",
+     "sprites/digimon-tengumon.png#980,435,490,139",
+     "sprites/digimon-tengumon.png#0,574,490,139",
+     "sprites/digimon-tengumon.png#490,574,490,139",
+     "sprites/digimon-tengumon.png#980,574,490,139",
+     "sprites/digimon-tengumon.png#0,713,490,139",
+     "sprites/digimon-tengumon.png#490,713,490,139",
+     "sprites/digimon-tengumon.png#980,713,490,139",
+     "sprites/digimon-tengumon.png#0,852,490,139",
+     "sprites/digimon-tengumon.png#0,296,490,139",
+     "sprites/digimon-tengumon.png#0,296,490,139"
+    ],
+    "defeat": [
+     "sprites/digimon-tengumon.png#0,991,178,135",
+     "sprites/digimon-tengumon.png#178,991,178,135",
+     "sprites/digimon-tengumon.png#356,991,178,135",
+     "sprites/digimon-tengumon.png#534,991,178,135",
+     "sprites/digimon-tengumon.png#712,991,178,135",
+     "sprites/digimon-tengumon.png#890,991,178,135",
+     "sprites/digimon-tengumon.png#1068,991,178,135",
+     "sprites/digimon-tengumon.png#1246,991,178,135",
+     "sprites/digimon-tengumon.png#1424,991,178,135",
+     "sprites/digimon-tengumon.png#1602,991,178,135",
+     "sprites/digimon-tengumon.png#1602,991,178,135",
+     "sprites/digimon-tengumon.png#1602,991,178,135",
+     "sprites/digimon-tengumon.png#1602,991,178,135",
+     "sprites/digimon-tengumon.png#0,1126,178,135",
+     "sprites/digimon-tengumon.png#178,1126,178,135",
+     "sprites/digimon-tengumon.png#356,1126,178,135",
+     "sprites/digimon-tengumon.png#534,1126,178,135",
+     "sprites/digimon-tengumon.png#712,1126,178,135"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/tanemon",
