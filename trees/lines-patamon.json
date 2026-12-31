@@ -184,10 +184,7 @@
     {
      "to": "v-tama/digimon/icedevimon",
      "when": {
-      "memory": {
-       "id": "pines",
-       "count": 1
-      }
+      "place": "pines"
      }
     },
     {

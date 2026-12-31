@@ -34,28 +34,19 @@
     {
      "to": "v-tama/digimon/sangomon",
      "when": {
-      "memory": {
-       "id": "coral-shallows",
-       "count": 1
-      }
+      "place": "coral-shallows"
      }
     },
     {
      "to": "v-tama/digimon/otamamon-red",
      "when": {
-      "memory": {
-       "id": "ember-canyon",
-       "count": 1
-      }
+      "place": "ember-canyon"
      }
     },
     {
      "to": "v-tama/digimon/otamamon",
      "when": {
-      "memory": {
-       "id": "lake",
-       "count": 1
-      }
+      "place": "lake"
      }
     },
     {

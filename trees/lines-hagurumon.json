@@ -200,19 +200,13 @@
     {
      "to": "v-tama/digimon/espimon",
      "when": {
-      "memory": {
-       "id": "pines",
-       "count": 1
-      }
+      "place": "pines"
      }
     },
     {
      "to": "v-tama/digimon/solarmon",
      "when": {
-      "memory": {
-       "id": "meadow",
-       "count": 1
-      }
+      "place": "meadow"
      }
     },
     {

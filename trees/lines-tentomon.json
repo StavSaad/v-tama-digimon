@@ -45,10 +45,7 @@
     {
      "to": "v-tama/digimon/dokunemon",
      "when": {
-      "memory": {
-       "id": "ember-canyon",
-       "count": 1
-      }
+      "place": "ember-canyon"
      }
     },
     {

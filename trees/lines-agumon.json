@@ -29,10 +29,7 @@
     {
      "to": "v-tama/digimon/snowagumon",
      "when": {
-      "memory": {
-       "id": "pines",
-       "count": 1
-      }
+      "place": "pines"
      }
     },
     {
