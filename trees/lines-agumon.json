@@ -27,12 +27,6 @@
      }
     },
     {
-     "to": "v-tama/digimon/snowagumon",
-     "when": {
-      "place": "pines"
-     }
-    },
-    {
      "to": "v-tama/digimon/agumon",
      "when": {}
     }
@@ -178,7 +172,7 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/triceramon",
+     "to": "v-tama/digimon/metaltyrannomon",
      "when": {}
     }
    ]
@@ -245,40 +239,6 @@
      "when": {}
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/snowagumon",
-   "level": "youngster",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/monochromon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/monochromon",
-   "level": "adult",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/vermilimon",
-     "when": {}
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/triceramon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/vermilimon",
-   "level": "elder",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/digimon/greymon-xw",
