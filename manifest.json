@@ -9,7 +9,7 @@
  "contains": {
   "monsters": 572,
   "secret": 158,
-  "trees": 21,
+  "trees": 22,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -38,6 +38,7 @@
    "v-tama/lines/ghostmon",
    "v-tama/lines/keramon",
    "v-tama/lines/armes",
+   "v-tama/line/starry",
    "v-tama/line/leomon"
   ]
  },
