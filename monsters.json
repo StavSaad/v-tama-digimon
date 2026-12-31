@@ -38747,7 +38747,7 @@
    "id": "v-tama/digimon/varodurumon",
    "name": "Valdurmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A holy bird that has guarded the sky since the Digital World began. It has six giant wings, and the light of its feathers stops every attack made with evil intent. Moves: Purge Shine, Aurora Undulation. More: https://digimon.net/reference_en/detail.php?directory_name=valdurmon",
    "stats": {
     "power": 28,
@@ -38759,22 +38759,110 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-varodurumon.png#0,0,91,119",
-     "sprites/digimon-varodurumon.png#91,0,91,119",
-     "sprites/digimon-varodurumon.png#182,0,91,119",
-     "sprites/digimon-varodurumon.png#273,0,91,119",
-     "sprites/digimon-varodurumon.png#364,0,91,119",
-     "sprites/digimon-varodurumon.png#455,0,91,119",
-     "sprites/digimon-varodurumon.png#546,0,91,119",
-     "sprites/digimon-varodurumon.png#637,0,91,119"
+     "sprites/digimon-varodurumon.png#0,0,116,122",
+     "sprites/digimon-varodurumon.png#116,0,116,122",
+     "sprites/digimon-varodurumon.png#232,0,116,122",
+     "sprites/digimon-varodurumon.png#348,0,116,122",
+     "sprites/digimon-varodurumon.png#464,0,116,122",
+     "sprites/digimon-varodurumon.png#580,0,116,122",
+     "sprites/digimon-varodurumon.png#696,0,116,122",
+     "sprites/digimon-varodurumon.png#812,0,116,122",
+     "sprites/digimon-varodurumon.png#928,0,116,122",
+     "sprites/digimon-varodurumon.png#1044,0,116,122",
+     "sprites/digimon-varodurumon.png#0,122,116,122",
+     "sprites/digimon-varodurumon.png#116,122,116,122",
+     "sprites/digimon-varodurumon.png#232,122,116,122",
+     "sprites/digimon-varodurumon.png#348,122,116,122",
+     "sprites/digimon-varodurumon.png#464,122,116,122",
+     "sprites/digimon-varodurumon.png#580,122,116,122"
+    ],
+    "walk": [
+     "sprites/digimon-varodurumon.png#0,244,116,126",
+     "sprites/digimon-varodurumon.png#116,244,116,126",
+     "sprites/digimon-varodurumon.png#232,244,116,126",
+     "sprites/digimon-varodurumon.png#348,244,116,126",
+     "sprites/digimon-varodurumon.png#464,244,116,126",
+     "sprites/digimon-varodurumon.png#580,244,116,126",
+     "sprites/digimon-varodurumon.png#696,244,116,126",
+     "sprites/digimon-varodurumon.png#812,244,116,126",
+     "sprites/digimon-varodurumon.png#928,244,116,126",
+     "sprites/digimon-varodurumon.png#1044,244,116,126",
+     "sprites/digimon-varodurumon.png#0,370,116,126",
+     "sprites/digimon-varodurumon.png#116,370,116,126"
+    ],
+    "attack": [
+     "sprites/digimon-varodurumon.png#0,496,510,132",
+     "sprites/digimon-varodurumon.png#510,496,510,132",
+     "sprites/digimon-varodurumon.png#0,628,510,132",
+     "sprites/digimon-varodurumon.png#510,628,510,132",
+     "sprites/digimon-varodurumon.png#0,760,510,132",
+     "sprites/digimon-varodurumon.png#510,760,510,132",
+     "sprites/digimon-varodurumon.png#0,892,510,132",
+     "sprites/digimon-varodurumon.png#510,892,510,132",
+     "sprites/digimon-varodurumon.png#0,1024,510,132",
+     "sprites/digimon-varodurumon.png#510,1024,510,132",
+     "sprites/digimon-varodurumon.png#0,1156,510,132",
+     "sprites/digimon-varodurumon.png#510,1156,510,132",
+     "sprites/digimon-varodurumon.png#0,1288,510,132",
+     "sprites/digimon-varodurumon.png#510,1288,510,132",
+     "sprites/digimon-varodurumon.png#0,1420,510,132",
+     "sprites/digimon-varodurumon.png#0,496,510,132"
+    ],
+    "defeat": [
+     "sprites/digimon-varodurumon.png#0,1552,510,132",
+     "sprites/digimon-varodurumon.png#510,1552,510,132",
+     "sprites/digimon-varodurumon.png#0,1684,510,132",
+     "sprites/digimon-varodurumon.png#510,1684,510,132",
+     "sprites/digimon-varodurumon.png#0,1816,510,132",
+     "sprites/digimon-varodurumon.png#510,1816,510,132",
+     "sprites/digimon-varodurumon.png#0,1948,510,132",
+     "sprites/digimon-varodurumon.png#510,1948,510,132",
+     "sprites/digimon-varodurumon.png#0,2080,510,132",
+     "sprites/digimon-varodurumon.png#510,2080,510,132",
+     "sprites/digimon-varodurumon.png#510,2080,510,132",
+     "sprites/digimon-varodurumon.png#510,2080,510,132",
+     "sprites/digimon-varodurumon.png#510,2080,510,132",
+     "sprites/digimon-varodurumon.png#510,2080,510,132",
+     "sprites/digimon-varodurumon.png#0,2212,510,132",
+     "sprites/digimon-varodurumon.png#510,2212,510,132",
+     "sprites/digimon-varodurumon.png#0,2344,510,132",
+     "sprites/digimon-varodurumon.png#510,2344,510,132"
     ]
    }
   },
