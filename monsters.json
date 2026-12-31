@@ -38510,6 +38510,31 @@
     ]
    },
    "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/zombieplutomon",
+   "name": "ZombiePlutomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "What is left when Plutomon's core reaches the end of its life but the body keeps moving. It has no will of its own and has forgotten why it hunted evil. It roams forever and devours anyone's data, yet its rotting body is never full. Moves: Hazardous Hold, Hell Slicer, Marionette Abomination. More: https://digimon.net/reference_en/detail.php?directory_name=zombieplutomon",
+   "stats": {
+    "power": 40,
+    "guard": 20,
+    "speed": 28
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dark-area",
+    "v-tama/traits/field/astral-sentinel"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-zombieplutomon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
   }
  ],
  "traits": [
