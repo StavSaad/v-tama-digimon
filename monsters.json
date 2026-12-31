@@ -30543,7 +30543,7 @@
    "id": "v-tama/digimon/wendigomon",
    "name": "Wendigomon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "What Lopmon becomes when anger and hatred take over. Some of its old kindness survives deep inside. It is brutally strong and can bend time and space to step through other dimensions. Moves: Howling Destroyer, Club Arm. More: https://digimon.net/reference_en/detail.php?directory_name=wendimon",
    "stats": {
     "power": 14,
@@ -30559,19 +30559,112 @@
    "usual": "adult",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-wendigomon.png#0,0,71,75",
-     "sprites/digimon-wendigomon.png#71,0,71,75",
-     "sprites/digimon-wendigomon.png#142,0,71,75",
-     "sprites/digimon-wendigomon.png#213,0,71,75",
-     "sprites/digimon-wendigomon.png#284,0,71,75",
-     "sprites/digimon-wendigomon.png#213,0,71,75",
-     "sprites/digimon-wendigomon.png#142,0,71,75",
-     "sprites/digimon-wendigomon.png#71,0,71,75"
+     "sprites/digimon-wendigomon.png#0,0,232,104",
+     "sprites/digimon-wendigomon.png#232,0,232,104",
+     "sprites/digimon-wendigomon.png#464,0,232,104",
+     "sprites/digimon-wendigomon.png#696,0,232,104",
+     "sprites/digimon-wendigomon.png#0,104,232,104",
+     "sprites/digimon-wendigomon.png#232,104,232,104",
+     "sprites/digimon-wendigomon.png#464,104,232,104",
+     "sprites/digimon-wendigomon.png#696,104,232,104",
+     "sprites/digimon-wendigomon.png#0,208,232,104",
+     "sprites/digimon-wendigomon.png#232,208,232,104",
+     "sprites/digimon-wendigomon.png#464,208,232,104",
+     "sprites/digimon-wendigomon.png#696,208,232,104",
+     "sprites/digimon-wendigomon.png#0,312,232,104",
+     "sprites/digimon-wendigomon.png#232,312,232,104",
+     "sprites/digimon-wendigomon.png#464,312,232,104",
+     "sprites/digimon-wendigomon.png#696,312,232,104"
+    ],
+    "walk": [
+     "sprites/digimon-wendigomon.png#0,416,232,104",
+     "sprites/digimon-wendigomon.png#232,416,232,104",
+     "sprites/digimon-wendigomon.png#464,416,232,104",
+     "sprites/digimon-wendigomon.png#696,416,232,104",
+     "sprites/digimon-wendigomon.png#0,520,232,104",
+     "sprites/digimon-wendigomon.png#232,520,232,104",
+     "sprites/digimon-wendigomon.png#464,520,232,104",
+     "sprites/digimon-wendigomon.png#696,520,232,104",
+     "sprites/digimon-wendigomon.png#0,624,232,104",
+     "sprites/digimon-wendigomon.png#232,624,232,104",
+     "sprites/digimon-wendigomon.png#464,624,232,104",
+     "sprites/digimon-wendigomon.png#696,624,232,104",
+     "sprites/digimon-wendigomon.png#0,728,232,104",
+     "sprites/digimon-wendigomon.png#232,728,232,104",
+     "sprites/digimon-wendigomon.png#464,728,232,104",
+     "sprites/digimon-wendigomon.png#696,728,232,104"
+    ],
+    "attack": [
+     "sprites/digimon-wendigomon.png#0,832,232,104",
+     "sprites/digimon-wendigomon.png#232,832,232,104",
+     "sprites/digimon-wendigomon.png#464,832,232,104",
+     "sprites/digimon-wendigomon.png#696,832,232,104",
+     "sprites/digimon-wendigomon.png#0,936,232,104",
+     "sprites/digimon-wendigomon.png#232,936,232,104",
+     "sprites/digimon-wendigomon.png#464,936,232,104",
+     "sprites/digimon-wendigomon.png#696,936,232,104",
+     "sprites/digimon-wendigomon.png#0,1040,232,104",
+     "sprites/digimon-wendigomon.png#232,1040,232,104",
+     "sprites/digimon-wendigomon.png#464,1040,232,104",
+     "sprites/digimon-wendigomon.png#696,1040,232,104",
+     "sprites/digimon-wendigomon.png#0,1144,232,104",
+     "sprites/digimon-wendigomon.png#232,1144,232,104",
+     "sprites/digimon-wendigomon.png#464,1144,232,104",
+     "sprites/digimon-wendigomon.png#0,832,232,104"
+    ],
+    "defeat": [
+     "sprites/digimon-wendigomon.png#0,1248,232,104",
+     "sprites/digimon-wendigomon.png#232,1248,232,104",
+     "sprites/digimon-wendigomon.png#232,1248,232,104",
+     "sprites/digimon-wendigomon.png#464,1248,232,104",
+     "sprites/digimon-wendigomon.png#696,1248,232,104",
+     "sprites/digimon-wendigomon.png#0,1352,232,104",
+     "sprites/digimon-wendigomon.png#232,1352,232,104",
+     "sprites/digimon-wendigomon.png#464,1352,232,104",
+     "sprites/digimon-wendigomon.png#696,1352,232,104",
+     "sprites/digimon-wendigomon.png#464,1352,232,104",
+     "sprites/digimon-wendigomon.png#464,1352,232,104",
+     "sprites/digimon-wendigomon.png#464,1352,232,104",
+     "sprites/digimon-wendigomon.png#464,1352,232,104",
+     "sprites/digimon-wendigomon.png#0,1456,232,104",
+     "sprites/digimon-wendigomon.png#232,1456,232,104",
+     "sprites/digimon-wendigomon.png#464,1456,232,104",
+     "sprites/digimon-wendigomon.png#696,1456,232,104",
+     "sprites/digimon-wendigomon.png#0,1560,232,104"
     ]
    }
   },
