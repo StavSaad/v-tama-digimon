@@ -39174,7 +39174,7 @@
    "id": "v-tama/digimon/coelamon",
    "name": "Coelamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "An ancient fish with tough skin, whose fins have turned into limbs. It turns up in the Net Ocean when a network that hackers wrecked is repaired. The first Digimon to walk on land may have looked like this. Moves: Fossil Bite, Variable Darts. More: https://digimon.net/reference_en/detail.php?directory_name=coelamon",
    "stats": {
     "power": 13,
@@ -39186,10 +39186,38 @@
     "v-tama/traits/field/deep-savers"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -39210,6 +39238,62 @@
      "sprites/digimon-coelamon.png#510,0,85,82",
      "sprites/digimon-coelamon.png#595,0,85,82",
      "sprites/digimon-coelamon.png#595,0,85,82"
+    ],
+    "walk": [
+     "sprites/digimon-coelamon.png#0,82,169,97",
+     "sprites/digimon-coelamon.png#169,82,169,97",
+     "sprites/digimon-coelamon.png#338,82,169,97",
+     "sprites/digimon-coelamon.png#507,82,169,97",
+     "sprites/digimon-coelamon.png#676,82,169,97",
+     "sprites/digimon-coelamon.png#845,82,169,97",
+     "sprites/digimon-coelamon.png#0,179,169,97",
+     "sprites/digimon-coelamon.png#169,179,169,97",
+     "sprites/digimon-coelamon.png#338,179,169,97",
+     "sprites/digimon-coelamon.png#507,179,169,97",
+     "sprites/digimon-coelamon.png#676,179,169,97",
+     "sprites/digimon-coelamon.png#845,179,169,97",
+     "sprites/digimon-coelamon.png#0,276,169,97",
+     "sprites/digimon-coelamon.png#169,276,169,97",
+     "sprites/digimon-coelamon.png#338,276,169,97",
+     "sprites/digimon-coelamon.png#507,276,169,97"
+    ],
+    "attack": [
+     "sprites/digimon-coelamon.png#0,373,169,97",
+     "sprites/digimon-coelamon.png#169,373,169,97",
+     "sprites/digimon-coelamon.png#338,373,169,97",
+     "sprites/digimon-coelamon.png#507,373,169,97",
+     "sprites/digimon-coelamon.png#676,373,169,97",
+     "sprites/digimon-coelamon.png#845,373,169,97",
+     "sprites/digimon-coelamon.png#0,470,169,97",
+     "sprites/digimon-coelamon.png#169,470,169,97",
+     "sprites/digimon-coelamon.png#338,470,169,97",
+     "sprites/digimon-coelamon.png#507,470,169,97",
+     "sprites/digimon-coelamon.png#676,470,169,97",
+     "sprites/digimon-coelamon.png#845,470,169,97",
+     "sprites/digimon-coelamon.png#0,567,169,97",
+     "sprites/digimon-coelamon.png#169,567,169,97",
+     "sprites/digimon-coelamon.png#338,567,169,97",
+     "sprites/digimon-coelamon.png#0,373,169,97"
+    ],
+    "defeat": [
+     "sprites/digimon-coelamon.png#0,664,169,97",
+     "sprites/digimon-coelamon.png#169,664,169,97",
+     "sprites/digimon-coelamon.png#338,664,169,97",
+     "sprites/digimon-coelamon.png#507,664,169,97",
+     "sprites/digimon-coelamon.png#676,664,169,97",
+     "sprites/digimon-coelamon.png#845,664,169,97",
+     "sprites/digimon-coelamon.png#0,761,169,97",
+     "sprites/digimon-coelamon.png#169,761,169,97",
+     "sprites/digimon-coelamon.png#338,761,169,97",
+     "sprites/digimon-coelamon.png#507,761,169,97",
+     "sprites/digimon-coelamon.png#676,761,169,97",
+     "sprites/digimon-coelamon.png#845,761,169,97",
+     "sprites/digimon-coelamon.png#845,761,169,97",
+     "sprites/digimon-coelamon.png#845,761,169,97",
+     "sprites/digimon-coelamon.png#0,858,169,97",
+     "sprites/digimon-coelamon.png#169,858,169,97",
+     "sprites/digimon-coelamon.png#338,858,169,97",
+     "sprites/digimon-coelamon.png#507,858,169,97"
     ]
    }
   },
@@ -39217,7 +39301,7 @@
    "id": "v-tama/digimon/dolphmon",
    "name": "Dolphmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "A dolphin born from a strange signal in software for talking with animals. It is very clever and hard to understand, and it never leaves the sea. It dislikes pointless fights, but shows no mercy when challenged. Moves: Shaking Pulse, Pulse Blast. More: https://digimon.net/reference_en/detail.php?directory_name=rukamon",
    "stats": {
     "power": 9,
@@ -39229,10 +39313,38 @@
     "v-tama/traits/field/deep-savers"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -39253,6 +39365,58 @@
      "sprites/digimon-dolphmon.png#354,0,59,89",
      "sprites/digimon-dolphmon.png#413,0,59,89",
      "sprites/digimon-dolphmon.png#413,0,59,89"
+    ],
+    "walk": [
+     "sprites/digimon-dolphmon.png#0,89,275,115",
+     "sprites/digimon-dolphmon.png#275,89,275,115",
+     "sprites/digimon-dolphmon.png#550,89,275,115",
+     "sprites/digimon-dolphmon.png#825,89,275,115",
+     "sprites/digimon-dolphmon.png#0,204,275,115",
+     "sprites/digimon-dolphmon.png#275,204,275,115",
+     "sprites/digimon-dolphmon.png#550,204,275,115",
+     "sprites/digimon-dolphmon.png#825,204,275,115",
+     "sprites/digimon-dolphmon.png#0,319,275,115",
+     "sprites/digimon-dolphmon.png#275,319,275,115",
+     "sprites/digimon-dolphmon.png#550,319,275,115",
+     "sprites/digimon-dolphmon.png#825,319,275,115"
+    ],
+    "attack": [
+     "sprites/digimon-dolphmon.png#0,434,275,115",
+     "sprites/digimon-dolphmon.png#275,434,275,115",
+     "sprites/digimon-dolphmon.png#550,434,275,115",
+     "sprites/digimon-dolphmon.png#825,434,275,115",
+     "sprites/digimon-dolphmon.png#0,549,275,115",
+     "sprites/digimon-dolphmon.png#275,549,275,115",
+     "sprites/digimon-dolphmon.png#550,549,275,115",
+     "sprites/digimon-dolphmon.png#825,549,275,115",
+     "sprites/digimon-dolphmon.png#0,664,275,115",
+     "sprites/digimon-dolphmon.png#275,664,275,115",
+     "sprites/digimon-dolphmon.png#550,664,275,115",
+     "sprites/digimon-dolphmon.png#825,664,275,115",
+     "sprites/digimon-dolphmon.png#0,779,275,115",
+     "sprites/digimon-dolphmon.png#275,779,275,115",
+     "sprites/digimon-dolphmon.png#550,779,275,115",
+     "sprites/digimon-dolphmon.png#0,434,275,115"
+    ],
+    "defeat": [
+     "sprites/digimon-dolphmon.png#0,894,275,115",
+     "sprites/digimon-dolphmon.png#275,894,275,115",
+     "sprites/digimon-dolphmon.png#550,894,275,115",
+     "sprites/digimon-dolphmon.png#825,894,275,115",
+     "sprites/digimon-dolphmon.png#0,1009,275,115",
+     "sprites/digimon-dolphmon.png#275,1009,275,115",
+     "sprites/digimon-dolphmon.png#550,1009,275,115",
+     "sprites/digimon-dolphmon.png#825,1009,275,115",
+     "sprites/digimon-dolphmon.png#0,1124,275,115",
+     "sprites/digimon-dolphmon.png#275,1124,275,115",
+     "sprites/digimon-dolphmon.png#550,1124,275,115",
+     "sprites/digimon-dolphmon.png#825,1124,275,115",
+     "sprites/digimon-dolphmon.png#825,1124,275,115",
+     "sprites/digimon-dolphmon.png#825,1124,275,115",
+     "sprites/digimon-dolphmon.png#0,1239,275,115",
+     "sprites/digimon-dolphmon.png#275,1239,275,115",
+     "sprites/digimon-dolphmon.png#550,1239,275,115",
+     "sprites/digimon-dolphmon.png#825,1239,275,115"
     ]
    }
   },
@@ -39260,7 +39424,7 @@
    "id": "v-tama/digimon/dragomon",
    "name": "Dragomon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "The Sinful Priest of the Ocean Floor, feared as an evil god. It may come from a virus that led ships off course. Its body is a bundle of countless tentacles in the shape of a man. It holds its rosary and mourns those it defeats. Moves: Forbidden Trident, Tentacle Claw. More: https://digimon.net/reference_en/detail.php?directory_name=dagomon",
    "stats": {
     "power": 23,
@@ -39272,10 +39436,38 @@
     "v-tama/traits/field/deep-savers"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -39296,6 +39488,59 @@
      "sprites/digimon-dragomon.png#146,0,73,90",
      "sprites/digimon-dragomon.png#73,0,73,90",
      "sprites/digimon-dragomon.png#73,0,73,90"
+    ],
+    "walk": [
+     "sprites/digimon-dragomon.png#0,90,367,93",
+     "sprites/digimon-dragomon.png#367,90,367,93",
+     "sprites/digimon-dragomon.png#734,90,367,93",
+     "sprites/digimon-dragomon.png#0,183,367,93",
+     "sprites/digimon-dragomon.png#367,183,367,93",
+     "sprites/digimon-dragomon.png#734,183,367,93",
+     "sprites/digimon-dragomon.png#0,276,367,93",
+     "sprites/digimon-dragomon.png#367,276,367,93",
+     "sprites/digimon-dragomon.png#734,276,367,93",
+     "sprites/digimon-dragomon.png#0,369,367,93",
+     "sprites/digimon-dragomon.png#367,369,367,93",
+     "sprites/digimon-dragomon.png#734,369,367,93"
+    ],
+    "attack": [
+     "sprites/digimon-dragomon.png#0,462,367,93",
+     "sprites/digimon-dragomon.png#367,462,367,93",
+     "sprites/digimon-dragomon.png#734,462,367,93",
+     "sprites/digimon-dragomon.png#0,555,367,93",
+     "sprites/digimon-dragomon.png#367,555,367,93",
+     "sprites/digimon-dragomon.png#734,555,367,93",
+     "sprites/digimon-dragomon.png#734,555,367,93",
+     "sprites/digimon-dragomon.png#0,648,367,93",
+     "sprites/digimon-dragomon.png#367,648,367,93",
+     "sprites/digimon-dragomon.png#734,648,367,93",
+     "sprites/digimon-dragomon.png#0,741,367,93",
+     "sprites/digimon-dragomon.png#367,741,367,93",
+     "sprites/digimon-dragomon.png#734,741,367,93",
+     "sprites/digimon-dragomon.png#0,834,367,93",
+     "sprites/digimon-dragomon.png#367,834,367,93",
+     "sprites/digimon-dragomon.png#734,834,367,93",
+     "sprites/digimon-dragomon.png#0,462,367,93"
+    ],
+    "defeat": [
+     "sprites/digimon-dragomon.png#0,927,367,93",
+     "sprites/digimon-dragomon.png#367,927,367,93",
+     "sprites/digimon-dragomon.png#734,927,367,93",
+     "sprites/digimon-dragomon.png#0,1020,367,93",
+     "sprites/digimon-dragomon.png#367,1020,367,93",
+     "sprites/digimon-dragomon.png#734,1020,367,93",
+     "sprites/digimon-dragomon.png#0,1113,367,93",
+     "sprites/digimon-dragomon.png#367,1113,367,93",
+     "sprites/digimon-dragomon.png#734,1113,367,93",
+     "sprites/digimon-dragomon.png#0,1206,367,93",
+     "sprites/digimon-dragomon.png#0,1206,367,93",
+     "sprites/digimon-dragomon.png#0,1206,367,93",
+     "sprites/digimon-dragomon.png#0,1206,367,93",
+     "sprites/digimon-dragomon.png#0,1206,367,93",
+     "sprites/digimon-dragomon.png#367,1206,367,93",
+     "sprites/digimon-dragomon.png#734,1206,367,93",
+     "sprites/digimon-dragomon.png#0,1299,367,93",
+     "sprites/digimon-dragomon.png#367,1299,367,93"
     ]
    }
   },
