@@ -385,17 +385,7 @@
    "m": "v-tama/digimon/garbagemon",
    "level": "elder",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/puppetmon",
-     "when": {
-      "fuse": {
-       "by": "monster",
-       "id": "v-tama/digimon/cherrymon"
-      }
-     }
-    }
-   ]
+   "next": []
   },
   {
    "m": "v-tama/digimon/rafflesimon",
