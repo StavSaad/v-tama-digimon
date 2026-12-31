@@ -67,6 +67,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/dolphmon",
+     "when": {
+      "bondMin": 85
+     }
+    },
+    {
      "to": "v-tama/digimon/ikkakumon",
      "when": {}
     }
@@ -74,6 +80,17 @@
   },
   {
    "m": "v-tama/digimon/ikkakumon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/zudomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/dolphmon",
    "level": "adult",
    "hours": null,
    "next": [
@@ -152,7 +169,23 @@
    "m": "v-tama/digimon/gesomon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/dragomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/coelamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/dragomon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/crabmon",
@@ -166,6 +199,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/coelamon",
+     "when": {
+      "trainingsMin": 6
+     }
+    },
+    {
      "to": "v-tama/digimon/gesomon",
      "when": {}
     }
@@ -174,6 +213,17 @@
   {
    "m": "v-tama/digimon/octmon",
    "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/dragomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/dragomon",
+   "level": "elder",
    "hours": null,
    "next": []
   },
