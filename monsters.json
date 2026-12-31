@@ -35503,7 +35503,7 @@
    "id": "v-tama/digimon/plesiomon",
    "name": "Plesiomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A shining white sea creature from the computer of a British monster research centre. It shows itself only in fog. Its clear, high cry fills everyone who hears it with sorrow. Moves: Sorrow Blue. More: https://digimon.net/reference_en/detail.php?directory_name=plesiomon",
    "stats": {
     "power": 23,
@@ -35518,19 +35518,27 @@
    "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-plesiomon.png#0,0,109,113",
-     "sprites/digimon-plesiomon.png#109,0,109,113",
-     "sprites/digimon-plesiomon.png#218,0,109,113",
-     "sprites/digimon-plesiomon.png#327,0,109,113",
-     "sprites/digimon-plesiomon.png#436,0,109,113",
-     "sprites/digimon-plesiomon.png#545,0,109,113",
-     "sprites/digimon-plesiomon.png#654,0,109,113",
-     "sprites/digimon-plesiomon.png#763,0,109,113"
+     "sprites/digimon-plesiomon.png#0,0,114,113",
+     "sprites/digimon-plesiomon.png#0,0,114,113",
+     "sprites/digimon-plesiomon.png#114,0,114,113",
+     "sprites/digimon-plesiomon.png#114,0,114,113",
+     "sprites/digimon-plesiomon.png#228,0,114,113",
+     "sprites/digimon-plesiomon.png#228,0,114,113",
+     "sprites/digimon-plesiomon.png#342,0,114,113",
+     "sprites/digimon-plesiomon.png#342,0,114,113",
+     "sprites/digimon-plesiomon.png#456,0,114,113",
+     "sprites/digimon-plesiomon.png#456,0,114,113",
+     "sprites/digimon-plesiomon.png#570,0,114,113",
+     "sprites/digimon-plesiomon.png#570,0,114,113",
+     "sprites/digimon-plesiomon.png#684,0,114,113",
+     "sprites/digimon-plesiomon.png#684,0,114,113",
+     "sprites/digimon-plesiomon.png#798,0,114,113",
+     "sprites/digimon-plesiomon.png#798,0,114,113"
     ]
    }
   },
