@@ -30807,7 +30807,7 @@
    "id": "v-tama/digimon/cherubimon-good",
    "name": "Cherubimon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A beast-shaped angel and one of the Three Celestials who guard the core of the Digital World. Its lightning is seen as heaven's punishment. Angels this pure can also fall easily. Moves: Lightning Spear, Heaven's Judgment. More: https://digimon.net/reference_en/detail.php?directory_name=cherubimon",
    "stats": {
     "power": 29,
@@ -30822,19 +30822,108 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-cherubimon-good.png#0,0,98,133",
-     "sprites/digimon-cherubimon-good.png#98,0,98,133",
-     "sprites/digimon-cherubimon-good.png#196,0,98,133",
-     "sprites/digimon-cherubimon-good.png#294,0,98,133",
-     "sprites/digimon-cherubimon-good.png#392,0,98,133",
-     "sprites/digimon-cherubimon-good.png#490,0,98,133",
-     "sprites/digimon-cherubimon-good.png#588,0,98,133",
-     "sprites/digimon-cherubimon-good.png#686,0,98,133"
+     "sprites/digimon-cherubimon-good.png#0,0,448,143",
+     "sprites/digimon-cherubimon-good.png#448,0,448,143",
+     "sprites/digimon-cherubimon-good.png#896,0,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,0,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,0,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,0,448,143",
+     "sprites/digimon-cherubimon-good.png#2688,0,448,143",
+     "sprites/digimon-cherubimon-good.png#3136,0,448,143",
+     "sprites/digimon-cherubimon-good.png#0,143,448,143",
+     "sprites/digimon-cherubimon-good.png#448,143,448,143",
+     "sprites/digimon-cherubimon-good.png#896,143,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,143,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,143,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,143,448,143",
+     "sprites/digimon-cherubimon-good.png#2688,143,448,143",
+     "sprites/digimon-cherubimon-good.png#3136,143,448,143"
+    ],
+    "walk": [
+     "sprites/digimon-cherubimon-good.png#0,286,448,143",
+     "sprites/digimon-cherubimon-good.png#0,286,448,143",
+     "sprites/digimon-cherubimon-good.png#448,286,448,143",
+     "sprites/digimon-cherubimon-good.png#896,286,448,143",
+     "sprites/digimon-cherubimon-good.png#896,286,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,286,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,286,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,286,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,286,448,143",
+     "sprites/digimon-cherubimon-good.png#2688,286,448,143",
+     "sprites/digimon-cherubimon-good.png#3136,286,448,143",
+     "sprites/digimon-cherubimon-good.png#0,429,448,143"
+    ],
+    "attack": [
+     "sprites/digimon-cherubimon-good.png#0,0,448,143",
+     "sprites/digimon-cherubimon-good.png#448,429,448,143",
+     "sprites/digimon-cherubimon-good.png#896,429,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,429,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,429,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,429,448,143",
+     "sprites/digimon-cherubimon-good.png#2688,429,448,143",
+     "sprites/digimon-cherubimon-good.png#3136,429,448,143",
+     "sprites/digimon-cherubimon-good.png#0,572,448,143",
+     "sprites/digimon-cherubimon-good.png#448,572,448,143",
+     "sprites/digimon-cherubimon-good.png#896,572,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,572,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,572,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,572,448,143",
+     "sprites/digimon-cherubimon-good.png#2688,572,448,143",
+     "sprites/digimon-cherubimon-good.png#0,0,448,143"
+    ],
+    "defeat": [
+     "sprites/digimon-cherubimon-good.png#3136,572,448,143",
+     "sprites/digimon-cherubimon-good.png#0,715,448,143",
+     "sprites/digimon-cherubimon-good.png#448,715,448,143",
+     "sprites/digimon-cherubimon-good.png#896,715,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,715,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,715,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,715,448,143",
+     "sprites/digimon-cherubimon-good.png#2688,715,448,143",
+     "sprites/digimon-cherubimon-good.png#3136,715,448,143",
+     "sprites/digimon-cherubimon-good.png#0,858,448,143",
+     "sprites/digimon-cherubimon-good.png#0,858,448,143",
+     "sprites/digimon-cherubimon-good.png#0,858,448,143",
+     "sprites/digimon-cherubimon-good.png#0,858,448,143",
+     "sprites/digimon-cherubimon-good.png#448,858,448,143",
+     "sprites/digimon-cherubimon-good.png#896,858,448,143",
+     "sprites/digimon-cherubimon-good.png#1344,858,448,143",
+     "sprites/digimon-cherubimon-good.png#1792,858,448,143",
+     "sprites/digimon-cherubimon-good.png#2240,858,448,143"
     ]
    }
   },
@@ -30842,7 +30931,7 @@
    "id": "v-tama/digimon/cherubimon-evil",
    "name": "Cherubimon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "The dark side of the beast-shaped celestial, showing how easily pure angels can be corrupted. It strikes with spears of lightning and calls down storms. Moves: Lightning Spear, Heaven's Judgment. More: https://digimon.net/reference_en/detail.php?directory_name=cherubimon-vice",
    "stats": {
     "power": 38,
@@ -30857,19 +30946,108 @@
    "usual": "legend",
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-cherubimon-evil.png#0,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#95,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#190,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#285,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#380,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#285,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#190,0,95,120",
-     "sprites/digimon-cherubimon-evil.png#95,0,95,120"
+     "sprites/digimon-cherubimon-evil.png#0,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#2844,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#3318,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#2844,136,474,136",
+     "sprites/digimon-cherubimon-evil.png#3318,136,474,136"
+    ],
+    "walk": [
+     "sprites/digimon-cherubimon-evil.png#0,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#2844,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#3318,272,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,408,474,136"
+    ],
+    "attack": [
+     "sprites/digimon-cherubimon-evil.png#0,0,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#2844,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#3318,408,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#2844,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,0,474,136"
+    ],
+    "defeat": [
+     "sprites/digimon-cherubimon-evil.png#3318,544,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#2844,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#3318,680,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#0,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#474,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#948,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#1422,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#1896,816,474,136",
+     "sprites/digimon-cherubimon-evil.png#2370,816,474,136"
     ]
    }
   },
