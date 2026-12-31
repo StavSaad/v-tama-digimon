@@ -95,6 +95,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/icedevimon",
+     "when": {
+      "place": "pines"
+     }
+    },
+    {
      "to": "v-tama/digimon/icemon",
      "when": {}
     }
@@ -154,6 +160,12 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/icedevimon",
+   "level": "adult",
+   "hours": null,
+   "next": []
   },
   {
    "m": "v-tama/digimon/polarbearmon",
