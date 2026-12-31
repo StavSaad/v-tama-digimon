@@ -35623,7 +35623,7 @@
    "id": "v-tama/digimon/moonmon",
    "name": "Moonmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 6,
    "look": "A little one like a falling dewdrop, seen only on bright moonlit evenings. It bounces around when it is happy and blows cold, pale blue bubbles. Moves: Moonlight Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=moonmon",
    "stats": {
     "power": 2,
@@ -35635,22 +35635,102 @@
     "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-moonmon.png#0,0,32,54",
-     "sprites/digimon-moonmon.png#32,0,32,54",
-     "sprites/digimon-moonmon.png#64,0,32,54",
-     "sprites/digimon-moonmon.png#96,0,32,54",
-     "sprites/digimon-moonmon.png#128,0,32,54",
-     "sprites/digimon-moonmon.png#96,0,32,54",
-     "sprites/digimon-moonmon.png#64,0,32,54",
-     "sprites/digimon-moonmon.png#32,0,32,54"
+     "sprites/digimon-moonmon.png#0,0,130,62",
+     "sprites/digimon-moonmon.png#130,0,130,62",
+     "sprites/digimon-moonmon.png#260,0,130,62",
+     "sprites/digimon-moonmon.png#390,0,130,62",
+     "sprites/digimon-moonmon.png#520,0,130,62",
+     "sprites/digimon-moonmon.png#650,0,130,62",
+     "sprites/digimon-moonmon.png#780,0,130,62",
+     "sprites/digimon-moonmon.png#910,0,130,62"
+    ],
+    "walk": [
+     "sprites/digimon-moonmon.png#0,62,130,62",
+     "sprites/digimon-moonmon.png#130,62,130,62",
+     "sprites/digimon-moonmon.png#260,62,130,62",
+     "sprites/digimon-moonmon.png#390,62,130,62",
+     "sprites/digimon-moonmon.png#520,62,130,62",
+     "sprites/digimon-moonmon.png#650,62,130,62",
+     "sprites/digimon-moonmon.png#780,62,130,62",
+     "sprites/digimon-moonmon.png#910,62,130,62",
+     "sprites/digimon-moonmon.png#0,124,130,62",
+     "sprites/digimon-moonmon.png#130,124,130,62",
+     "sprites/digimon-moonmon.png#260,124,130,62",
+     "sprites/digimon-moonmon.png#390,124,130,62"
+    ],
+    "attack": [
+     "sprites/digimon-moonmon.png#0,186,130,62",
+     "sprites/digimon-moonmon.png#130,186,130,62",
+     "sprites/digimon-moonmon.png#260,186,130,62",
+     "sprites/digimon-moonmon.png#390,186,130,62",
+     "sprites/digimon-moonmon.png#520,186,130,62",
+     "sprites/digimon-moonmon.png#650,186,130,62",
+     "sprites/digimon-moonmon.png#780,186,130,62",
+     "sprites/digimon-moonmon.png#910,186,130,62",
+     "sprites/digimon-moonmon.png#0,248,130,62",
+     "sprites/digimon-moonmon.png#130,248,130,62",
+     "sprites/digimon-moonmon.png#260,248,130,62",
+     "sprites/digimon-moonmon.png#390,248,130,62",
+     "sprites/digimon-moonmon.png#520,248,130,62",
+     "sprites/digimon-moonmon.png#650,248,130,62",
+     "sprites/digimon-moonmon.png#780,248,130,62",
+     "sprites/digimon-moonmon.png#0,186,130,62"
+    ],
+    "defeat": [
+     "sprites/digimon-moonmon.png#0,310,130,62",
+     "sprites/digimon-moonmon.png#130,310,130,62",
+     "sprites/digimon-moonmon.png#260,310,130,62",
+     "sprites/digimon-moonmon.png#390,310,130,62",
+     "sprites/digimon-moonmon.png#520,310,130,62",
+     "sprites/digimon-moonmon.png#650,310,130,62",
+     "sprites/digimon-moonmon.png#780,310,130,62",
+     "sprites/digimon-moonmon.png#910,310,130,62",
+     "sprites/digimon-moonmon.png#0,372,130,62",
+     "sprites/digimon-moonmon.png#0,372,130,62",
+     "sprites/digimon-moonmon.png#0,372,130,62",
+     "sprites/digimon-moonmon.png#0,372,130,62",
+     "sprites/digimon-moonmon.png#0,372,130,62",
+     "sprites/digimon-moonmon.png#0,372,130,62",
+     "sprites/digimon-moonmon.png#130,372,130,62",
+     "sprites/digimon-moonmon.png#260,372,130,62",
+     "sprites/digimon-moonmon.png#390,372,130,62",
+     "sprites/digimon-moonmon.png#520,372,130,62"
     ]
    }
   },
@@ -36462,7 +36542,7 @@
    "id": "v-tama/digimon/sunmon",
    "name": "Sunmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 6,
    "look": "A tiny sun with a flame on its head. It is seen only on sunny days, floating about gently and blowing hot, glowing bubbles. Moves: Sunlight Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=sunmon",
    "stats": {
     "power": 3,
@@ -36474,22 +36554,102 @@
     "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 8
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-sunmon.png#0,0,38,62",
-     "sprites/digimon-sunmon.png#38,0,38,62",
-     "sprites/digimon-sunmon.png#76,0,38,62",
-     "sprites/digimon-sunmon.png#114,0,38,62",
-     "sprites/digimon-sunmon.png#152,0,38,62",
-     "sprites/digimon-sunmon.png#190,0,38,62",
-     "sprites/digimon-sunmon.png#228,0,38,62",
-     "sprites/digimon-sunmon.png#266,0,38,62"
+     "sprites/digimon-sunmon.png#0,0,130,63",
+     "sprites/digimon-sunmon.png#130,0,130,63",
+     "sprites/digimon-sunmon.png#260,0,130,63",
+     "sprites/digimon-sunmon.png#390,0,130,63",
+     "sprites/digimon-sunmon.png#520,0,130,63",
+     "sprites/digimon-sunmon.png#650,0,130,63",
+     "sprites/digimon-sunmon.png#780,0,130,63",
+     "sprites/digimon-sunmon.png#910,0,130,63"
+    ],
+    "walk": [
+     "sprites/digimon-sunmon.png#0,63,130,63",
+     "sprites/digimon-sunmon.png#130,63,130,63",
+     "sprites/digimon-sunmon.png#260,63,130,63",
+     "sprites/digimon-sunmon.png#390,63,130,63",
+     "sprites/digimon-sunmon.png#520,63,130,63",
+     "sprites/digimon-sunmon.png#650,63,130,63",
+     "sprites/digimon-sunmon.png#780,63,130,63",
+     "sprites/digimon-sunmon.png#910,63,130,63",
+     "sprites/digimon-sunmon.png#0,126,130,63",
+     "sprites/digimon-sunmon.png#130,126,130,63",
+     "sprites/digimon-sunmon.png#260,126,130,63",
+     "sprites/digimon-sunmon.png#390,126,130,63"
+    ],
+    "attack": [
+     "sprites/digimon-sunmon.png#0,189,130,63",
+     "sprites/digimon-sunmon.png#130,189,130,63",
+     "sprites/digimon-sunmon.png#260,189,130,63",
+     "sprites/digimon-sunmon.png#390,189,130,63",
+     "sprites/digimon-sunmon.png#520,189,130,63",
+     "sprites/digimon-sunmon.png#650,189,130,63",
+     "sprites/digimon-sunmon.png#780,189,130,63",
+     "sprites/digimon-sunmon.png#910,189,130,63",
+     "sprites/digimon-sunmon.png#0,252,130,63",
+     "sprites/digimon-sunmon.png#130,252,130,63",
+     "sprites/digimon-sunmon.png#260,252,130,63",
+     "sprites/digimon-sunmon.png#390,252,130,63",
+     "sprites/digimon-sunmon.png#520,252,130,63",
+     "sprites/digimon-sunmon.png#650,252,130,63",
+     "sprites/digimon-sunmon.png#780,252,130,63",
+     "sprites/digimon-sunmon.png#0,189,130,63"
+    ],
+    "defeat": [
+     "sprites/digimon-sunmon.png#0,315,130,63",
+     "sprites/digimon-sunmon.png#130,315,130,63",
+     "sprites/digimon-sunmon.png#260,315,130,63",
+     "sprites/digimon-sunmon.png#390,315,130,63",
+     "sprites/digimon-sunmon.png#520,315,130,63",
+     "sprites/digimon-sunmon.png#650,315,130,63",
+     "sprites/digimon-sunmon.png#780,315,130,63",
+     "sprites/digimon-sunmon.png#910,315,130,63",
+     "sprites/digimon-sunmon.png#0,378,130,63",
+     "sprites/digimon-sunmon.png#130,378,130,63",
+     "sprites/digimon-sunmon.png#130,378,130,63",
+     "sprites/digimon-sunmon.png#130,378,130,63",
+     "sprites/digimon-sunmon.png#130,378,130,63",
+     "sprites/digimon-sunmon.png#130,378,130,63",
+     "sprites/digimon-sunmon.png#260,378,130,63",
+     "sprites/digimon-sunmon.png#390,378,130,63",
+     "sprites/digimon-sunmon.png#520,378,130,63",
+     "sprites/digimon-sunmon.png#650,378,130,63"
     ]
    }
   },
