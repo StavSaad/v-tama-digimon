@@ -38708,6 +38708,30 @@
     ]
    },
    "drawn": 3495920748
+  },
+  {
+   "id": "v-tama/digimon/petitmon",
+   "name": "Petitmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A slime with small wings and large horns, so light that it always floats. It is cheerful, unless someone touches the three scales on its belly. In danger it startles the enemy with hot breath and lets the push carry it away. Moves: Hot Breath. More: https://digimon.net/reference_en/detail.php?directory_name=petitmon",
+   "stats": {
+    "power": 1,
+    "guard": 1,
+    "speed": 2
+   },
+   "traits": [
+    "v-tama/traits/attribute/no-data",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "hatchling",
+   "secret": true,
+   "sprites": {
+    "idle": [
+     "sprites/digimon-petitmon/idle_1.png"
+    ]
+   },
+   "drawn": 3495920748
   }
  ],
  "traits": [
