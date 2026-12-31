@@ -40453,7 +40453,7 @@
    "id": "v-tama/digimon/fugamon",
    "name": "Fugamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "An ogre of the same clan as Ogremon, just as wild and just as fond of a fight. Its huge muscles smash everything around it. Moves: Evil Hurricane. More: https://digimon.net/reference_en/detail.php?directory_name=fugamon",
    "stats": {
     "power": 14,
@@ -40467,10 +40467,38 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -40491,6 +40519,60 @@
      "sprites/digimon-fugamon.png#160,0,80,73",
      "sprites/digimon-fugamon.png#80,0,80,73",
      "sprites/digimon-fugamon.png#80,0,80,73"
+    ],
+    "walk": [
+     "sprites/digimon-fugamon.png#0,73,152,104",
+     "sprites/digimon-fugamon.png#152,73,152,104",
+     "sprites/digimon-fugamon.png#304,73,152,104",
+     "sprites/digimon-fugamon.png#456,73,152,104",
+     "sprites/digimon-fugamon.png#608,73,152,104",
+     "sprites/digimon-fugamon.png#760,73,152,104",
+     "sprites/digimon-fugamon.png#912,73,152,104",
+     "sprites/digimon-fugamon.png#0,177,152,104",
+     "sprites/digimon-fugamon.png#152,177,152,104",
+     "sprites/digimon-fugamon.png#304,177,152,104",
+     "sprites/digimon-fugamon.png#456,177,152,104",
+     "sprites/digimon-fugamon.png#608,177,152,104"
+    ],
+    "attack": [
+     "sprites/digimon-fugamon.png#0,281,152,104",
+     "sprites/digimon-fugamon.png#152,281,152,104",
+     "sprites/digimon-fugamon.png#304,281,152,104",
+     "sprites/digimon-fugamon.png#456,281,152,104",
+     "sprites/digimon-fugamon.png#608,281,152,104",
+     "sprites/digimon-fugamon.png#760,281,152,104",
+     "sprites/digimon-fugamon.png#912,281,152,104",
+     "sprites/digimon-fugamon.png#0,385,152,104",
+     "sprites/digimon-fugamon.png#152,385,152,104",
+     "sprites/digimon-fugamon.png#304,385,152,104",
+     "sprites/digimon-fugamon.png#456,385,152,104",
+     "sprites/digimon-fugamon.png#608,385,152,104",
+     "sprites/digimon-fugamon.png#760,385,152,104",
+     "sprites/digimon-fugamon.png#912,385,152,104",
+     "sprites/digimon-fugamon.png#0,489,152,104",
+     "sprites/digimon-fugamon.png#152,489,152,104",
+     "sprites/digimon-fugamon.png#304,489,152,104",
+     "sprites/digimon-fugamon.png#0,281,152,104"
+    ],
+    "defeat": [
+     "sprites/digimon-fugamon.png#0,593,152,104",
+     "sprites/digimon-fugamon.png#152,593,152,104",
+     "sprites/digimon-fugamon.png#304,593,152,104",
+     "sprites/digimon-fugamon.png#456,593,152,104",
+     "sprites/digimon-fugamon.png#608,593,152,104",
+     "sprites/digimon-fugamon.png#760,593,152,104",
+     "sprites/digimon-fugamon.png#912,593,152,104",
+     "sprites/digimon-fugamon.png#0,697,152,104",
+     "sprites/digimon-fugamon.png#152,697,152,104",
+     "sprites/digimon-fugamon.png#152,697,152,104",
+     "sprites/digimon-fugamon.png#152,697,152,104",
+     "sprites/digimon-fugamon.png#152,697,152,104",
+     "sprites/digimon-fugamon.png#152,697,152,104",
+     "sprites/digimon-fugamon.png#304,697,152,104",
+     "sprites/digimon-fugamon.png#456,697,152,104",
+     "sprites/digimon-fugamon.png#608,697,152,104",
+     "sprites/digimon-fugamon.png#760,697,152,104",
+     "sprites/digimon-fugamon.png#912,697,152,104"
     ]
    }
   },
@@ -40718,7 +40800,7 @@
    "id": "v-tama/digimon/hyogamon",
    "name": "Hyogamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "An Ogremon from the cold lands. It flies into a rage when anyone steps into its territory, and sometimes fights Mojyamon over it. Moves: Snow Punch. More: https://digimon.net/reference_en/detail.php?directory_name=hyougamon",
    "stats": {
     "power": 13,
@@ -40731,10 +40813,38 @@
     "v-tama/traits/field/nightmare-soldiers"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -40755,6 +40865,59 @@
      "sprites/digimon-hyogamon.png#160,0,80,74",
      "sprites/digimon-hyogamon.png#80,0,80,74",
      "sprites/digimon-hyogamon.png#80,0,80,74"
+    ],
+    "walk": [
+     "sprites/digimon-hyogamon.png#0,74,162,102",
+     "sprites/digimon-hyogamon.png#162,74,162,102",
+     "sprites/digimon-hyogamon.png#324,74,162,102",
+     "sprites/digimon-hyogamon.png#486,74,162,102",
+     "sprites/digimon-hyogamon.png#648,74,162,102",
+     "sprites/digimon-hyogamon.png#810,74,162,102",
+     "sprites/digimon-hyogamon.png#0,176,162,102",
+     "sprites/digimon-hyogamon.png#162,176,162,102",
+     "sprites/digimon-hyogamon.png#324,176,162,102",
+     "sprites/digimon-hyogamon.png#486,176,162,102",
+     "sprites/digimon-hyogamon.png#648,176,162,102",
+     "sprites/digimon-hyogamon.png#810,176,162,102"
+    ],
+    "attack": [
+     "sprites/digimon-hyogamon.png#0,278,162,102",
+     "sprites/digimon-hyogamon.png#162,278,162,102",
+     "sprites/digimon-hyogamon.png#324,278,162,102",
+     "sprites/digimon-hyogamon.png#486,278,162,102",
+     "sprites/digimon-hyogamon.png#648,278,162,102",
+     "sprites/digimon-hyogamon.png#810,278,162,102",
+     "sprites/digimon-hyogamon.png#0,380,162,102",
+     "sprites/digimon-hyogamon.png#162,380,162,102",
+     "sprites/digimon-hyogamon.png#324,380,162,102",
+     "sprites/digimon-hyogamon.png#486,380,162,102",
+     "sprites/digimon-hyogamon.png#648,380,162,102",
+     "sprites/digimon-hyogamon.png#810,380,162,102",
+     "sprites/digimon-hyogamon.png#0,482,162,102",
+     "sprites/digimon-hyogamon.png#162,482,162,102",
+     "sprites/digimon-hyogamon.png#324,482,162,102",
+     "sprites/digimon-hyogamon.png#486,482,162,102",
+     "sprites/digimon-hyogamon.png#0,278,162,102"
+    ],
+    "defeat": [
+     "sprites/digimon-hyogamon.png#0,584,162,102",
+     "sprites/digimon-hyogamon.png#162,584,162,102",
+     "sprites/digimon-hyogamon.png#324,584,162,102",
+     "sprites/digimon-hyogamon.png#486,584,162,102",
+     "sprites/digimon-hyogamon.png#648,584,162,102",
+     "sprites/digimon-hyogamon.png#810,584,162,102",
+     "sprites/digimon-hyogamon.png#0,686,162,102",
+     "sprites/digimon-hyogamon.png#162,686,162,102",
+     "sprites/digimon-hyogamon.png#324,686,162,102",
+     "sprites/digimon-hyogamon.png#324,686,162,102",
+     "sprites/digimon-hyogamon.png#324,686,162,102",
+     "sprites/digimon-hyogamon.png#324,686,162,102",
+     "sprites/digimon-hyogamon.png#324,686,162,102",
+     "sprites/digimon-hyogamon.png#486,686,162,102",
+     "sprites/digimon-hyogamon.png#648,686,162,102",
+     "sprites/digimon-hyogamon.png#810,686,162,102",
+     "sprites/digimon-hyogamon.png#0,788,162,102",
+     "sprites/digimon-hyogamon.png#162,788,162,102"
     ]
    }
   },
@@ -41244,7 +41407,7 @@
    "id": "v-tama/digimon/ogremon",
    "name": "Ogremon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "The Digimon Hunter, who picks fights even with those far stronger than itself. It is clever but always angry. It won its bone club by beating a SkullGreymon. Moves: Pummel Whack. More: https://digimon.net/reference_en/detail.php?directory_name=orgemon",
    "stats": {
     "power": 15,
@@ -41259,10 +41422,38 @@
     "v-tama/traits/field/celestial-walker"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -41283,6 +41474,60 @@
      "sprites/digimon-ogremon.png#164,0,82,81",
      "sprites/digimon-ogremon.png#82,0,82,81",
      "sprites/digimon-ogremon.png#82,0,82,81"
+    ],
+    "walk": [
+     "sprites/digimon-ogremon.png#0,81,136,105",
+     "sprites/digimon-ogremon.png#136,81,136,105",
+     "sprites/digimon-ogremon.png#272,81,136,105",
+     "sprites/digimon-ogremon.png#408,81,136,105",
+     "sprites/digimon-ogremon.png#544,81,136,105",
+     "sprites/digimon-ogremon.png#680,81,136,105",
+     "sprites/digimon-ogremon.png#816,81,136,105",
+     "sprites/digimon-ogremon.png#952,81,136,105",
+     "sprites/digimon-ogremon.png#0,186,136,105",
+     "sprites/digimon-ogremon.png#136,186,136,105",
+     "sprites/digimon-ogremon.png#272,186,136,105",
+     "sprites/digimon-ogremon.png#408,186,136,105"
+    ],
+    "attack": [
+     "sprites/digimon-ogremon.png#0,291,136,105",
+     "sprites/digimon-ogremon.png#136,291,136,105",
+     "sprites/digimon-ogremon.png#272,291,136,105",
+     "sprites/digimon-ogremon.png#408,291,136,105",
+     "sprites/digimon-ogremon.png#544,291,136,105",
+     "sprites/digimon-ogremon.png#680,291,136,105",
+     "sprites/digimon-ogremon.png#816,291,136,105",
+     "sprites/digimon-ogremon.png#952,291,136,105",
+     "sprites/digimon-ogremon.png#0,396,136,105",
+     "sprites/digimon-ogremon.png#136,396,136,105",
+     "sprites/digimon-ogremon.png#272,396,136,105",
+     "sprites/digimon-ogremon.png#408,396,136,105",
+     "sprites/digimon-ogremon.png#544,396,136,105",
+     "sprites/digimon-ogremon.png#680,396,136,105",
+     "sprites/digimon-ogremon.png#816,396,136,105",
+     "sprites/digimon-ogremon.png#952,396,136,105",
+     "sprites/digimon-ogremon.png#0,501,136,105",
+     "sprites/digimon-ogremon.png#0,291,136,105"
+    ],
+    "defeat": [
+     "sprites/digimon-ogremon.png#0,606,136,105",
+     "sprites/digimon-ogremon.png#136,606,136,105",
+     "sprites/digimon-ogremon.png#272,606,136,105",
+     "sprites/digimon-ogremon.png#408,606,136,105",
+     "sprites/digimon-ogremon.png#544,606,136,105",
+     "sprites/digimon-ogremon.png#680,606,136,105",
+     "sprites/digimon-ogremon.png#816,606,136,105",
+     "sprites/digimon-ogremon.png#952,606,136,105",
+     "sprites/digimon-ogremon.png#0,711,136,105",
+     "sprites/digimon-ogremon.png#0,711,136,105",
+     "sprites/digimon-ogremon.png#0,711,136,105",
+     "sprites/digimon-ogremon.png#0,711,136,105",
+     "sprites/digimon-ogremon.png#0,711,136,105",
+     "sprites/digimon-ogremon.png#136,711,136,105",
+     "sprites/digimon-ogremon.png#272,711,136,105",
+     "sprites/digimon-ogremon.png#408,711,136,105",
+     "sprites/digimon-ogremon.png#544,711,136,105",
+     "sprites/digimon-ogremon.png#680,711,136,105"
     ]
    }
   },
