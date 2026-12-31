@@ -38313,30 +38313,6 @@
    "drawn": 3495920748
   },
   {
-   "id": "v-tama/digimon/jesmon-gx",
-   "name": "Jesmon GX",
-   "creator": "v-tama",
-   "version": 1,
-   "look": "Jesmon at its true peak, after it came through all of Gankoomon's training. Its body has turned as red as fire, it flies on wings of energy, and its gauntlet can be a sword, a fist or a shield. Moves: Seiken Meppa, Knights' Intruder. More: https://digimon.net/reference_en/detail.php?directory_name=jesmongx",
-   "stats": {
-    "power": 43,
-    "guard": 32,
-    "speed": 41
-   },
-   "traits": [
-    "v-tama/traits/attribute/data",
-    "v-tama/traits/field/virus-busters"
-   ],
-   "usual": "me/level/2i3izf",
-   "secret": true,
-   "sprites": {
-    "idle": [
-     "sprites/digimon-jesmon-gx/idle_1.png"
-    ]
-   },
-   "drawn": 3495920748
-  },
-  {
    "id": "v-tama/digimon/alphamon-ouryuken",
    "name": "Alphamon: Ouryuken",
    "creator": "v-tama",
