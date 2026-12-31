@@ -80,6 +80,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/skullgreymon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/metalgreymon",
      "when": {}
     }
@@ -327,6 +333,12 @@
   },
   {
    "m": "v-tama/digimon/metalgreymon-xw",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/skullgreymon",
    "level": "elder",
    "hours": null,
    "next": []

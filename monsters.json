@@ -2099,7 +2099,7 @@
    "id": "v-tama/digimon/skullgreymon",
    "name": "SkullGreymon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 13,
    "look": "All that is left of a Digimon so obsessed with battle that it kept fighting after its body rotted away. It has no reason or mercy, only instinct, and a missile mounted on its spine. Moves: Oblivion Bird. More: https://digimon.net/reference_en/detail.php?directory_name=skullgreymon",
    "stats": {
     "power": 32,
@@ -2112,13 +2112,114 @@
     "v-tama/traits/field/dragons-roar"
    ],
    "usual": "elder",
-   "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-skullgreymon/idle_1.png"
+     "sprites/digimon-skullgreymon.png#0,0,126,139",
+     "sprites/digimon-skullgreymon.png#0,0,126,139",
+     "sprites/digimon-skullgreymon.png#0,0,126,139",
+     "sprites/digimon-skullgreymon.png#126,0,126,139",
+     "sprites/digimon-skullgreymon.png#126,0,126,139",
+     "sprites/digimon-skullgreymon.png#252,0,126,139",
+     "sprites/digimon-skullgreymon.png#252,0,126,139",
+     "sprites/digimon-skullgreymon.png#252,0,126,139",
+     "sprites/digimon-skullgreymon.png#252,0,126,139",
+     "sprites/digimon-skullgreymon.png#252,0,126,139",
+     "sprites/digimon-skullgreymon.png#126,0,126,139",
+     "sprites/digimon-skullgreymon.png#126,0,126,139",
+     "sprites/digimon-skullgreymon.png#126,0,126,139",
+     "sprites/digimon-skullgreymon.png#0,0,126,139",
+     "sprites/digimon-skullgreymon.png#0,0,126,139",
+     "sprites/digimon-skullgreymon.png#0,0,126,139"
+    ],
+    "walk": [
+     "sprites/digimon-skullgreymon.png#0,139,126,139",
+     "sprites/digimon-skullgreymon.png#126,139,126,139",
+     "sprites/digimon-skullgreymon.png#252,139,126,139",
+     "sprites/digimon-skullgreymon.png#378,139,126,139",
+     "sprites/digimon-skullgreymon.png#504,139,126,139",
+     "sprites/digimon-skullgreymon.png#630,139,126,139",
+     "sprites/digimon-skullgreymon.png#756,139,126,139",
+     "sprites/digimon-skullgreymon.png#882,139,126,139",
+     "sprites/digimon-skullgreymon.png#0,278,126,139",
+     "sprites/digimon-skullgreymon.png#126,278,126,139",
+     "sprites/digimon-skullgreymon.png#252,278,126,139",
+     "sprites/digimon-skullgreymon.png#378,278,126,139"
+    ],
+    "attack": [
+     "sprites/digimon-skullgreymon.png#0,417,378,139",
+     "sprites/digimon-skullgreymon.png#378,417,378,139",
+     "sprites/digimon-skullgreymon.png#0,556,378,139",
+     "sprites/digimon-skullgreymon.png#378,556,378,139",
+     "sprites/digimon-skullgreymon.png#0,695,378,139",
+     "sprites/digimon-skullgreymon.png#378,695,378,139",
+     "sprites/digimon-skullgreymon.png#0,834,378,139",
+     "sprites/digimon-skullgreymon.png#378,834,378,139",
+     "sprites/digimon-skullgreymon.png#0,973,378,139",
+     "sprites/digimon-skullgreymon.png#378,973,378,139",
+     "sprites/digimon-skullgreymon.png#0,1112,378,139",
+     "sprites/digimon-skullgreymon.png#378,1112,378,139",
+     "sprites/digimon-skullgreymon.png#0,1251,378,139",
+     "sprites/digimon-skullgreymon.png#378,1251,378,139",
+     "sprites/digimon-skullgreymon.png#0,1390,378,139",
+     "sprites/digimon-skullgreymon.png#378,1390,378,139",
+     "sprites/digimon-skullgreymon.png#0,417,378,139"
+    ],
+    "defeat": [
+     "sprites/digimon-skullgreymon.png#0,1529,378,139",
+     "sprites/digimon-skullgreymon.png#378,1529,378,139",
+     "sprites/digimon-skullgreymon.png#0,1668,378,139",
+     "sprites/digimon-skullgreymon.png#378,1668,378,139",
+     "sprites/digimon-skullgreymon.png#0,1807,378,139",
+     "sprites/digimon-skullgreymon.png#378,1807,378,139",
+     "sprites/digimon-skullgreymon.png#0,1946,378,139",
+     "sprites/digimon-skullgreymon.png#378,1946,378,139",
+     "sprites/digimon-skullgreymon.png#0,2085,378,139",
+     "sprites/digimon-skullgreymon.png#378,2085,378,139",
+     "sprites/digimon-skullgreymon.png#0,2085,378,139",
+     "sprites/digimon-skullgreymon.png#0,2085,378,139",
+     "sprites/digimon-skullgreymon.png#0,2085,378,139",
+     "sprites/digimon-skullgreymon.png#0,2224,378,139",
+     "sprites/digimon-skullgreymon.png#378,2224,378,139",
+     "sprites/digimon-skullgreymon.png#0,2363,378,139",
+     "sprites/digimon-skullgreymon.png#378,2363,378,139",
+     "sprites/digimon-skullgreymon.png#0,2502,378,139"
     ]
    },
-   "drawn": 3495920748
+   "drawn": 3495920748,
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   }
   },
   {
    "id": "v-tama/digimon/geogreymon",
