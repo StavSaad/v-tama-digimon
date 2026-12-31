@@ -38598,7 +38598,7 @@
    "id": "v-tama/digimon/kentaurosmon",
    "name": "Kentaurosmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The Royal Knight with the body of a beast. Its red armour is hard even for a Mega to scratch, and its six legs make it amazingly quick for its size. It guards ancient ruins under the ice of the far north. Moves: Bifrost, Odin's Breath. More: https://digimon.net/reference_en/detail.php?directory_name=sleipmon",
    "stats": {
     "power": 28,
@@ -38612,18 +38612,37 @@
    ],
    "usual": "legend",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-kentaurosmon/idle_1.png"
+     "sprites/digimon-kentaurosmon.png#0,0,101,111",
+     "sprites/digimon-kentaurosmon.png#0,0,101,111",
+     "sprites/digimon-kentaurosmon.png#101,0,101,111",
+     "sprites/digimon-kentaurosmon.png#101,0,101,111",
+     "sprites/digimon-kentaurosmon.png#202,0,101,111",
+     "sprites/digimon-kentaurosmon.png#202,0,101,111",
+     "sprites/digimon-kentaurosmon.png#303,0,101,111",
+     "sprites/digimon-kentaurosmon.png#303,0,101,111",
+     "sprites/digimon-kentaurosmon.png#404,0,101,111",
+     "sprites/digimon-kentaurosmon.png#404,0,101,111",
+     "sprites/digimon-kentaurosmon.png#303,0,101,111",
+     "sprites/digimon-kentaurosmon.png#303,0,101,111",
+     "sprites/digimon-kentaurosmon.png#202,0,101,111",
+     "sprites/digimon-kentaurosmon.png#202,0,101,111",
+     "sprites/digimon-kentaurosmon.png#101,0,101,111",
+     "sprites/digimon-kentaurosmon.png#101,0,101,111"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/leopardmon",
    "name": "Leopardmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The best strategist of the Royal Knights; even the others admit it. It can lead a group of knights who each believe in something different. Moves: Extinction Wave, Black Aura Blast. More: https://digimon.net/reference_en/detail.php?directory_name=duftmon",
    "stats": {
     "power": 29,
@@ -38637,12 +38656,31 @@
    ],
    "usual": "legend",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-leopardmon/idle_1.png"
+     "sprites/digimon-leopardmon.png#0,0,81,114",
+     "sprites/digimon-leopardmon.png#0,0,81,114",
+     "sprites/digimon-leopardmon.png#81,0,81,114",
+     "sprites/digimon-leopardmon.png#81,0,81,114",
+     "sprites/digimon-leopardmon.png#162,0,81,114",
+     "sprites/digimon-leopardmon.png#162,0,81,114",
+     "sprites/digimon-leopardmon.png#243,0,81,114",
+     "sprites/digimon-leopardmon.png#243,0,81,114",
+     "sprites/digimon-leopardmon.png#324,0,81,114",
+     "sprites/digimon-leopardmon.png#324,0,81,114",
+     "sprites/digimon-leopardmon.png#405,0,81,114",
+     "sprites/digimon-leopardmon.png#405,0,81,114",
+     "sprites/digimon-leopardmon.png#486,0,81,114",
+     "sprites/digimon-leopardmon.png#486,0,81,114",
+     "sprites/digimon-leopardmon.png#567,0,81,114",
+     "sprites/digimon-leopardmon.png#567,0,81,114"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/leopardmon-lm",
@@ -39646,6 +39684,2021 @@
      "sprites/digimon-tigervespamon.png#214,0,107,103",
      "sprites/digimon-tigervespamon.png#107,0,107,103",
      "sprites/digimon-tigervespamon.png#107,0,107,103"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/apemon",
+   "name": "Apemon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A legendary golden ape. Many say they have seen it, but nobody has proof. It races through the network on a small cloud and is very good at beating viruses, so some think it is only a myth. Moves: Angry Spike. More: https://digimon.net/reference_en/detail.php?directory_name=hanumon",
+   "stats": {
+    "power": 12,
+    "guard": 8,
+    "speed": 12
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-apemon.png#0,0,78,71",
+     "sprites/digimon-apemon.png#0,0,78,71",
+     "sprites/digimon-apemon.png#78,0,78,71",
+     "sprites/digimon-apemon.png#78,0,78,71",
+     "sprites/digimon-apemon.png#156,0,78,71",
+     "sprites/digimon-apemon.png#156,0,78,71",
+     "sprites/digimon-apemon.png#234,0,78,71",
+     "sprites/digimon-apemon.png#234,0,78,71",
+     "sprites/digimon-apemon.png#312,0,78,71",
+     "sprites/digimon-apemon.png#312,0,78,71",
+     "sprites/digimon-apemon.png#234,0,78,71",
+     "sprites/digimon-apemon.png#234,0,78,71",
+     "sprites/digimon-apemon.png#156,0,78,71",
+     "sprites/digimon-apemon.png#156,0,78,71",
+     "sprites/digimon-apemon.png#78,0,78,71",
+     "sprites/digimon-apemon.png#78,0,78,71"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/arukenimon",
+   "name": "Arukenimon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The spider queen who rules all Dokugumon. She is clever and short-tempered, and takes a human shape to get close to prey that isn't on guard. Moves: Spider Thread, Predation Spider. More: https://digimon.net/reference_en/detail.php?directory_name=archnemon",
+   "stats": {
+    "power": 19,
+    "guard": 17,
+    "speed": 20
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/jungle-troopers",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-arukenimon.png#0,0,101,96",
+     "sprites/digimon-arukenimon.png#0,0,101,96",
+     "sprites/digimon-arukenimon.png#101,0,101,96",
+     "sprites/digimon-arukenimon.png#101,0,101,96",
+     "sprites/digimon-arukenimon.png#202,0,101,96",
+     "sprites/digimon-arukenimon.png#202,0,101,96",
+     "sprites/digimon-arukenimon.png#303,0,101,96",
+     "sprites/digimon-arukenimon.png#303,0,101,96",
+     "sprites/digimon-arukenimon.png#404,0,101,96",
+     "sprites/digimon-arukenimon.png#404,0,101,96",
+     "sprites/digimon-arukenimon.png#303,0,101,96",
+     "sprites/digimon-arukenimon.png#303,0,101,96",
+     "sprites/digimon-arukenimon.png#202,0,101,96",
+     "sprites/digimon-arukenimon.png#202,0,101,96",
+     "sprites/digimon-arukenimon.png#101,0,101,96",
+     "sprites/digimon-arukenimon.png#101,0,101,96"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/bearmon",
+   "name": "Bearmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A small bear with its cap on backwards. It can be shy, but it gets on well with others and never gives up in a fight. It wraps its fists in leather belts so its own punches don't hurt it. Moves: Bear Fist. More: https://digimon.net/reference_en/detail.php?directory_name=bearmon",
+   "stats": {
+    "power": 7,
+    "guard": 5,
+    "speed": 4
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-bearmon.png#0,0,49,61",
+     "sprites/digimon-bearmon.png#0,0,49,61",
+     "sprites/digimon-bearmon.png#49,0,49,61",
+     "sprites/digimon-bearmon.png#49,0,49,61",
+     "sprites/digimon-bearmon.png#98,0,49,61",
+     "sprites/digimon-bearmon.png#98,0,49,61",
+     "sprites/digimon-bearmon.png#147,0,49,61",
+     "sprites/digimon-bearmon.png#147,0,49,61",
+     "sprites/digimon-bearmon.png#196,0,49,61",
+     "sprites/digimon-bearmon.png#196,0,49,61",
+     "sprites/digimon-bearmon.png#147,0,49,61",
+     "sprites/digimon-bearmon.png#147,0,49,61",
+     "sprites/digimon-bearmon.png#98,0,49,61",
+     "sprites/digimon-bearmon.png#98,0,49,61",
+     "sprites/digimon-bearmon.png#49,0,49,61",
+     "sprites/digimon-bearmon.png#49,0,49,61"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/buraimon",
+   "name": "Buraimon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A bird warrior who trained until it could master two swords. It wanders the world as a sword for hire. People call it a ruffian, but it is kind, helps anyone in need and refuses work that would hurt the weak. Moves: Dual Swallow Reversal, Secret Sword: Raptor Felling. More: https://digimon.net/reference_en/detail.php?directory_name=buraimon",
+   "stats": {
+    "power": 13,
+    "guard": 7,
+    "speed": 12
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-buraimon.png#0,0,63,73",
+     "sprites/digimon-buraimon.png#0,0,63,73",
+     "sprites/digimon-buraimon.png#63,0,63,73",
+     "sprites/digimon-buraimon.png#63,0,63,73",
+     "sprites/digimon-buraimon.png#126,0,63,73",
+     "sprites/digimon-buraimon.png#126,0,63,73",
+     "sprites/digimon-buraimon.png#189,0,63,73",
+     "sprites/digimon-buraimon.png#189,0,63,73",
+     "sprites/digimon-buraimon.png#252,0,63,73",
+     "sprites/digimon-buraimon.png#252,0,63,73",
+     "sprites/digimon-buraimon.png#189,0,63,73",
+     "sprites/digimon-buraimon.png#189,0,63,73",
+     "sprites/digimon-buraimon.png#126,0,63,73",
+     "sprites/digimon-buraimon.png#126,0,63,73",
+     "sprites/digimon-buraimon.png#63,0,63,73",
+     "sprites/digimon-buraimon.png#63,0,63,73"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/butenmon",
+   "name": "Butenmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A god of war in crimson armour with a massive sword. Countless battles have brought its skill close to the limit of what a sword can do, and its strikes can shatter mountains. Moves: Sunburst Dance, Daybreak Flash. More: https://digimon.net/reference_en/detail.php?directory_name=butenmon",
+   "stats": {
+    "power": 25,
+    "guard": 17,
+    "speed": 14
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-butenmon.png#0,0,120,100",
+     "sprites/digimon-butenmon.png#0,0,120,100",
+     "sprites/digimon-butenmon.png#120,0,120,100",
+     "sprites/digimon-butenmon.png#120,0,120,100",
+     "sprites/digimon-butenmon.png#240,0,120,100",
+     "sprites/digimon-butenmon.png#240,0,120,100",
+     "sprites/digimon-butenmon.png#360,0,120,100",
+     "sprites/digimon-butenmon.png#360,0,120,100",
+     "sprites/digimon-butenmon.png#480,0,120,100",
+     "sprites/digimon-butenmon.png#480,0,120,100",
+     "sprites/digimon-butenmon.png#360,0,120,100",
+     "sprites/digimon-butenmon.png#360,0,120,100",
+     "sprites/digimon-butenmon.png#240,0,120,100",
+     "sprites/digimon-butenmon.png#240,0,120,100",
+     "sprites/digimon-butenmon.png#120,0,120,100",
+     "sprites/digimon-butenmon.png#120,0,120,100"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/centarumon",
+   "name": "Centarumon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Half man, half beast, with a cannon grown into its right arm. Jets of gas from its back push it close to the speed of sound. It is very proud and hates to be ordered around. Moves: Hunting Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=centalmon",
+   "stats": {
+    "power": 11,
+    "guard": 10,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-centarumon.png#0,0,60,82",
+     "sprites/digimon-centarumon.png#0,0,60,82",
+     "sprites/digimon-centarumon.png#60,0,60,82",
+     "sprites/digimon-centarumon.png#60,0,60,82",
+     "sprites/digimon-centarumon.png#120,0,60,82",
+     "sprites/digimon-centarumon.png#120,0,60,82",
+     "sprites/digimon-centarumon.png#180,0,60,82",
+     "sprites/digimon-centarumon.png#180,0,60,82",
+     "sprites/digimon-centarumon.png#240,0,60,82",
+     "sprites/digimon-centarumon.png#240,0,60,82",
+     "sprites/digimon-centarumon.png#180,0,60,82",
+     "sprites/digimon-centarumon.png#180,0,60,82",
+     "sprites/digimon-centarumon.png#120,0,60,82",
+     "sprites/digimon-centarumon.png#120,0,60,82",
+     "sprites/digimon-centarumon.png#60,0,60,82",
+     "sprites/digimon-centarumon.png#60,0,60,82"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/chirinmon",
+   "name": "Chirinmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A holy beast from the dawn of the Digital World, almost as strong as a Mega. It hates fighting and loves all living things, but it does not hold back against anyone who is cruel for no reason. Moves: Wind Cutter Sword, Knowledge of Swiftness, Holy Wave. More: https://digimon.net/reference_en/detail.php?directory_name=tyilinmon",
+   "stats": {
+    "power": 20,
+    "guard": 17,
+    "speed": 25
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-chirinmon.png#0,0,74,102",
+     "sprites/digimon-chirinmon.png#0,0,74,102",
+     "sprites/digimon-chirinmon.png#74,0,74,102",
+     "sprites/digimon-chirinmon.png#74,0,74,102",
+     "sprites/digimon-chirinmon.png#148,0,74,102",
+     "sprites/digimon-chirinmon.png#148,0,74,102",
+     "sprites/digimon-chirinmon.png#222,0,74,102",
+     "sprites/digimon-chirinmon.png#222,0,74,102",
+     "sprites/digimon-chirinmon.png#296,0,74,102",
+     "sprites/digimon-chirinmon.png#296,0,74,102",
+     "sprites/digimon-chirinmon.png#222,0,74,102",
+     "sprites/digimon-chirinmon.png#222,0,74,102",
+     "sprites/digimon-chirinmon.png#148,0,74,102",
+     "sprites/digimon-chirinmon.png#148,0,74,102",
+     "sprites/digimon-chirinmon.png#74,0,74,102",
+     "sprites/digimon-chirinmon.png#74,0,74,102"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/devitamamon",
+   "name": "Devitamamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "What a Digitamamon becomes when it turns to darkness. It holds all the evil of the world, like Pandora's box, and hates whatever it sees. Its magic comes from a lost ancient language and only destroys. Moves: Black Death Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=devitamamon",
+   "stats": {
+    "power": 34,
+    "guard": 26,
+    "speed": 20
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-devitamamon.png#0,0,100,109",
+     "sprites/digimon-devitamamon.png#0,0,100,109",
+     "sprites/digimon-devitamamon.png#100,0,100,109",
+     "sprites/digimon-devitamamon.png#100,0,100,109",
+     "sprites/digimon-devitamamon.png#200,0,100,109",
+     "sprites/digimon-devitamamon.png#200,0,100,109",
+     "sprites/digimon-devitamamon.png#300,0,100,109",
+     "sprites/digimon-devitamamon.png#300,0,100,109",
+     "sprites/digimon-devitamamon.png#400,0,100,109",
+     "sprites/digimon-devitamamon.png#400,0,100,109",
+     "sprites/digimon-devitamamon.png#300,0,100,109",
+     "sprites/digimon-devitamamon.png#300,0,100,109",
+     "sprites/digimon-devitamamon.png#200,0,100,109",
+     "sprites/digimon-devitamamon.png#200,0,100,109",
+     "sprites/digimon-devitamamon.png#100,0,100,109",
+     "sprites/digimon-devitamamon.png#100,0,100,109"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/dorugoramon",
+   "name": "Dorugoramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Digimon that was only a dream of its own DigiCore until the old interface on its forehead made it real. The dragon data inside turned it into pure destruction. Moves: Brave Metal, DORU-Din. More: https://digimon.net/reference_en/detail.php?directory_name=dorugoramon",
+   "stats": {
+    "power": 38,
+    "guard": 26,
+    "speed": 24
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-dorugoramon.png#0,0,137,121",
+     "sprites/digimon-dorugoramon.png#0,0,137,121",
+     "sprites/digimon-dorugoramon.png#137,0,137,121",
+     "sprites/digimon-dorugoramon.png#137,0,137,121",
+     "sprites/digimon-dorugoramon.png#274,0,137,121",
+     "sprites/digimon-dorugoramon.png#274,0,137,121",
+     "sprites/digimon-dorugoramon.png#411,0,137,121",
+     "sprites/digimon-dorugoramon.png#411,0,137,121",
+     "sprites/digimon-dorugoramon.png#548,0,137,121",
+     "sprites/digimon-dorugoramon.png#548,0,137,121",
+     "sprites/digimon-dorugoramon.png#411,0,137,121",
+     "sprites/digimon-dorugoramon.png#411,0,137,121",
+     "sprites/digimon-dorugoramon.png#274,0,137,121",
+     "sprites/digimon-dorugoramon.png#274,0,137,121",
+     "sprites/digimon-dorugoramon.png#137,0,137,121",
+     "sprites/digimon-dorugoramon.png#137,0,137,121"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/fugamon",
+   "name": "Fugamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "An ogre of the same clan as Ogremon, just as wild and just as fond of a fight. Its huge muscles smash everything around it. Moves: Evil Hurricane. More: https://digimon.net/reference_en/detail.php?directory_name=fugamon",
+   "stats": {
+    "power": 14,
+    "guard": 9,
+    "speed": 9
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/toho-braves"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-fugamon.png#0,0,80,73",
+     "sprites/digimon-fugamon.png#0,0,80,73",
+     "sprites/digimon-fugamon.png#80,0,80,73",
+     "sprites/digimon-fugamon.png#80,0,80,73",
+     "sprites/digimon-fugamon.png#160,0,80,73",
+     "sprites/digimon-fugamon.png#160,0,80,73",
+     "sprites/digimon-fugamon.png#240,0,80,73",
+     "sprites/digimon-fugamon.png#240,0,80,73",
+     "sprites/digimon-fugamon.png#320,0,80,73",
+     "sprites/digimon-fugamon.png#320,0,80,73",
+     "sprites/digimon-fugamon.png#240,0,80,73",
+     "sprites/digimon-fugamon.png#240,0,80,73",
+     "sprites/digimon-fugamon.png#160,0,80,73",
+     "sprites/digimon-fugamon.png#160,0,80,73",
+     "sprites/digimon-fugamon.png#80,0,80,73",
+     "sprites/digimon-fugamon.png#80,0,80,73"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/gawappamon",
+   "name": "Gawappamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A mix of a music player and a kappa from old stories. It is nearly always cheerful and listening to music, but it cries if the disc on its head gets a scratch. Moves: DJ Shooter, Gawappa Punch, Gawappa Rapper. More: https://digimon.net/reference_en/detail.php?directory_name=gawappamon",
+   "stats": {
+    "power": 11,
+    "guard": 10,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gawappamon.png#0,0,55,72",
+     "sprites/digimon-gawappamon.png#0,0,55,72",
+     "sprites/digimon-gawappamon.png#55,0,55,72",
+     "sprites/digimon-gawappamon.png#55,0,55,72",
+     "sprites/digimon-gawappamon.png#110,0,55,72",
+     "sprites/digimon-gawappamon.png#110,0,55,72",
+     "sprites/digimon-gawappamon.png#165,0,55,72",
+     "sprites/digimon-gawappamon.png#165,0,55,72",
+     "sprites/digimon-gawappamon.png#220,0,55,72",
+     "sprites/digimon-gawappamon.png#220,0,55,72",
+     "sprites/digimon-gawappamon.png#165,0,55,72",
+     "sprites/digimon-gawappamon.png#165,0,55,72",
+     "sprites/digimon-gawappamon.png#110,0,55,72",
+     "sprites/digimon-gawappamon.png#110,0,55,72",
+     "sprites/digimon-gawappamon.png#55,0,55,72",
+     "sprites/digimon-gawappamon.png#55,0,55,72"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/giromon",
+   "name": "Giromon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Net Keeper, which floats through computer networks and drives out intruders with everything it has. If it is cornered it blows itself up and takes the intruder with it. Moves: Deadly Bomb. More: https://digimon.net/reference_en/detail.php?directory_name=giromon",
+   "stats": {
+    "power": 22,
+    "guard": 16,
+    "speed": 18
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-giromon.png#0,0,68,83",
+     "sprites/digimon-giromon.png#0,0,68,83",
+     "sprites/digimon-giromon.png#68,0,68,83",
+     "sprites/digimon-giromon.png#68,0,68,83",
+     "sprites/digimon-giromon.png#136,0,68,83",
+     "sprites/digimon-giromon.png#136,0,68,83",
+     "sprites/digimon-giromon.png#204,0,68,83",
+     "sprites/digimon-giromon.png#204,0,68,83",
+     "sprites/digimon-giromon.png#272,0,68,83",
+     "sprites/digimon-giromon.png#272,0,68,83",
+     "sprites/digimon-giromon.png#340,0,68,83",
+     "sprites/digimon-giromon.png#340,0,68,83",
+     "sprites/digimon-giromon.png#408,0,68,83",
+     "sprites/digimon-giromon.png#408,0,68,83",
+     "sprites/digimon-giromon.png#476,0,68,83",
+     "sprites/digimon-giromon.png#476,0,68,83"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/goblimon",
+   "name": "Goblimon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A little troublemaker that is clever but not brave. Goblimon hide in groups and wait to ambush someone, and run off in all directions when it goes wrong. Moves: Goblin Strike. More: https://digimon.net/reference_en/detail.php?directory_name=goburimon",
+   "stats": {
+    "power": 6,
+    "guard": 5,
+    "speed": 5
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-goblimon.png#0,0,55,63",
+     "sprites/digimon-goblimon.png#0,0,55,63",
+     "sprites/digimon-goblimon.png#55,0,55,63",
+     "sprites/digimon-goblimon.png#55,0,55,63",
+     "sprites/digimon-goblimon.png#110,0,55,63",
+     "sprites/digimon-goblimon.png#110,0,55,63",
+     "sprites/digimon-goblimon.png#165,0,55,63",
+     "sprites/digimon-goblimon.png#165,0,55,63",
+     "sprites/digimon-goblimon.png#220,0,55,63",
+     "sprites/digimon-goblimon.png#220,0,55,63",
+     "sprites/digimon-goblimon.png#165,0,55,63",
+     "sprites/digimon-goblimon.png#165,0,55,63",
+     "sprites/digimon-goblimon.png#110,0,55,63",
+     "sprites/digimon-goblimon.png#110,0,55,63",
+     "sprites/digimon-goblimon.png#55,0,55,63",
+     "sprites/digimon-goblimon.png#55,0,55,63"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/grademon",
+   "name": "Grademon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Golden Meteor, who breaks through enemy lines at great speed. Its twin swords are cursed and drive it into a rage. With a sword it is even better than the Royal Knight LordKnightmon. Moves: Cross Blade, Grade Slash. More: https://digimon.net/reference_en/detail.php?directory_name=grademon",
+   "stats": {
+    "power": 24,
+    "guard": 15,
+    "speed": 22
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-grademon.png#0,0,93,109",
+     "sprites/digimon-grademon.png#0,0,93,109",
+     "sprites/digimon-grademon.png#93,0,93,109",
+     "sprites/digimon-grademon.png#93,0,93,109",
+     "sprites/digimon-grademon.png#186,0,93,109",
+     "sprites/digimon-grademon.png#186,0,93,109",
+     "sprites/digimon-grademon.png#279,0,93,109",
+     "sprites/digimon-grademon.png#279,0,93,109",
+     "sprites/digimon-grademon.png#372,0,93,109",
+     "sprites/digimon-grademon.png#372,0,93,109",
+     "sprites/digimon-grademon.png#279,0,93,109",
+     "sprites/digimon-grademon.png#279,0,93,109",
+     "sprites/digimon-grademon.png#186,0,93,109",
+     "sprites/digimon-grademon.png#186,0,93,109",
+     "sprites/digimon-grademon.png#93,0,93,109",
+     "sprites/digimon-grademon.png#93,0,93,109"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/hookmon",
+   "name": "Hookmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A one-eyed pirate who sails the Net Ocean in search of a fabled white Whamon. Once its hook has hold of someone it never lets go. Moves: Captain Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=hookmon",
+   "stats": {
+    "power": 14,
+    "guard": 10,
+    "speed": 8
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-hookmon.png#0,0,63,74",
+     "sprites/digimon-hookmon.png#0,0,63,74",
+     "sprites/digimon-hookmon.png#63,0,63,74",
+     "sprites/digimon-hookmon.png#63,0,63,74",
+     "sprites/digimon-hookmon.png#126,0,63,74",
+     "sprites/digimon-hookmon.png#126,0,63,74",
+     "sprites/digimon-hookmon.png#189,0,63,74",
+     "sprites/digimon-hookmon.png#189,0,63,74",
+     "sprites/digimon-hookmon.png#252,0,63,74",
+     "sprites/digimon-hookmon.png#252,0,63,74",
+     "sprites/digimon-hookmon.png#189,0,63,74",
+     "sprites/digimon-hookmon.png#189,0,63,74",
+     "sprites/digimon-hookmon.png#126,0,63,74",
+     "sprites/digimon-hookmon.png#126,0,63,74",
+     "sprites/digimon-hookmon.png#63,0,63,74",
+     "sprites/digimon-hookmon.png#63,0,63,74"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/hyogamon",
+   "name": "Hyogamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "An Ogremon from the cold lands. It flies into a rage when anyone steps into its territory, and sometimes fights Mojyamon over it. Moves: Snow Punch. More: https://digimon.net/reference_en/detail.php?directory_name=hyougamon",
+   "stats": {
+    "power": 13,
+    "guard": 11,
+    "speed": 8
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/deep-savers",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-hyogamon.png#0,0,80,74",
+     "sprites/digimon-hyogamon.png#0,0,80,74",
+     "sprites/digimon-hyogamon.png#80,0,80,74",
+     "sprites/digimon-hyogamon.png#80,0,80,74",
+     "sprites/digimon-hyogamon.png#160,0,80,74",
+     "sprites/digimon-hyogamon.png#160,0,80,74",
+     "sprites/digimon-hyogamon.png#240,0,80,74",
+     "sprites/digimon-hyogamon.png#240,0,80,74",
+     "sprites/digimon-hyogamon.png#320,0,80,74",
+     "sprites/digimon-hyogamon.png#320,0,80,74",
+     "sprites/digimon-hyogamon.png#240,0,80,74",
+     "sprites/digimon-hyogamon.png#240,0,80,74",
+     "sprites/digimon-hyogamon.png#160,0,80,74",
+     "sprites/digimon-hyogamon.png#160,0,80,74",
+     "sprites/digimon-hyogamon.png#80,0,80,74",
+     "sprites/digimon-hyogamon.png#80,0,80,74"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/jijimon",
+   "name": "Jijimon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "An old one who is said to have been there since the Digital World began, and to know all about it. It guides chosen humans in times of danger. It is far stronger than it looks, but rarely shows it. Moves: Death Hang. More: https://digimon.net/reference_en/detail.php?directory_name=jijimon",
+   "stats": {
+    "power": 28,
+    "guard": 30,
+    "speed": 22
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jijimon.png#0,0,63,69",
+     "sprites/digimon-jijimon.png#0,0,63,69",
+     "sprites/digimon-jijimon.png#63,0,63,69",
+     "sprites/digimon-jijimon.png#63,0,63,69",
+     "sprites/digimon-jijimon.png#126,0,63,69",
+     "sprites/digimon-jijimon.png#126,0,63,69",
+     "sprites/digimon-jijimon.png#189,0,63,69",
+     "sprites/digimon-jijimon.png#189,0,63,69",
+     "sprites/digimon-jijimon.png#252,0,63,69",
+     "sprites/digimon-jijimon.png#252,0,63,69",
+     "sprites/digimon-jijimon.png#189,0,63,69",
+     "sprites/digimon-jijimon.png#189,0,63,69",
+     "sprites/digimon-jijimon.png#126,0,63,69",
+     "sprites/digimon-jijimon.png#126,0,63,69",
+     "sprites/digimon-jijimon.png#63,0,63,69",
+     "sprites/digimon-jijimon.png#63,0,63,69"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/jumbogamemon",
+   "name": "JumboGamemon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A giant cyborg turtle that gave up some of its shell's strength to carry beam cannons all over its body. It believes that attack is the best defence. Moves: Megaton Hydro Laser, Jumbo Crater, Jumbo Jetter. More: https://digimon.net/reference_en/detail.php?directory_name=jumbogamemon",
+   "stats": {
+    "power": 36,
+    "guard": 30,
+    "speed": 14
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-jumbogamemon.png#0,0,99,131",
+     "sprites/digimon-jumbogamemon.png#0,0,99,131",
+     "sprites/digimon-jumbogamemon.png#99,0,99,131",
+     "sprites/digimon-jumbogamemon.png#99,0,99,131",
+     "sprites/digimon-jumbogamemon.png#198,0,99,131",
+     "sprites/digimon-jumbogamemon.png#198,0,99,131",
+     "sprites/digimon-jumbogamemon.png#297,0,99,131",
+     "sprites/digimon-jumbogamemon.png#297,0,99,131",
+     "sprites/digimon-jumbogamemon.png#396,0,99,131",
+     "sprites/digimon-jumbogamemon.png#396,0,99,131",
+     "sprites/digimon-jumbogamemon.png#297,0,99,131",
+     "sprites/digimon-jumbogamemon.png#297,0,99,131",
+     "sprites/digimon-jumbogamemon.png#198,0,99,131",
+     "sprites/digimon-jumbogamemon.png#198,0,99,131",
+     "sprites/digimon-jumbogamemon.png#99,0,99,131",
+     "sprites/digimon-jumbogamemon.png#99,0,99,131"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/kabukimon",
+   "name": "Kabukimon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A flower Digimon armoured with the Digi-Egg of Sincerity. It hates sunlight but loves bright stage lights, and its strange, beautiful poses can leave an opponent staring. Moves: Cherry Blossom Storm, Wedge Attack. More: https://digimon.net/reference_en/detail.php?directory_name=kabukimon",
+   "stats": {
+    "power": 18,
+    "guard": 15,
+    "speed": 23
+   },
+   "traits": [
+    "v-tama/traits/attribute/free",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-kabukimon.png#0,0,65,73",
+     "sprites/digimon-kabukimon.png#0,0,65,73",
+     "sprites/digimon-kabukimon.png#65,0,65,73",
+     "sprites/digimon-kabukimon.png#65,0,65,73",
+     "sprites/digimon-kabukimon.png#130,0,65,73",
+     "sprites/digimon-kabukimon.png#130,0,65,73",
+     "sprites/digimon-kabukimon.png#195,0,65,73",
+     "sprites/digimon-kabukimon.png#195,0,65,73",
+     "sprites/digimon-kabukimon.png#260,0,65,73",
+     "sprites/digimon-kabukimon.png#260,0,65,73",
+     "sprites/digimon-kabukimon.png#195,0,65,73",
+     "sprites/digimon-kabukimon.png#195,0,65,73",
+     "sprites/digimon-kabukimon.png#130,0,65,73",
+     "sprites/digimon-kabukimon.png#130,0,65,73",
+     "sprites/digimon-kabukimon.png#65,0,65,73",
+     "sprites/digimon-kabukimon.png#65,0,65,73"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/kamemon",
+   "name": "Kamemon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A cyborg turtle with a shell like a computer mouse. It rolls into its enemies on the ball in its belly, or hides in its shell. Its helmet doesn't fit inside. Moves: Pointer Arrow, Met Tackle, Shell Guard. More: https://digimon.net/reference_en/detail.php?directory_name=kamemon",
+   "stats": {
+    "power": 4,
+    "guard": 8,
+    "speed": 4
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-kamemon.png#0,0,52,64",
+     "sprites/digimon-kamemon.png#0,0,52,64",
+     "sprites/digimon-kamemon.png#52,0,52,64",
+     "sprites/digimon-kamemon.png#52,0,52,64",
+     "sprites/digimon-kamemon.png#104,0,52,64",
+     "sprites/digimon-kamemon.png#104,0,52,64",
+     "sprites/digimon-kamemon.png#156,0,52,64",
+     "sprites/digimon-kamemon.png#156,0,52,64",
+     "sprites/digimon-kamemon.png#208,0,52,64",
+     "sprites/digimon-kamemon.png#208,0,52,64",
+     "sprites/digimon-kamemon.png#156,0,52,64",
+     "sprites/digimon-kamemon.png#156,0,52,64",
+     "sprites/digimon-kamemon.png#104,0,52,64",
+     "sprites/digimon-kamemon.png#104,0,52,64",
+     "sprites/digimon-kamemon.png#52,0,52,64",
+     "sprites/digimon-kamemon.png#52,0,52,64"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/kotemon",
+   "name": "Kotemon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A hard worker who wants to be the greatest swordsman in the Digital World. It never takes off its mask, so nobody knows its face. It cries easily, but it cares for its friends and stands up for what is right. Moves: Thunder Kote, Hothead. More: https://digimon.net/reference_en/detail.php?directory_name=kotemon",
+   "stats": {
+    "power": 6,
+    "guard": 6,
+    "speed": 4
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/dragons-roar",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/toho-braves"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-kotemon.png#0,0,67,66",
+     "sprites/digimon-kotemon.png#0,0,67,66",
+     "sprites/digimon-kotemon.png#67,0,67,66",
+     "sprites/digimon-kotemon.png#67,0,67,66",
+     "sprites/digimon-kotemon.png#134,0,67,66",
+     "sprites/digimon-kotemon.png#134,0,67,66",
+     "sprites/digimon-kotemon.png#201,0,67,66",
+     "sprites/digimon-kotemon.png#201,0,67,66",
+     "sprites/digimon-kotemon.png#268,0,67,66",
+     "sprites/digimon-kotemon.png#268,0,67,66",
+     "sprites/digimon-kotemon.png#201,0,67,66",
+     "sprites/digimon-kotemon.png#201,0,67,66",
+     "sprites/digimon-kotemon.png#134,0,67,66",
+     "sprites/digimon-kotemon.png#134,0,67,66",
+     "sprites/digimon-kotemon.png#67,0,67,66",
+     "sprites/digimon-kotemon.png#67,0,67,66"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/kudamon",
+   "name": "Kudamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A calm holy beast that lives wrapped around a holy cartridge and hides in it when a fight goes badly. Its earring stores holy power, and how much it holds decides what it will become. Moves: Bullet Whirlwind, Blinding Ray. More: https://digimon.net/reference_en/detail.php?directory_name=kudamon",
+   "stats": {
+    "power": 4,
+    "guard": 5,
+    "speed": 7
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-kudamon.png#0,0,71,67",
+     "sprites/digimon-kudamon.png#0,0,71,67",
+     "sprites/digimon-kudamon.png#71,0,71,67",
+     "sprites/digimon-kudamon.png#71,0,71,67",
+     "sprites/digimon-kudamon.png#142,0,71,67",
+     "sprites/digimon-kudamon.png#142,0,71,67",
+     "sprites/digimon-kudamon.png#213,0,71,67",
+     "sprites/digimon-kudamon.png#213,0,71,67",
+     "sprites/digimon-kudamon.png#284,0,71,67",
+     "sprites/digimon-kudamon.png#284,0,71,67",
+     "sprites/digimon-kudamon.png#213,0,71,67",
+     "sprites/digimon-kudamon.png#213,0,71,67",
+     "sprites/digimon-kudamon.png#142,0,71,67",
+     "sprites/digimon-kudamon.png#142,0,71,67",
+     "sprites/digimon-kudamon.png#71,0,71,67",
+     "sprites/digimon-kudamon.png#71,0,71,67"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/matadormon",
+   "name": "Matadormon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A vampire that fights by dancing. Its flowing clothes fool the enemy while many rapiers wait in its sleeves. It travels from land to land, because only the blood of the strong will do. Moves: Thousand Arrows, Bulldog, Earth-Shattering Stomp. More: https://digimon.net/reference_en/detail.php?directory_name=matadrmon",
+   "stats": {
+    "power": 22,
+    "guard": 12,
+    "speed": 22
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dark-area",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-matadormon.png#0,0,75,105",
+     "sprites/digimon-matadormon.png#0,0,75,105",
+     "sprites/digimon-matadormon.png#75,0,75,105",
+     "sprites/digimon-matadormon.png#75,0,75,105",
+     "sprites/digimon-matadormon.png#150,0,75,105",
+     "sprites/digimon-matadormon.png#150,0,75,105",
+     "sprites/digimon-matadormon.png#225,0,75,105",
+     "sprites/digimon-matadormon.png#225,0,75,105",
+     "sprites/digimon-matadormon.png#300,0,75,105",
+     "sprites/digimon-matadormon.png#300,0,75,105",
+     "sprites/digimon-matadormon.png#225,0,75,105",
+     "sprites/digimon-matadormon.png#225,0,75,105",
+     "sprites/digimon-matadormon.png#150,0,75,105",
+     "sprites/digimon-matadormon.png#150,0,75,105",
+     "sprites/digimon-matadormon.png#75,0,75,105",
+     "sprites/digimon-matadormon.png#75,0,75,105"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/metaletemon",
+   "name": "MetalEtemon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The king of Digimon, back from hard battles as a full machine. It studied its own weak points and coated its whole body in Chrondigizoid. It fights with great strength and also with dirty tricks. Moves: Banana Slip. More: https://digimon.net/reference_en/detail.php?directory_name=metaletemon",
+   "stats": {
+    "power": 29,
+    "guard": 32,
+    "speed": 19
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-metaletemon.png#0,0,79,97",
+     "sprites/digimon-metaletemon.png#0,0,79,97",
+     "sprites/digimon-metaletemon.png#79,0,79,97",
+     "sprites/digimon-metaletemon.png#79,0,79,97",
+     "sprites/digimon-metaletemon.png#158,0,79,97",
+     "sprites/digimon-metaletemon.png#158,0,79,97",
+     "sprites/digimon-metaletemon.png#237,0,79,97",
+     "sprites/digimon-metaletemon.png#237,0,79,97",
+     "sprites/digimon-metaletemon.png#316,0,79,97",
+     "sprites/digimon-metaletemon.png#316,0,79,97",
+     "sprites/digimon-metaletemon.png#237,0,79,97",
+     "sprites/digimon-metaletemon.png#237,0,79,97",
+     "sprites/digimon-metaletemon.png#158,0,79,97",
+     "sprites/digimon-metaletemon.png#158,0,79,97",
+     "sprites/digimon-metaletemon.png#79,0,79,97",
+     "sprites/digimon-metaletemon.png#79,0,79,97"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/muchomon",
+   "name": "Muchomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A bird from the warm south that can't fly, just like Penmon. It is always cheerful, dances to samba and is very proud of its bright colours. Moves: Tropical Beak. More: https://digimon.net/reference_en/detail.php?directory_name=muchomon",
+   "stats": {
+    "power": 6,
+    "guard": 4,
+    "speed": 6
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/deep-savers",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-muchomon.png#0,0,68,60",
+     "sprites/digimon-muchomon.png#0,0,68,60",
+     "sprites/digimon-muchomon.png#68,0,68,60",
+     "sprites/digimon-muchomon.png#68,0,68,60",
+     "sprites/digimon-muchomon.png#136,0,68,60",
+     "sprites/digimon-muchomon.png#136,0,68,60",
+     "sprites/digimon-muchomon.png#204,0,68,60",
+     "sprites/digimon-muchomon.png#204,0,68,60",
+     "sprites/digimon-muchomon.png#272,0,68,60",
+     "sprites/digimon-muchomon.png#272,0,68,60",
+     "sprites/digimon-muchomon.png#204,0,68,60",
+     "sprites/digimon-muchomon.png#204,0,68,60",
+     "sprites/digimon-muchomon.png#136,0,68,60",
+     "sprites/digimon-muchomon.png#136,0,68,60",
+     "sprites/digimon-muchomon.png#68,0,68,60",
+     "sprites/digimon-muchomon.png#68,0,68,60"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/mummymon",
+   "name": "Mummymon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A mummy known as the Necromancer, because it can call up what is left of deleted Digimon. It says little and shows nothing, and when it is cornered it fires its beloved gun Obelisk in all directions. Moves: Snake Bandage, Necrophobia. More: https://digimon.net/reference_en/detail.php?directory_name=mummymon",
+   "stats": {
+    "power": 23,
+    "guard": 17,
+    "speed": 16
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-mummymon.png#0,0,61,95",
+     "sprites/digimon-mummymon.png#0,0,61,95",
+     "sprites/digimon-mummymon.png#61,0,61,95",
+     "sprites/digimon-mummymon.png#61,0,61,95",
+     "sprites/digimon-mummymon.png#122,0,61,95",
+     "sprites/digimon-mummymon.png#122,0,61,95",
+     "sprites/digimon-mummymon.png#183,0,61,95",
+     "sprites/digimon-mummymon.png#183,0,61,95",
+     "sprites/digimon-mummymon.png#244,0,61,95",
+     "sprites/digimon-mummymon.png#244,0,61,95",
+     "sprites/digimon-mummymon.png#183,0,61,95",
+     "sprites/digimon-mummymon.png#183,0,61,95",
+     "sprites/digimon-mummymon.png#122,0,61,95",
+     "sprites/digimon-mummymon.png#122,0,61,95",
+     "sprites/digimon-mummymon.png#61,0,61,95",
+     "sprites/digimon-mummymon.png#61,0,61,95"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/musyamon",
+   "name": "Musyamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A video game hero that a virus turned into a savage warrior. Its armour is battered from endless battles. Its cursed sword drinks the life of those it cuts, and it wants to settle things with Leomon one day. Moves: Kirisute Gomen. More: https://digimon.net/reference_en/detail.php?directory_name=musyamon",
+   "stats": {
+    "power": 15,
+    "guard": 10,
+    "speed": 7
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/toho-braves"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-musyamon.png#0,0,74,78",
+     "sprites/digimon-musyamon.png#0,0,74,78",
+     "sprites/digimon-musyamon.png#74,0,74,78",
+     "sprites/digimon-musyamon.png#74,0,74,78",
+     "sprites/digimon-musyamon.png#148,0,74,78",
+     "sprites/digimon-musyamon.png#148,0,74,78",
+     "sprites/digimon-musyamon.png#222,0,74,78",
+     "sprites/digimon-musyamon.png#222,0,74,78",
+     "sprites/digimon-musyamon.png#296,0,74,78",
+     "sprites/digimon-musyamon.png#296,0,74,78",
+     "sprites/digimon-musyamon.png#222,0,74,78",
+     "sprites/digimon-musyamon.png#222,0,74,78",
+     "sprites/digimon-musyamon.png#148,0,74,78",
+     "sprites/digimon-musyamon.png#148,0,74,78",
+     "sprites/digimon-musyamon.png#74,0,74,78",
+     "sprites/digimon-musyamon.png#74,0,74,78"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/ogremon",
+   "name": "Ogremon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Digimon Hunter, who picks fights even with those far stronger than itself. It is clever but always angry. It won its bone club by beating a SkullGreymon. Moves: Pummel Whack. More: https://digimon.net/reference_en/detail.php?directory_name=orgemon",
+   "stats": {
+    "power": 15,
+    "guard": 9,
+    "speed": 8
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dark-area",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-ogremon.png#0,0,82,81",
+     "sprites/digimon-ogremon.png#0,0,82,81",
+     "sprites/digimon-ogremon.png#82,0,82,81",
+     "sprites/digimon-ogremon.png#82,0,82,81",
+     "sprites/digimon-ogremon.png#164,0,82,81",
+     "sprites/digimon-ogremon.png#164,0,82,81",
+     "sprites/digimon-ogremon.png#246,0,82,81",
+     "sprites/digimon-ogremon.png#246,0,82,81",
+     "sprites/digimon-ogremon.png#328,0,82,81",
+     "sprites/digimon-ogremon.png#328,0,82,81",
+     "sprites/digimon-ogremon.png#246,0,82,81",
+     "sprites/digimon-ogremon.png#246,0,82,81",
+     "sprites/digimon-ogremon.png#164,0,82,81",
+     "sprites/digimon-ogremon.png#164,0,82,81",
+     "sprites/digimon-ogremon.png#82,0,82,81",
+     "sprites/digimon-ogremon.png#82,0,82,81"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/pandamon",
+   "name": "Pandamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A stuffed panda that thinks of itself as a lone wolf. Its blank stare and rude manner hide that it envies the popular Monzaemon. It is quick to pay back anyone who bothers it. Moves: Animal Nail. More: https://digimon.net/reference_en/detail.php?directory_name=pandamon",
+   "stats": {
+    "power": 21,
+    "guard": 20,
+    "speed": 15
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-pandamon.png#0,0,82,91",
+     "sprites/digimon-pandamon.png#0,0,82,91",
+     "sprites/digimon-pandamon.png#82,0,82,91",
+     "sprites/digimon-pandamon.png#82,0,82,91",
+     "sprites/digimon-pandamon.png#164,0,82,91",
+     "sprites/digimon-pandamon.png#164,0,82,91",
+     "sprites/digimon-pandamon.png#246,0,82,91",
+     "sprites/digimon-pandamon.png#246,0,82,91",
+     "sprites/digimon-pandamon.png#328,0,82,91",
+     "sprites/digimon-pandamon.png#328,0,82,91",
+     "sprites/digimon-pandamon.png#246,0,82,91",
+     "sprites/digimon-pandamon.png#246,0,82,91",
+     "sprites/digimon-pandamon.png#164,0,82,91",
+     "sprites/digimon-pandamon.png#164,0,82,91",
+     "sprites/digimon-pandamon.png#82,0,82,91",
+     "sprites/digimon-pandamon.png#82,0,82,91"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/penmon",
+   "name": "Penmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A friendly penguin found in a computer at an Antarctic base. It waddles along behind people and can't fly, but it slides over ice on its belly at great speed and swims very well. Moves: Super Slap. More: https://digimon.net/reference_en/detail.php?directory_name=penmon",
+   "stats": {
+    "power": 5,
+    "guard": 5,
+    "speed": 6
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/deep-savers",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-penmon.png#0,0,69,61",
+     "sprites/digimon-penmon.png#0,0,69,61",
+     "sprites/digimon-penmon.png#69,0,69,61",
+     "sprites/digimon-penmon.png#69,0,69,61",
+     "sprites/digimon-penmon.png#138,0,69,61",
+     "sprites/digimon-penmon.png#138,0,69,61",
+     "sprites/digimon-penmon.png#207,0,69,61",
+     "sprites/digimon-penmon.png#207,0,69,61",
+     "sprites/digimon-penmon.png#276,0,69,61",
+     "sprites/digimon-penmon.png#276,0,69,61",
+     "sprites/digimon-penmon.png#207,0,69,61",
+     "sprites/digimon-penmon.png#207,0,69,61",
+     "sprites/digimon-penmon.png#138,0,69,61",
+     "sprites/digimon-penmon.png#138,0,69,61",
+     "sprites/digimon-penmon.png#69,0,69,61",
+     "sprites/digimon-penmon.png#69,0,69,61"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/pharaohmon",
+   "name": "Pharaohmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A golden mummy king who ruled much of the ancient Digital World and had its strange ruins built in a few days. Whoever falls to it goes to the land of the dead or serves it forever. Moves: Necromist. More: https://digimon.net/reference_en/detail.php?directory_name=pharaohmon",
+   "stats": {
+    "power": 30,
+    "guard": 29,
+    "speed": 21
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-pharaohmon.png#0,0,72,107",
+     "sprites/digimon-pharaohmon.png#0,0,72,107",
+     "sprites/digimon-pharaohmon.png#72,0,72,107",
+     "sprites/digimon-pharaohmon.png#72,0,72,107",
+     "sprites/digimon-pharaohmon.png#144,0,72,107",
+     "sprites/digimon-pharaohmon.png#144,0,72,107",
+     "sprites/digimon-pharaohmon.png#216,0,72,107",
+     "sprites/digimon-pharaohmon.png#216,0,72,107",
+     "sprites/digimon-pharaohmon.png#288,0,72,107",
+     "sprites/digimon-pharaohmon.png#288,0,72,107",
+     "sprites/digimon-pharaohmon.png#216,0,72,107",
+     "sprites/digimon-pharaohmon.png#216,0,72,107",
+     "sprites/digimon-pharaohmon.png#144,0,72,107",
+     "sprites/digimon-pharaohmon.png#144,0,72,107",
+     "sprites/digimon-pharaohmon.png#72,0,72,107",
+     "sprites/digimon-pharaohmon.png#72,0,72,107"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/platinumsukamon",
+   "name": "PlatinumSukamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Sukamon that took in the data of rare metals and now shines like platinum. It looks very grand, but it is hardly any stronger than a normal Sukamon. Moves: Rare Metal Poop. More: https://digimon.net/reference_en/detail.php?directory_name=platinasukamon",
+   "stats": {
+    "power": 9,
+    "guard": 10,
+    "speed": 8
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-platinumsukamon.png#0,0,87,80",
+     "sprites/digimon-platinumsukamon.png#0,0,87,80",
+     "sprites/digimon-platinumsukamon.png#87,0,87,80",
+     "sprites/digimon-platinumsukamon.png#87,0,87,80",
+     "sprites/digimon-platinumsukamon.png#174,0,87,80",
+     "sprites/digimon-platinumsukamon.png#174,0,87,80",
+     "sprites/digimon-platinumsukamon.png#261,0,87,80",
+     "sprites/digimon-platinumsukamon.png#261,0,87,80",
+     "sprites/digimon-platinumsukamon.png#348,0,87,80",
+     "sprites/digimon-platinumsukamon.png#348,0,87,80",
+     "sprites/digimon-platinumsukamon.png#261,0,87,80",
+     "sprites/digimon-platinumsukamon.png#261,0,87,80",
+     "sprites/digimon-platinumsukamon.png#174,0,87,80",
+     "sprites/digimon-platinumsukamon.png#174,0,87,80",
+     "sprites/digimon-platinumsukamon.png#87,0,87,80",
+     "sprites/digimon-platinumsukamon.png#87,0,87,80"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/reppamon",
+   "name": "Reppamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A weasel-like beast with a blade for a tail. The tail has a will of its own: it stops attacks from behind, but sometimes the two fight each other. It is hard to beat in a forest. Moves: Rolling Tackle, Lion Claw, Razor Wind. More: https://digimon.net/reference_en/detail.php?directory_name=reppamon",
+   "stats": {
+    "power": 11,
+    "guard": 7,
+    "speed": 14
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-reppamon.png#0,0,70,86",
+     "sprites/digimon-reppamon.png#0,0,70,86",
+     "sprites/digimon-reppamon.png#70,0,70,86",
+     "sprites/digimon-reppamon.png#70,0,70,86",
+     "sprites/digimon-reppamon.png#140,0,70,86",
+     "sprites/digimon-reppamon.png#140,0,70,86",
+     "sprites/digimon-reppamon.png#210,0,70,86",
+     "sprites/digimon-reppamon.png#210,0,70,86",
+     "sprites/digimon-reppamon.png#280,0,70,86",
+     "sprites/digimon-reppamon.png#280,0,70,86",
+     "sprites/digimon-reppamon.png#210,0,70,86",
+     "sprites/digimon-reppamon.png#210,0,70,86",
+     "sprites/digimon-reppamon.png#140,0,70,86",
+     "sprites/digimon-reppamon.png#140,0,70,86",
+     "sprites/digimon-reppamon.png#70,0,70,86",
+     "sprites/digimon-reppamon.png#70,0,70,86"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/sangloupmon",
+   "name": "Sangloupmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A noble wolf that drinks blood and has been around since the Digital World began. It can break itself up into data and travel across the net, so it is almost impossible to catch. Moves: Sticker Blade, Black Mind. More: https://digimon.net/reference_en/detail.php?directory_name=sangloupmon",
+   "stats": {
+    "power": 13,
+    "guard": 8,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/dark-area",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-sangloupmon.png#0,0,70,80",
+     "sprites/digimon-sangloupmon.png#0,0,70,80",
+     "sprites/digimon-sangloupmon.png#70,0,70,80",
+     "sprites/digimon-sangloupmon.png#70,0,70,80",
+     "sprites/digimon-sangloupmon.png#140,0,70,80",
+     "sprites/digimon-sangloupmon.png#140,0,70,80",
+     "sprites/digimon-sangloupmon.png#210,0,70,80",
+     "sprites/digimon-sangloupmon.png#210,0,70,80",
+     "sprites/digimon-sangloupmon.png#280,0,70,80",
+     "sprites/digimon-sangloupmon.png#280,0,70,80",
+     "sprites/digimon-sangloupmon.png#210,0,70,80",
+     "sprites/digimon-sangloupmon.png#210,0,70,80",
+     "sprites/digimon-sangloupmon.png#140,0,70,80",
+     "sprites/digimon-sangloupmon.png#140,0,70,80",
+     "sprites/digimon-sangloupmon.png#70,0,70,80",
+     "sprites/digimon-sangloupmon.png#70,0,70,80"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/seasarmon",
+   "name": "Seasarmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A guardian beast like the shisa statues that keep evil away. It looks fierce but is gentle, and protects its friends whatever it costs. It likes to lie in the sun, which gives it its strength. Moves: Ancient Firewall, Tiida Iya. More: https://digimon.net/reference_en/detail.php?directory_name=siesamon",
+   "stats": {
+    "power": 10,
+    "guard": 13,
+    "speed": 9
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/toho-braves"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-seasarmon.png#0,0,77,76",
+     "sprites/digimon-seasarmon.png#0,0,77,76",
+     "sprites/digimon-seasarmon.png#77,0,77,76",
+     "sprites/digimon-seasarmon.png#77,0,77,76",
+     "sprites/digimon-seasarmon.png#154,0,77,76",
+     "sprites/digimon-seasarmon.png#154,0,77,76",
+     "sprites/digimon-seasarmon.png#231,0,77,76",
+     "sprites/digimon-seasarmon.png#231,0,77,76",
+     "sprites/digimon-seasarmon.png#308,0,77,76",
+     "sprites/digimon-seasarmon.png#308,0,77,76",
+     "sprites/digimon-seasarmon.png#231,0,77,76",
+     "sprites/digimon-seasarmon.png#231,0,77,76",
+     "sprites/digimon-seasarmon.png#154,0,77,76",
+     "sprites/digimon-seasarmon.png#154,0,77,76",
+     "sprites/digimon-seasarmon.png#77,0,77,76",
+     "sprites/digimon-seasarmon.png#77,0,77,76"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/shamamon",
+   "name": "Shamamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The Goblimon that hears the will of the gods and tells its clan. It dances a strange dance until the message comes, and the clan plans by it. Moves: Shama Hammer. More: https://digimon.net/reference_en/detail.php?directory_name=shamamon",
+   "stats": {
+    "power": 6,
+    "guard": 6,
+    "speed": 4
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-shamamon.png#0,0,56,63",
+     "sprites/digimon-shamamon.png#0,0,56,63",
+     "sprites/digimon-shamamon.png#56,0,56,63",
+     "sprites/digimon-shamamon.png#56,0,56,63",
+     "sprites/digimon-shamamon.png#112,0,56,63",
+     "sprites/digimon-shamamon.png#112,0,56,63",
+     "sprites/digimon-shamamon.png#168,0,56,63",
+     "sprites/digimon-shamamon.png#168,0,56,63",
+     "sprites/digimon-shamamon.png#224,0,56,63",
+     "sprites/digimon-shamamon.png#224,0,56,63",
+     "sprites/digimon-shamamon.png#168,0,56,63",
+     "sprites/digimon-shamamon.png#168,0,56,63",
+     "sprites/digimon-shamamon.png#112,0,56,63",
+     "sprites/digimon-shamamon.png#112,0,56,63",
+     "sprites/digimon-shamamon.png#56,0,56,63",
+     "sprites/digimon-shamamon.png#56,0,56,63"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/sinduramon",
+   "name": "Sinduramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The rooster of the Twelve Deva, who serves Baihumon. It loves quarrels and gossip, and pulls its head and wings into its round armour when attacked. Nothing gets through that shell. Moves: Púyaváha. More: https://digimon.net/reference_en/detail.php?directory_name=sinduramon",
+   "stats": {
+    "power": 17,
+    "guard": 28,
+    "speed": 11
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-sinduramon.png#0,0,102,94",
+     "sprites/digimon-sinduramon.png#0,0,102,94",
+     "sprites/digimon-sinduramon.png#102,0,102,94",
+     "sprites/digimon-sinduramon.png#102,0,102,94",
+     "sprites/digimon-sinduramon.png#204,0,102,94",
+     "sprites/digimon-sinduramon.png#204,0,102,94",
+     "sprites/digimon-sinduramon.png#306,0,102,94",
+     "sprites/digimon-sinduramon.png#306,0,102,94",
+     "sprites/digimon-sinduramon.png#408,0,102,94",
+     "sprites/digimon-sinduramon.png#408,0,102,94",
+     "sprites/digimon-sinduramon.png#306,0,102,94",
+     "sprites/digimon-sinduramon.png#306,0,102,94",
+     "sprites/digimon-sinduramon.png#204,0,102,94",
+     "sprites/digimon-sinduramon.png#204,0,102,94",
+     "sprites/digimon-sinduramon.png#102,0,102,94",
+     "sprites/digimon-sinduramon.png#102,0,102,94"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/snowgoblimon",
+   "name": "SnowGoblimon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A Goblimon that grew up in the snow, with a warm hat and vest. The soles of its feet are so thick that it can walk over snow without trouble. Moves: Snow Goblin Volt. More: https://digimon.net/reference_en/detail.php?directory_name=snowgoburimon",
+   "stats": {
+    "power": 6,
+    "guard": 6,
+    "speed": 4
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-snowgoblimon.png#0,0,56,63",
+     "sprites/digimon-snowgoblimon.png#0,0,56,63",
+     "sprites/digimon-snowgoblimon.png#56,0,56,63",
+     "sprites/digimon-snowgoblimon.png#56,0,56,63",
+     "sprites/digimon-snowgoblimon.png#112,0,56,63",
+     "sprites/digimon-snowgoblimon.png#112,0,56,63",
+     "sprites/digimon-snowgoblimon.png#168,0,56,63",
+     "sprites/digimon-snowgoblimon.png#168,0,56,63",
+     "sprites/digimon-snowgoblimon.png#224,0,56,63",
+     "sprites/digimon-snowgoblimon.png#224,0,56,63",
+     "sprites/digimon-snowgoblimon.png#168,0,56,63",
+     "sprites/digimon-snowgoblimon.png#168,0,56,63",
+     "sprites/digimon-snowgoblimon.png#112,0,56,63",
+     "sprites/digimon-snowgoblimon.png#112,0,56,63",
+     "sprites/digimon-snowgoblimon.png#56,0,56,63",
+     "sprites/digimon-snowgoblimon.png#56,0,56,63"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/sorcermon",
+   "name": "Sorcermon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A friend of Wizardmon from the magic world of Witchelny. It uses the magic of light and ice, and can heal wounds with a prayer. Moves: Crystal Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=sorcerimon",
+   "stats": {
+    "power": 10,
+    "guard": 9,
+    "speed": 13
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-sorcermon.png#0,0,75,79",
+     "sprites/digimon-sorcermon.png#0,0,75,79",
+     "sprites/digimon-sorcermon.png#75,0,75,79",
+     "sprites/digimon-sorcermon.png#75,0,75,79",
+     "sprites/digimon-sorcermon.png#150,0,75,79",
+     "sprites/digimon-sorcermon.png#150,0,75,79",
+     "sprites/digimon-sorcermon.png#225,0,75,79",
+     "sprites/digimon-sorcermon.png#225,0,75,79",
+     "sprites/digimon-sorcermon.png#300,0,75,79",
+     "sprites/digimon-sorcermon.png#300,0,75,79",
+     "sprites/digimon-sorcermon.png#225,0,75,79",
+     "sprites/digimon-sorcermon.png#225,0,75,79",
+     "sprites/digimon-sorcermon.png#150,0,75,79",
+     "sprites/digimon-sorcermon.png#150,0,75,79",
+     "sprites/digimon-sorcermon.png#75,0,75,79",
+     "sprites/digimon-sorcermon.png#75,0,75,79"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/susanomon",
+   "name": "Susanomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The god of destruction and rebirth from the legends of the east. When the network breaks down it appears, wipes the old system away and builds a new one. Moves: Ama no Habakiri, Yakusa no Ikazuchi. More: https://digimon.net/reference_en/detail.php?directory_name=susanoomon",
+   "stats": {
+    "power": 37,
+    "guard": 29,
+    "speed": 22
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/deep-savers",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/toho-braves",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "legend",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-susanomon.png#0,0,79,136",
+     "sprites/digimon-susanomon.png#0,0,79,136",
+     "sprites/digimon-susanomon.png#79,0,79,136",
+     "sprites/digimon-susanomon.png#79,0,79,136",
+     "sprites/digimon-susanomon.png#158,0,79,136",
+     "sprites/digimon-susanomon.png#158,0,79,136",
+     "sprites/digimon-susanomon.png#237,0,79,136",
+     "sprites/digimon-susanomon.png#237,0,79,136",
+     "sprites/digimon-susanomon.png#316,0,79,136",
+     "sprites/digimon-susanomon.png#316,0,79,136",
+     "sprites/digimon-susanomon.png#237,0,79,136",
+     "sprites/digimon-susanomon.png#237,0,79,136",
+     "sprites/digimon-susanomon.png#158,0,79,136",
+     "sprites/digimon-susanomon.png#158,0,79,136",
+     "sprites/digimon-susanomon.png#79,0,79,136",
+     "sprites/digimon-susanomon.png#79,0,79,136"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/tapirmon",
+   "name": "Tapirmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A dream eater that may come from a computer that reads brain waves. It lives on dream data and can turn nightmares and viruses into something harmless. Moves: Nightmare Syndrome. More: https://digimon.net/reference_en/detail.php?directory_name=bakumon",
+   "stats": {
+    "power": 5,
+    "guard": 5,
+    "speed": 6
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/virus-busters"
+   ],
+   "usual": "youngster",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-tapirmon.png#0,0,49,73",
+     "sprites/digimon-tapirmon.png#0,0,49,73",
+     "sprites/digimon-tapirmon.png#49,0,49,73",
+     "sprites/digimon-tapirmon.png#49,0,49,73",
+     "sprites/digimon-tapirmon.png#98,0,49,73",
+     "sprites/digimon-tapirmon.png#98,0,49,73",
+     "sprites/digimon-tapirmon.png#147,0,49,73",
+     "sprites/digimon-tapirmon.png#147,0,49,73",
+     "sprites/digimon-tapirmon.png#196,0,49,73",
+     "sprites/digimon-tapirmon.png#196,0,49,73",
+     "sprites/digimon-tapirmon.png#245,0,49,73",
+     "sprites/digimon-tapirmon.png#245,0,49,73",
+     "sprites/digimon-tapirmon.png#294,0,49,73",
+     "sprites/digimon-tapirmon.png#294,0,49,73",
+     "sprites/digimon-tapirmon.png#343,0,49,73",
+     "sprites/digimon-tapirmon.png#343,0,49,73"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/tekkamon",
+   "name": "Tekkamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Built by an evil hacker to destroy programs, as the rival of the Net Keeper Giromon. It wears a metal mask and cuts data apart with its sharp sword. Moves: Electronic Blast Sword, Skull Stand. More: https://digimon.net/reference_en/detail.php?directory_name=tekkamon",
+   "stats": {
+    "power": 23,
+    "guard": 18,
+    "speed": 15
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/metal-empire"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-tekkamon.png#0,0,82,79",
+     "sprites/digimon-tekkamon.png#0,0,82,79",
+     "sprites/digimon-tekkamon.png#82,0,82,79",
+     "sprites/digimon-tekkamon.png#82,0,82,79",
+     "sprites/digimon-tekkamon.png#164,0,82,79",
+     "sprites/digimon-tekkamon.png#164,0,82,79",
+     "sprites/digimon-tekkamon.png#246,0,82,79",
+     "sprites/digimon-tekkamon.png#246,0,82,79",
+     "sprites/digimon-tekkamon.png#328,0,82,79",
+     "sprites/digimon-tekkamon.png#328,0,82,79",
+     "sprites/digimon-tekkamon.png#410,0,82,79",
+     "sprites/digimon-tekkamon.png#410,0,82,79",
+     "sprites/digimon-tekkamon.png#492,0,82,79",
+     "sprites/digimon-tekkamon.png#492,0,82,79",
+     "sprites/digimon-tekkamon.png#574,0,82,79",
+     "sprites/digimon-tekkamon.png#574,0,82,79"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/toucanmon",
+   "name": "Toucanmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A bird armoured with the Digi-Egg of Kindness. It has lived on the ground so long that it can't fly. It is shy and tries to hide in its shell, but its big beak always gets in the way. Moves: Pliers Cutter. More: https://digimon.net/reference_en/detail.php?directory_name=tocanmon",
+   "stats": {
+    "power": 18,
+    "guard": 23,
+    "speed": 15
+   },
+   "traits": [
+    "v-tama/traits/attribute/free",
+    "v-tama/traits/field/deep-savers",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-toucanmon.png#0,0,79,67",
+     "sprites/digimon-toucanmon.png#0,0,79,67",
+     "sprites/digimon-toucanmon.png#79,0,79,67",
+     "sprites/digimon-toucanmon.png#79,0,79,67",
+     "sprites/digimon-toucanmon.png#158,0,79,67",
+     "sprites/digimon-toucanmon.png#158,0,79,67",
+     "sprites/digimon-toucanmon.png#237,0,79,67",
+     "sprites/digimon-toucanmon.png#237,0,79,67",
+     "sprites/digimon-toucanmon.png#316,0,79,67",
+     "sprites/digimon-toucanmon.png#316,0,79,67",
+     "sprites/digimon-toucanmon.png#237,0,79,67",
+     "sprites/digimon-toucanmon.png#237,0,79,67",
+     "sprites/digimon-toucanmon.png#158,0,79,67",
+     "sprites/digimon-toucanmon.png#158,0,79,67",
+     "sprites/digimon-toucanmon.png#79,0,79,67",
+     "sprites/digimon-toucanmon.png#79,0,79,67"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/vajramon",
+   "name": "Vajramon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "The ox of the Twelve Deva, who serves Ebonwumon. It looks for the truth by training body and mind, loves justice and can't stand cowards. It swings its two swords with ease. Moves: Rodha. More: https://digimon.net/reference_en/detail.php?directory_name=vajramon",
+   "stats": {
+    "power": 24,
+    "guard": 20,
+    "speed": 12
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/nature-spirits"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-vajramon.png#0,0,75,103",
+     "sprites/digimon-vajramon.png#0,0,75,103",
+     "sprites/digimon-vajramon.png#75,0,75,103",
+     "sprites/digimon-vajramon.png#75,0,75,103",
+     "sprites/digimon-vajramon.png#150,0,75,103",
+     "sprites/digimon-vajramon.png#150,0,75,103",
+     "sprites/digimon-vajramon.png#225,0,75,103",
+     "sprites/digimon-vajramon.png#225,0,75,103",
+     "sprites/digimon-vajramon.png#300,0,75,103",
+     "sprites/digimon-vajramon.png#300,0,75,103",
+     "sprites/digimon-vajramon.png#225,0,75,103",
+     "sprites/digimon-vajramon.png#225,0,75,103",
+     "sprites/digimon-vajramon.png#150,0,75,103",
+     "sprites/digimon-vajramon.png#150,0,75,103",
+     "sprites/digimon-vajramon.png#75,0,75,103",
+     "sprites/digimon-vajramon.png#75,0,75,103"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/whamon",
+   "name": "Whamon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "One of the biggest Digimon of all, from the depths of the Net Ocean. It is so huge that a normal computer can't hold all its data. Moves: Tidal Wave. More: https://digimon.net/reference_en/detail.php?directory_name=whamon",
+   "stats": {
+    "power": 20,
+    "guard": 27,
+    "speed": 9
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/deep-savers"
+   ],
+   "usual": "elder",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-whamon.png#0,0,91,118",
+     "sprites/digimon-whamon.png#0,0,91,118",
+     "sprites/digimon-whamon.png#91,0,91,118",
+     "sprites/digimon-whamon.png#91,0,91,118",
+     "sprites/digimon-whamon.png#182,0,91,118",
+     "sprites/digimon-whamon.png#182,0,91,118",
+     "sprites/digimon-whamon.png#273,0,91,118",
+     "sprites/digimon-whamon.png#273,0,91,118",
+     "sprites/digimon-whamon.png#364,0,91,118",
+     "sprites/digimon-whamon.png#364,0,91,118",
+     "sprites/digimon-whamon.png#455,0,91,118",
+     "sprites/digimon-whamon.png#455,0,91,118",
+     "sprites/digimon-whamon.png#546,0,91,118",
+     "sprites/digimon-whamon.png#546,0,91,118",
+     "sprites/digimon-whamon.png#637,0,91,118",
+     "sprites/digimon-whamon.png#637,0,91,118"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/wizardmon",
+   "name": "Wizardmon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A wizard from another world, Witchelny, who came to train and become a great one. It has mastered the magic of fire and earth. It likes mischief, but it is shy and always hides its face. Moves: Thunder Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=wizarmon",
+   "stats": {
+    "power": 11,
+    "guard": 8,
+    "speed": 13
+   },
+   "traits": [
+    "v-tama/traits/attribute/data",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/nightmare-soldiers"
+   ],
+   "usual": "adult",
+   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-wizardmon.png#0,0,82,78",
+     "sprites/digimon-wizardmon.png#0,0,82,78",
+     "sprites/digimon-wizardmon.png#82,0,82,78",
+     "sprites/digimon-wizardmon.png#82,0,82,78",
+     "sprites/digimon-wizardmon.png#164,0,82,78",
+     "sprites/digimon-wizardmon.png#164,0,82,78",
+     "sprites/digimon-wizardmon.png#246,0,82,78",
+     "sprites/digimon-wizardmon.png#246,0,82,78",
+     "sprites/digimon-wizardmon.png#328,0,82,78",
+     "sprites/digimon-wizardmon.png#328,0,82,78",
+     "sprites/digimon-wizardmon.png#246,0,82,78",
+     "sprites/digimon-wizardmon.png#246,0,82,78",
+     "sprites/digimon-wizardmon.png#164,0,82,78",
+     "sprites/digimon-wizardmon.png#164,0,82,78",
+     "sprites/digimon-wizardmon.png#82,0,82,78",
+     "sprites/digimon-wizardmon.png#82,0,82,78"
     ]
    }
   }
