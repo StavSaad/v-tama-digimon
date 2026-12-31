@@ -165,9 +165,15 @@
    "m": "v-tama/digimon/jagamon",
    "level": "elder",
    "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/digitamamon",
+   "level": "elder",
+   "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/hydramon",
+     "to": "v-tama/digimon/plutomon",
      "when": {
       "winsMin": 8,
       "mistakesMax": 3,
@@ -177,13 +183,7 @@
    ]
   },
   {
-   "m": "v-tama/digimon/digitamamon",
-   "level": "elder",
-   "hours": null,
-   "next": []
-  },
-  {
-   "m": "v-tama/digimon/hydramon",
+   "m": "v-tama/digimon/plutomon",
    "level": "legend",
    "hours": null,
    "next": []
