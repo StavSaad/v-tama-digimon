@@ -33847,7 +33847,7 @@
    "id": "v-tama/digimon/bastemon",
    "name": "Bastemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "The goddess of cats, showy and sly. The flash of her eyes and jewels puts almost anyone under her spell. She looks slender, but her claws cut through boulders. Moves: Helter Skelter, Vampire Dance. More: https://digimon.net/reference_en/detail.php?directory_name=bastemon",
    "stats": {
     "power": 18,
@@ -33859,22 +33859,108 @@
     "v-tama/traits/field/nightmare-soldiers"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-bastemon.png#0,0,80,98",
-     "sprites/digimon-bastemon.png#80,0,80,98",
-     "sprites/digimon-bastemon.png#160,0,80,98",
-     "sprites/digimon-bastemon.png#240,0,80,98",
-     "sprites/digimon-bastemon.png#320,0,80,98",
-     "sprites/digimon-bastemon.png#240,0,80,98",
-     "sprites/digimon-bastemon.png#160,0,80,98",
-     "sprites/digimon-bastemon.png#80,0,80,98"
+     "sprites/digimon-bastemon.png#0,0,262,109",
+     "sprites/digimon-bastemon.png#262,0,262,109",
+     "sprites/digimon-bastemon.png#524,0,262,109",
+     "sprites/digimon-bastemon.png#786,0,262,109",
+     "sprites/digimon-bastemon.png#0,109,262,109",
+     "sprites/digimon-bastemon.png#262,109,262,109",
+     "sprites/digimon-bastemon.png#524,109,262,109",
+     "sprites/digimon-bastemon.png#786,109,262,109",
+     "sprites/digimon-bastemon.png#0,218,262,109",
+     "sprites/digimon-bastemon.png#262,218,262,109",
+     "sprites/digimon-bastemon.png#524,218,262,109",
+     "sprites/digimon-bastemon.png#786,218,262,109",
+     "sprites/digimon-bastemon.png#0,327,262,109",
+     "sprites/digimon-bastemon.png#262,327,262,109",
+     "sprites/digimon-bastemon.png#524,327,262,109",
+     "sprites/digimon-bastemon.png#786,327,262,109"
+    ],
+    "walk": [
+     "sprites/digimon-bastemon.png#0,436,262,109",
+     "sprites/digimon-bastemon.png#262,436,262,109",
+     "sprites/digimon-bastemon.png#524,436,262,109",
+     "sprites/digimon-bastemon.png#786,436,262,109",
+     "sprites/digimon-bastemon.png#0,545,262,109",
+     "sprites/digimon-bastemon.png#262,545,262,109",
+     "sprites/digimon-bastemon.png#524,545,262,109",
+     "sprites/digimon-bastemon.png#786,545,262,109"
+    ],
+    "attack": [
+     "sprites/digimon-bastemon.png#0,654,262,109",
+     "sprites/digimon-bastemon.png#262,654,262,109",
+     "sprites/digimon-bastemon.png#524,654,262,109",
+     "sprites/digimon-bastemon.png#786,654,262,109",
+     "sprites/digimon-bastemon.png#0,763,262,109",
+     "sprites/digimon-bastemon.png#262,763,262,109",
+     "sprites/digimon-bastemon.png#524,763,262,109",
+     "sprites/digimon-bastemon.png#786,763,262,109",
+     "sprites/digimon-bastemon.png#0,872,262,109",
+     "sprites/digimon-bastemon.png#262,872,262,109",
+     "sprites/digimon-bastemon.png#524,872,262,109",
+     "sprites/digimon-bastemon.png#786,872,262,109",
+     "sprites/digimon-bastemon.png#0,981,262,109",
+     "sprites/digimon-bastemon.png#262,981,262,109",
+     "sprites/digimon-bastemon.png#524,981,262,109",
+     "sprites/digimon-bastemon.png#786,981,262,109",
+     "sprites/digimon-bastemon.png#0,1090,262,109",
+     "sprites/digimon-bastemon.png#262,1090,262,109"
+    ],
+    "defeat": [
+     "sprites/digimon-bastemon.png#0,1199,262,109",
+     "sprites/digimon-bastemon.png#262,1199,262,109",
+     "sprites/digimon-bastemon.png#524,1199,262,109",
+     "sprites/digimon-bastemon.png#786,1199,262,109",
+     "sprites/digimon-bastemon.png#0,1308,262,109",
+     "sprites/digimon-bastemon.png#262,1308,262,109",
+     "sprites/digimon-bastemon.png#524,1308,262,109",
+     "sprites/digimon-bastemon.png#786,1308,262,109",
+     "sprites/digimon-bastemon.png#0,1417,262,109",
+     "sprites/digimon-bastemon.png#0,1417,262,109",
+     "sprites/digimon-bastemon.png#0,1417,262,109",
+     "sprites/digimon-bastemon.png#0,1417,262,109",
+     "sprites/digimon-bastemon.png#0,1417,262,109",
+     "sprites/digimon-bastemon.png#0,1417,262,109",
+     "sprites/digimon-bastemon.png#262,1417,262,109",
+     "sprites/digimon-bastemon.png#524,1417,262,109",
+     "sprites/digimon-bastemon.png#786,1417,262,109",
+     "sprites/digimon-bastemon.png#0,1526,262,109"
     ]
    }
   },
