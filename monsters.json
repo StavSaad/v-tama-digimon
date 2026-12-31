@@ -29702,7 +29702,7 @@
    "id": "v-tama/digimon/imperialdramon-pm",
    "name": "Imperialdramon: Paladin Mode",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "Imperialdramon's final and strongest form, a holy knight who received Omnimon's power. Ancient legend says it saved the Digital World from ruin, and its sword resets the data of whatever it cuts. Moves: Omni Blade. More: https://digimon.net/reference_en/detail.php?directory_name=imperialdramonpaladinmode",
    "stats": {
     "power": 40,
@@ -29720,22 +29720,116 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "me/level/2i3izf",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-imperialdramon-pm.png#0,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#92,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#184,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#276,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#368,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#276,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#184,0,92,117",
-     "sprites/digimon-imperialdramon-pm.png#92,0,92,117"
+     "sprites/digimon-imperialdramon-pm.png#0,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1668,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#0,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,187,278,187"
+    ],
+    "walk": [
+     "sprites/digimon-imperialdramon-pm.png#1390,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1668,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,187,278,187",
+     "sprites/digimon-imperialdramon-pm.png#0,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1668,374,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,374,278,187"
+    ],
+    "attack": [
+     "sprites/digimon-imperialdramon-pm.png#0,0,278,187",
+     "sprites/digimon-imperialdramon-pm.png#0,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1668,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,561,278,187",
+     "sprites/digimon-imperialdramon-pm.png#0,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,187,278,187"
+    ],
+    "defeat": [
+     "sprites/digimon-imperialdramon-pm.png#1668,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,748,278,187",
+     "sprites/digimon-imperialdramon-pm.png#0,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1668,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,935,278,187",
+     "sprites/digimon-imperialdramon-pm.png#0,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#278,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#556,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#834,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1112,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1390,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1668,1122,278,187",
+     "sprites/digimon-imperialdramon-pm.png#1946,1122,278,187"
     ]
    }
   },
