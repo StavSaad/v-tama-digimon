@@ -37631,7 +37631,7 @@
    "id": "v-tama/digimon/ravemon",
    "name": "Ravemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A ninja that served the gods as the Silver Crow until they were angry with it and one wing turned black. It hides behind the dark wing and cuts with the white one. Moves: Spiral Raven Claw, Blast Wing. More: https://digimon.net/reference_en/detail.php?directory_name=ravmon",
    "stats": {
     "power": 28,
@@ -37644,22 +37644,110 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-ravemon.png#0,0,102,97",
-     "sprites/digimon-ravemon.png#102,0,102,97",
-     "sprites/digimon-ravemon.png#204,0,102,97",
-     "sprites/digimon-ravemon.png#306,0,102,97",
-     "sprites/digimon-ravemon.png#408,0,102,97",
-     "sprites/digimon-ravemon.png#510,0,102,97",
-     "sprites/digimon-ravemon.png#612,0,102,97",
-     "sprites/digimon-ravemon.png#714,0,102,97"
+     "sprites/digimon-ravemon.png#0,0,96,89",
+     "sprites/digimon-ravemon.png#0,0,96,89",
+     "sprites/digimon-ravemon.png#96,0,96,89",
+     "sprites/digimon-ravemon.png#96,0,96,89",
+     "sprites/digimon-ravemon.png#192,0,96,89",
+     "sprites/digimon-ravemon.png#192,0,96,89",
+     "sprites/digimon-ravemon.png#288,0,96,89",
+     "sprites/digimon-ravemon.png#288,0,96,89",
+     "sprites/digimon-ravemon.png#384,0,96,89",
+     "sprites/digimon-ravemon.png#384,0,96,89",
+     "sprites/digimon-ravemon.png#480,0,96,89",
+     "sprites/digimon-ravemon.png#480,0,96,89",
+     "sprites/digimon-ravemon.png#576,0,96,89",
+     "sprites/digimon-ravemon.png#576,0,96,89",
+     "sprites/digimon-ravemon.png#672,0,96,89",
+     "sprites/digimon-ravemon.png#672,0,96,89"
+    ],
+    "walk": [
+     "sprites/digimon-ravemon.png#0,89,106,92",
+     "sprites/digimon-ravemon.png#106,89,106,92",
+     "sprites/digimon-ravemon.png#212,89,106,92",
+     "sprites/digimon-ravemon.png#318,89,106,92",
+     "sprites/digimon-ravemon.png#424,89,106,92",
+     "sprites/digimon-ravemon.png#530,89,106,92",
+     "sprites/digimon-ravemon.png#636,89,106,92",
+     "sprites/digimon-ravemon.png#530,89,106,92",
+     "sprites/digimon-ravemon.png#742,89,106,92",
+     "sprites/digimon-ravemon.png#318,89,106,92",
+     "sprites/digimon-ravemon.png#848,89,106,92",
+     "sprites/digimon-ravemon.png#106,89,106,92"
+    ],
+    "attack": [
+     "sprites/digimon-ravemon.png#0,181,382,121",
+     "sprites/digimon-ravemon.png#382,181,382,121",
+     "sprites/digimon-ravemon.png#764,181,382,121",
+     "sprites/digimon-ravemon.png#0,302,382,121",
+     "sprites/digimon-ravemon.png#382,302,382,121",
+     "sprites/digimon-ravemon.png#764,302,382,121",
+     "sprites/digimon-ravemon.png#0,423,382,121",
+     "sprites/digimon-ravemon.png#382,423,382,121",
+     "sprites/digimon-ravemon.png#764,423,382,121",
+     "sprites/digimon-ravemon.png#0,544,382,121",
+     "sprites/digimon-ravemon.png#382,544,382,121",
+     "sprites/digimon-ravemon.png#764,544,382,121",
+     "sprites/digimon-ravemon.png#0,665,382,121",
+     "sprites/digimon-ravemon.png#382,665,382,121",
+     "sprites/digimon-ravemon.png#764,665,382,121",
+     "sprites/digimon-ravemon.png#0,181,382,121"
+    ],
+    "defeat": [
+     "sprites/digimon-ravemon.png#0,786,382,121",
+     "sprites/digimon-ravemon.png#382,786,382,121",
+     "sprites/digimon-ravemon.png#764,786,382,121",
+     "sprites/digimon-ravemon.png#0,907,382,121",
+     "sprites/digimon-ravemon.png#382,907,382,121",
+     "sprites/digimon-ravemon.png#764,907,382,121",
+     "sprites/digimon-ravemon.png#0,1028,382,121",
+     "sprites/digimon-ravemon.png#382,1028,382,121",
+     "sprites/digimon-ravemon.png#764,1028,382,121",
+     "sprites/digimon-ravemon.png#764,1028,382,121",
+     "sprites/digimon-ravemon.png#764,1028,382,121",
+     "sprites/digimon-ravemon.png#764,1028,382,121",
+     "sprites/digimon-ravemon.png#764,1028,382,121",
+     "sprites/digimon-ravemon.png#764,1028,382,121",
+     "sprites/digimon-ravemon.png#0,1149,382,121",
+     "sprites/digimon-ravemon.png#382,1149,382,121",
+     "sprites/digimon-ravemon.png#764,1149,382,121",
+     "sprites/digimon-ravemon.png#0,1270,382,121"
     ]
    }
   },
