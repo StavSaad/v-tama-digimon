@@ -32,6 +32,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/sukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/kabuterimon",
      "when": {}
     }
@@ -147,6 +153,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/platinumsukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/kuwagamon",
      "when": {}
     }
@@ -158,6 +170,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/sukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/kabuterimon",
      "when": {}
     }
@@ -168,6 +186,12 @@
    "level": "youngster",
    "hours": null,
    "next": [
+    {
+     "to": "v-tama/digimon/sukamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
     {
      "to": "v-tama/digimon/sandyanmamon",
      "when": {}
@@ -182,6 +206,44 @@
     {
      "to": "v-tama/digimon/okuwamon",
      "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sukamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/etemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/etemon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/platinumsukamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/etemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
     }
    ]
   }

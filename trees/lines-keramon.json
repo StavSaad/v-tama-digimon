@@ -39,6 +39,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/chrysalimon",
      "when": {}
     }
@@ -102,6 +108,35 @@
   {
    "m": "v-tama/digimon/dracmon",
    "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/raremon",
+     "when": {
+      "mistakesMin": 4
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/raremon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/monzaemon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 15
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/monzaemon",
+   "level": "elder",
    "hours": null,
    "next": []
   }
