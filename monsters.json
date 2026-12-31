@@ -38526,33 +38526,6 @@
    }
   },
   {
-   "id": "v-tama/digimon/ulforceveedramon-fm",
-   "name": "UlforceVeedramon: Future Mode",
-   "creator": "v-tama",
-   "version": 1,
-   "look": "A miracle born from joy and the wish to protect loved ones. Its Ulforce rewrites its own data faster than any attack can erase it. Moves: Shining V Force, Ulforce V Saber, Tensegrity Shield. More: https://wikimon.net/Ulforce_V-dramon_Future_Mode",
-   "stats": {
-    "power": 38,
-    "guard": 34,
-    "speed": 44
-   },
-   "traits": [
-    "v-tama/traits/attribute/vaccine",
-    "v-tama/traits/field/dragons-roar",
-    "v-tama/traits/field/nature-spirits",
-    "v-tama/traits/field/virus-busters",
-    "v-tama/traits/field/wind-guardians"
-   ],
-   "usual": "me/level/2i3izf",
-   "secret": true,
-   "sprites": {
-    "idle": [
-     "sprites/digimon-ulforceveedramon-fm/idle_1.png"
-    ]
-   },
-   "drawn": 3495920748
-  },
-  {
    "id": "v-tama/digimon/craniamon",
    "name": "Craniamon",
    "creator": "v-tama",
