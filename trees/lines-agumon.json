@@ -149,6 +149,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/metaltyrannomon",
+     "when": {
+      "trainingsMin": 10
+     }
+    },
+    {
      "to": "v-tama/digimon/mastertyrannomon",
      "when": {}
     }
@@ -221,7 +227,12 @@
    "m": "v-tama/digimon/darktyrannomon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/metaltyrannomon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/snowagumon",
@@ -300,6 +311,12 @@
   {
    "m": "v-tama/digimon/omnimon-zwart",
    "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/metaltyrannomon",
+   "level": "elder",
    "hours": null,
    "next": []
   }
