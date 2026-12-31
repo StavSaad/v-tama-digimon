@@ -69,6 +69,17 @@
    "m": "v-tama/digimon/diatrymon",
    "level": "adult",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/crowmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/crowmon",
+   "level": "elder",
+   "hours": null,
    "next": []
   },
   {
