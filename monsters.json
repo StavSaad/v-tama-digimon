@@ -35097,8 +35097,8 @@
    "id": "v-tama/digimon/falcomon",
    "name": "Falcomon",
    "creator": "v-tama",
-   "version": 4,
-   "look": "A bird from high mountain peaks. Its wings are still too small for flying, only for gliding, but its strong legs race over the rocks. Don't come near it carelessly. Moves: Scratch Smash, Falco Rush. More: https://digimon.net/reference_en/detail.php?directory_name=falcomon",
+   "version": 5,
+   "look": "The Falcomon of the 2006 series. Its wings have grown strong enough to fly freely, but it still likes to arrive from above on a big kite, like a ninja. Moves: Scratch Smash, Shuririnken, Uchitake Otoshi. More: https://digimon.net/reference_en/detail.php?directory_name=falcomon-2006",
    "stats": {
     "power": 5,
     "guard": 4,
@@ -35209,6 +35209,125 @@
      "sprites/digimon-falcomon.png#486,427,162,76",
      "sprites/digimon-falcomon.png#648,427,162,76",
      "sprites/digimon-falcomon.png#810,427,162,76"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/digimon/falcomon-original",
+   "name": "Falcomon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A bird from high mountain peaks. Its wings are still too small for flying, only for gliding, but its strong legs race over the rocks. Don't come near it carelessly. Moves: Scratch Smash, Falco Rush. More: https://digimon.net/reference_en/detail.php?directory_name=falcomon",
+   "stats": {
+    "power": 5,
+    "guard": 4,
+    "speed": 7
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/wind-guardians"
+   ],
+   "usual": "youngster",
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-falcomon-original.png#0,0,52,64",
+     "sprites/digimon-falcomon-original.png#0,0,52,64",
+     "sprites/digimon-falcomon-original.png#0,0,52,64",
+     "sprites/digimon-falcomon-original.png#0,0,52,64",
+     "sprites/digimon-falcomon-original.png#0,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#104,0,52,64",
+     "sprites/digimon-falcomon-original.png#52,0,52,64",
+     "sprites/digimon-falcomon-original.png#156,0,52,64",
+     "sprites/digimon-falcomon-original.png#156,0,52,64",
+     "sprites/digimon-falcomon-original.png#0,0,52,64"
+    ],
+    "walk": [
+     "sprites/digimon-falcomon-original.png#0,64,58,67",
+     "sprites/digimon-falcomon-original.png#58,64,58,67",
+     "sprites/digimon-falcomon-original.png#116,64,58,67",
+     "sprites/digimon-falcomon-original.png#174,64,58,67",
+     "sprites/digimon-falcomon-original.png#232,64,58,67",
+     "sprites/digimon-falcomon-original.png#290,64,58,67",
+     "sprites/digimon-falcomon-original.png#348,64,58,67",
+     "sprites/digimon-falcomon-original.png#406,64,58,67"
+    ],
+    "attack": [
+     "sprites/digimon-falcomon-original.png#0,131,162,76",
+     "sprites/digimon-falcomon-original.png#162,131,162,76",
+     "sprites/digimon-falcomon-original.png#324,131,162,76",
+     "sprites/digimon-falcomon-original.png#486,131,162,76",
+     "sprites/digimon-falcomon-original.png#648,131,162,76",
+     "sprites/digimon-falcomon-original.png#810,131,162,76",
+     "sprites/digimon-falcomon-original.png#972,131,162,76",
+     "sprites/digimon-falcomon-original.png#0,207,162,76",
+     "sprites/digimon-falcomon-original.png#162,207,162,76",
+     "sprites/digimon-falcomon-original.png#324,207,162,76",
+     "sprites/digimon-falcomon-original.png#486,207,162,76",
+     "sprites/digimon-falcomon-original.png#648,207,162,76",
+     "sprites/digimon-falcomon-original.png#810,207,162,76",
+     "sprites/digimon-falcomon-original.png#972,207,162,76",
+     "sprites/digimon-falcomon-original.png#0,283,162,76",
+     "sprites/digimon-falcomon-original.png#0,131,162,76"
+    ],
+    "defeat": [
+     "sprites/digimon-falcomon-original.png#0,359,162,76",
+     "sprites/digimon-falcomon-original.png#162,359,162,76",
+     "sprites/digimon-falcomon-original.png#324,359,162,76",
+     "sprites/digimon-falcomon-original.png#486,359,162,76",
+     "sprites/digimon-falcomon-original.png#648,359,162,76",
+     "sprites/digimon-falcomon-original.png#810,359,162,76",
+     "sprites/digimon-falcomon-original.png#972,359,162,76",
+     "sprites/digimon-falcomon-original.png#0,435,162,76",
+     "sprites/digimon-falcomon-original.png#810,359,162,76",
+     "sprites/digimon-falcomon-original.png#162,435,162,76",
+     "sprites/digimon-falcomon-original.png#162,435,162,76",
+     "sprites/digimon-falcomon-original.png#162,435,162,76",
+     "sprites/digimon-falcomon-original.png#162,435,162,76",
+     "sprites/digimon-falcomon-original.png#162,435,162,76",
+     "sprites/digimon-falcomon-original.png#324,435,162,76",
+     "sprites/digimon-falcomon-original.png#486,435,162,76",
+     "sprites/digimon-falcomon-original.png#648,435,162,76",
+     "sprites/digimon-falcomon-original.png#810,435,162,76"
     ]
    }
   },
