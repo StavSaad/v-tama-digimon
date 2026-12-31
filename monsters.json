@@ -34355,7 +34355,7 @@
    "id": "v-tama/digimon/firamon",
    "name": "Firamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "The Soaring Lion, a helpful leader who guards old ruins in the Digital World. It wraps itself in flames and dives on enemies from the sky. Moves: Flame Dive, Fira Claw, Fira Bomb. More: https://digimon.net/reference_en/detail.php?directory_name=firamon",
    "stats": {
     "power": 11,
@@ -34370,22 +34370,106 @@
     "v-tama/traits/field/celestial-walker"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-firamon.png#0,0,78,73",
-     "sprites/digimon-firamon.png#78,0,78,73",
-     "sprites/digimon-firamon.png#156,0,78,73",
-     "sprites/digimon-firamon.png#234,0,78,73",
-     "sprites/digimon-firamon.png#312,0,78,73",
-     "sprites/digimon-firamon.png#390,0,78,73",
-     "sprites/digimon-firamon.png#468,0,78,73",
-     "sprites/digimon-firamon.png#546,0,78,73"
+     "sprites/digimon-firamon.png#0,0,190,85",
+     "sprites/digimon-firamon.png#0,0,190,85",
+     "sprites/digimon-firamon.png#190,0,190,85",
+     "sprites/digimon-firamon.png#190,0,190,85",
+     "sprites/digimon-firamon.png#380,0,190,85",
+     "sprites/digimon-firamon.png#380,0,190,85",
+     "sprites/digimon-firamon.png#570,0,190,85",
+     "sprites/digimon-firamon.png#570,0,190,85",
+     "sprites/digimon-firamon.png#760,0,190,85",
+     "sprites/digimon-firamon.png#760,0,190,85",
+     "sprites/digimon-firamon.png#0,85,190,85",
+     "sprites/digimon-firamon.png#0,85,190,85",
+     "sprites/digimon-firamon.png#190,85,190,85",
+     "sprites/digimon-firamon.png#190,85,190,85",
+     "sprites/digimon-firamon.png#380,85,190,85",
+     "sprites/digimon-firamon.png#380,85,190,85"
+    ],
+    "walk": [
+     "sprites/digimon-firamon.png#0,170,190,85",
+     "sprites/digimon-firamon.png#190,170,190,85",
+     "sprites/digimon-firamon.png#380,170,190,85",
+     "sprites/digimon-firamon.png#570,170,190,85",
+     "sprites/digimon-firamon.png#760,170,190,85",
+     "sprites/digimon-firamon.png#0,255,190,85",
+     "sprites/digimon-firamon.png#190,255,190,85",
+     "sprites/digimon-firamon.png#380,255,190,85"
+    ],
+    "attack": [
+     "sprites/digimon-firamon.png#0,340,190,85",
+     "sprites/digimon-firamon.png#190,340,190,85",
+     "sprites/digimon-firamon.png#380,340,190,85",
+     "sprites/digimon-firamon.png#570,340,190,85",
+     "sprites/digimon-firamon.png#760,340,190,85",
+     "sprites/digimon-firamon.png#0,425,190,85",
+     "sprites/digimon-firamon.png#190,425,190,85",
+     "sprites/digimon-firamon.png#380,425,190,85",
+     "sprites/digimon-firamon.png#570,425,190,85",
+     "sprites/digimon-firamon.png#760,425,190,85",
+     "sprites/digimon-firamon.png#0,510,190,85",
+     "sprites/digimon-firamon.png#190,510,190,85",
+     "sprites/digimon-firamon.png#380,510,190,85",
+     "sprites/digimon-firamon.png#570,510,190,85",
+     "sprites/digimon-firamon.png#760,510,190,85",
+     "sprites/digimon-firamon.png#0,340,190,85"
+    ],
+    "defeat": [
+     "sprites/digimon-firamon.png#0,595,190,85",
+     "sprites/digimon-firamon.png#190,595,190,85",
+     "sprites/digimon-firamon.png#380,595,190,85",
+     "sprites/digimon-firamon.png#570,595,190,85",
+     "sprites/digimon-firamon.png#760,595,190,85",
+     "sprites/digimon-firamon.png#0,680,190,85",
+     "sprites/digimon-firamon.png#190,680,190,85",
+     "sprites/digimon-firamon.png#380,680,190,85",
+     "sprites/digimon-firamon.png#570,680,190,85",
+     "sprites/digimon-firamon.png#760,680,190,85",
+     "sprites/digimon-firamon.png#760,680,190,85",
+     "sprites/digimon-firamon.png#0,765,190,85",
+     "sprites/digimon-firamon.png#0,765,190,85",
+     "sprites/digimon-firamon.png#0,765,190,85",
+     "sprites/digimon-firamon.png#190,765,190,85",
+     "sprites/digimon-firamon.png#380,765,190,85",
+     "sprites/digimon-firamon.png#570,765,190,85",
+     "sprites/digimon-firamon.png#760,765,190,85"
     ]
    }
   },
@@ -35298,7 +35382,7 @@
    "id": "v-tama/digimon/lekismon",
    "name": "Lekismon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A moon rabbit with an astonishing jump that likes to tease its foes. It throws bubbles that put them to sleep and pulls arrows of ice from its back. Moves: Moon Night Bomb, Tear Arrow, Moon Night Kick. More: https://digimon.net/reference_en/detail.php?directory_name=lekismon",
    "stats": {
     "power": 9,
@@ -35313,22 +35397,106 @@
     "v-tama/traits/field/astral-sentinel"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-lekismon.png#0,0,55,78",
-     "sprites/digimon-lekismon.png#55,0,55,78",
-     "sprites/digimon-lekismon.png#110,0,55,78",
-     "sprites/digimon-lekismon.png#165,0,55,78",
-     "sprites/digimon-lekismon.png#220,0,55,78",
-     "sprites/digimon-lekismon.png#165,0,55,78",
-     "sprites/digimon-lekismon.png#110,0,55,78",
-     "sprites/digimon-lekismon.png#55,0,55,78"
+     "sprites/digimon-lekismon.png#0,0,197,99",
+     "sprites/digimon-lekismon.png#0,0,197,99",
+     "sprites/digimon-lekismon.png#197,0,197,99",
+     "sprites/digimon-lekismon.png#197,0,197,99",
+     "sprites/digimon-lekismon.png#394,0,197,99",
+     "sprites/digimon-lekismon.png#394,0,197,99",
+     "sprites/digimon-lekismon.png#591,0,197,99",
+     "sprites/digimon-lekismon.png#591,0,197,99",
+     "sprites/digimon-lekismon.png#788,0,197,99",
+     "sprites/digimon-lekismon.png#788,0,197,99",
+     "sprites/digimon-lekismon.png#0,99,197,99",
+     "sprites/digimon-lekismon.png#0,99,197,99",
+     "sprites/digimon-lekismon.png#197,99,197,99",
+     "sprites/digimon-lekismon.png#197,99,197,99",
+     "sprites/digimon-lekismon.png#394,99,197,99",
+     "sprites/digimon-lekismon.png#394,99,197,99"
+    ],
+    "walk": [
+     "sprites/digimon-lekismon.png#0,198,197,99",
+     "sprites/digimon-lekismon.png#197,198,197,99",
+     "sprites/digimon-lekismon.png#394,198,197,99",
+     "sprites/digimon-lekismon.png#591,198,197,99",
+     "sprites/digimon-lekismon.png#788,198,197,99",
+     "sprites/digimon-lekismon.png#0,297,197,99",
+     "sprites/digimon-lekismon.png#197,297,197,99",
+     "sprites/digimon-lekismon.png#394,297,197,99"
+    ],
+    "attack": [
+     "sprites/digimon-lekismon.png#0,396,197,99",
+     "sprites/digimon-lekismon.png#197,396,197,99",
+     "sprites/digimon-lekismon.png#394,396,197,99",
+     "sprites/digimon-lekismon.png#591,396,197,99",
+     "sprites/digimon-lekismon.png#788,396,197,99",
+     "sprites/digimon-lekismon.png#0,495,197,99",
+     "sprites/digimon-lekismon.png#197,495,197,99",
+     "sprites/digimon-lekismon.png#394,495,197,99",
+     "sprites/digimon-lekismon.png#591,495,197,99",
+     "sprites/digimon-lekismon.png#788,495,197,99",
+     "sprites/digimon-lekismon.png#0,594,197,99",
+     "sprites/digimon-lekismon.png#197,594,197,99",
+     "sprites/digimon-lekismon.png#394,594,197,99",
+     "sprites/digimon-lekismon.png#591,594,197,99",
+     "sprites/digimon-lekismon.png#788,594,197,99",
+     "sprites/digimon-lekismon.png#0,396,197,99"
+    ],
+    "defeat": [
+     "sprites/digimon-lekismon.png#0,693,197,99",
+     "sprites/digimon-lekismon.png#197,693,197,99",
+     "sprites/digimon-lekismon.png#394,693,197,99",
+     "sprites/digimon-lekismon.png#591,693,197,99",
+     "sprites/digimon-lekismon.png#788,693,197,99",
+     "sprites/digimon-lekismon.png#0,792,197,99",
+     "sprites/digimon-lekismon.png#197,792,197,99",
+     "sprites/digimon-lekismon.png#394,792,197,99",
+     "sprites/digimon-lekismon.png#591,792,197,99",
+     "sprites/digimon-lekismon.png#591,792,197,99",
+     "sprites/digimon-lekismon.png#591,792,197,99",
+     "sprites/digimon-lekismon.png#591,792,197,99",
+     "sprites/digimon-lekismon.png#591,792,197,99",
+     "sprites/digimon-lekismon.png#591,792,197,99",
+     "sprites/digimon-lekismon.png#788,792,197,99",
+     "sprites/digimon-lekismon.png#0,891,197,99",
+     "sprites/digimon-lekismon.png#197,891,197,99",
+     "sprites/digimon-lekismon.png#394,891,197,99"
     ]
    }
   },
