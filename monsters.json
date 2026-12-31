@@ -36076,7 +36076,7 @@
    "id": "v-tama/digimon/metaltyrannomon",
    "name": "MetalTyrannomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A Tyrannomon rebuilt to defend the ground, as Megadramon was for the air. Attacks bounce off its body, and its jaws crush the toughest armour. Moves: Giga Destroyer II, Nuclear Laser. More: https://digimon.net/reference_en/detail.php?directory_name=metaltyranomon",
    "stats": {
     "power": 23,
@@ -36089,22 +36089,110 @@
     "v-tama/traits/field/metal-empire"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-metaltyrannomon.png#0,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#92,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#184,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#276,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#368,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#276,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#184,0,92,96",
-     "sprites/digimon-metaltyrannomon.png#92,0,92,96"
+     "sprites/digimon-metaltyrannomon.png#0,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#0,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#0,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#105,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#210,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#315,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#315,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#315,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#315,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#315,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#420,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#420,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#525,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#0,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#0,0,105,106",
+     "sprites/digimon-metaltyrannomon.png#0,0,105,106"
+    ],
+    "walk": [
+     "sprites/digimon-metaltyrannomon.png#0,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#105,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#210,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#315,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#420,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#525,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#630,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#735,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#840,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#945,106,105,106",
+     "sprites/digimon-metaltyrannomon.png#0,212,105,106",
+     "sprites/digimon-metaltyrannomon.png#105,212,105,106"
+    ],
+    "attack": [
+     "sprites/digimon-metaltyrannomon.png#0,318,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,318,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,318,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,424,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,424,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,424,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,530,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,530,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,530,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,636,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,636,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,636,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,742,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,742,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,742,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,318,295,106"
+    ],
+    "defeat": [
+     "sprites/digimon-metaltyrannomon.png#0,848,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,848,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,848,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,954,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,954,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,954,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,1060,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,1060,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,1060,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,1166,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,1060,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,1060,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,1060,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,1166,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,1166,295,106",
+     "sprites/digimon-metaltyrannomon.png#0,1272,295,106",
+     "sprites/digimon-metaltyrannomon.png#295,1272,295,106",
+     "sprites/digimon-metaltyrannomon.png#590,1272,295,106"
     ]
    }
   },
