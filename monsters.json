@@ -38958,7 +38958,7 @@
    "id": "v-tama/digimon/crowmon",
    "name": "Crowmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A black bird with three legs that looks evil but guides a chosen few to El Dorado. They must pass its three trials first, and those who fail go to the Dark Area. Moves: Savage Emperor, Haguro. More: https://digimon.net/reference_en/detail.php?directory_name=yatagaramon_axcel",
    "stats": {
     "power": 18,
@@ -38971,22 +38971,110 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-crowmon.png#0,0,72,92",
-     "sprites/digimon-crowmon.png#72,0,72,92",
-     "sprites/digimon-crowmon.png#144,0,72,92",
-     "sprites/digimon-crowmon.png#216,0,72,92",
-     "sprites/digimon-crowmon.png#288,0,72,92",
-     "sprites/digimon-crowmon.png#216,0,72,92",
-     "sprites/digimon-crowmon.png#144,0,72,92",
-     "sprites/digimon-crowmon.png#72,0,72,92"
+     "sprites/digimon-crowmon.png#0,0,110,95",
+     "sprites/digimon-crowmon.png#0,0,110,95",
+     "sprites/digimon-crowmon.png#110,0,110,95",
+     "sprites/digimon-crowmon.png#110,0,110,95",
+     "sprites/digimon-crowmon.png#220,0,110,95",
+     "sprites/digimon-crowmon.png#220,0,110,95",
+     "sprites/digimon-crowmon.png#330,0,110,95",
+     "sprites/digimon-crowmon.png#330,0,110,95",
+     "sprites/digimon-crowmon.png#440,0,110,95",
+     "sprites/digimon-crowmon.png#440,0,110,95",
+     "sprites/digimon-crowmon.png#550,0,110,95",
+     "sprites/digimon-crowmon.png#660,0,110,95",
+     "sprites/digimon-crowmon.png#770,0,110,95",
+     "sprites/digimon-crowmon.png#770,0,110,95",
+     "sprites/digimon-crowmon.png#880,0,110,95",
+     "sprites/digimon-crowmon.png#880,0,110,95"
+    ],
+    "walk": [
+     "sprites/digimon-crowmon.png#0,95,126,97",
+     "sprites/digimon-crowmon.png#126,95,126,97",
+     "sprites/digimon-crowmon.png#252,95,126,97",
+     "sprites/digimon-crowmon.png#378,95,126,97",
+     "sprites/digimon-crowmon.png#504,95,126,97",
+     "sprites/digimon-crowmon.png#630,95,126,97",
+     "sprites/digimon-crowmon.png#756,95,126,97",
+     "sprites/digimon-crowmon.png#882,95,126,97",
+     "sprites/digimon-crowmon.png#1008,95,126,97",
+     "sprites/digimon-crowmon.png#0,192,126,97",
+     "sprites/digimon-crowmon.png#126,192,126,97",
+     "sprites/digimon-crowmon.png#252,192,126,97"
+    ],
+    "attack": [
+     "sprites/digimon-crowmon.png#0,289,378,112",
+     "sprites/digimon-crowmon.png#378,289,378,112",
+     "sprites/digimon-crowmon.png#756,289,378,112",
+     "sprites/digimon-crowmon.png#0,401,378,112",
+     "sprites/digimon-crowmon.png#378,401,378,112",
+     "sprites/digimon-crowmon.png#756,401,378,112",
+     "sprites/digimon-crowmon.png#0,513,378,112",
+     "sprites/digimon-crowmon.png#378,513,378,112",
+     "sprites/digimon-crowmon.png#756,513,378,112",
+     "sprites/digimon-crowmon.png#0,625,378,112",
+     "sprites/digimon-crowmon.png#378,625,378,112",
+     "sprites/digimon-crowmon.png#756,625,378,112",
+     "sprites/digimon-crowmon.png#0,737,378,112",
+     "sprites/digimon-crowmon.png#378,737,378,112",
+     "sprites/digimon-crowmon.png#756,737,378,112",
+     "sprites/digimon-crowmon.png#0,289,378,112"
+    ],
+    "defeat": [
+     "sprites/digimon-crowmon.png#0,849,378,112",
+     "sprites/digimon-crowmon.png#378,849,378,112",
+     "sprites/digimon-crowmon.png#756,849,378,112",
+     "sprites/digimon-crowmon.png#0,961,378,112",
+     "sprites/digimon-crowmon.png#378,961,378,112",
+     "sprites/digimon-crowmon.png#756,961,378,112",
+     "sprites/digimon-crowmon.png#0,1073,378,112",
+     "sprites/digimon-crowmon.png#378,1073,378,112",
+     "sprites/digimon-crowmon.png#756,1073,378,112",
+     "sprites/digimon-crowmon.png#0,1185,378,112",
+     "sprites/digimon-crowmon.png#0,1185,378,112",
+     "sprites/digimon-crowmon.png#0,1185,378,112",
+     "sprites/digimon-crowmon.png#0,1185,378,112",
+     "sprites/digimon-crowmon.png#0,1185,378,112",
+     "sprites/digimon-crowmon.png#378,1185,378,112",
+     "sprites/digimon-crowmon.png#756,1185,378,112",
+     "sprites/digimon-crowmon.png#0,1297,378,112",
+     "sprites/digimon-crowmon.png#378,1297,378,112"
     ]
    }
   },
