@@ -32,6 +32,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/muchomon",
+     "when": {
+      "winsMin": 3
+     }
+    },
+    {
      "to": "v-tama/digimon/biyomon",
      "when": {}
     }
@@ -103,6 +109,23 @@
    "level": "adult",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/muchomon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/saberdramon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/akatorimon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {

@@ -1,0 +1,264 @@
+{
+ "id": "v-tama/lines/snow",
+ "name": "Snow Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/egg/frosty",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/yukimibotamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/yukimibotamon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/tsunomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tsunomon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/snowgoblimon",
+     "when": {
+      "mistakesMin": 2
+     }
+    },
+    {
+     "to": "v-tama/digimon/penmon",
+     "when": {
+      "winsMin": 3
+     }
+    },
+    {
+     "to": "v-tama/digimon/snowagumon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/snowagumon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/sorcermon",
+     "when": {
+      "trainingsMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/frigimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/penmon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/frigimon",
+     "when": {
+      "trainingsMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/mojyamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/snowgoblimon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/hyogamon",
+     "when": {
+      "mistakesMin": 4
+     }
+    },
+    {
+     "to": "v-tama/digimon/icemon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sorcermon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/mammothmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/frigimon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/polarbearmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/mojyamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/mammothmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/icemon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/mammothmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/hyogamon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/mammothmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/polarbearmon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/skadimon",
+     "when": {
+      "winsMin": 8,
+      "mistakesMax": 3,
+      "bondMin": 95
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/mammothmon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/skadimon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/egg-6.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/hatchling-6.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/toddler-6.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/youngster-6.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/adult-6.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/elder-6.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/legend-6.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-6.png"
+    }
+   }
+  ]
+ }
+}

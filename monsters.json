@@ -44038,6 +44038,44 @@
      "sprites/digimon-dorimon.png#343,0,49,54"
     ]
    }
+  },
+  {
+   "id": "v-tama/egg/frosty",
+   "name": "Frosty Egg",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "",
+   "stats": {
+    "power": 0,
+    "guard": 0,
+    "speed": 0
+   },
+   "traits": [],
+   "usual": "egg",
+   "sprites": {
+    "idle": [
+     "sprites/egg-frosty/idle_1.png"
+    ]
+   }
+  },
+  {
+   "id": "v-tama/egg/earthen",
+   "name": "Earthen Egg",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "",
+   "stats": {
+    "power": 0,
+    "guard": 0,
+    "speed": 0
+   },
+   "traits": [],
+   "usual": "egg",
+   "sprites": {
+    "idle": [
+     "sprites/egg-earthen/idle_1.png"
+    ]
+   }
   }
  ],
  "traits": [

@@ -128,6 +128,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/wizardmon",
+     "when": {
+      "winsMin": 5
+     }
+    },
+    {
      "to": "v-tama/digimon/meramon",
      "when": {}
     }
@@ -204,6 +210,24 @@
    "level": "adult",
    "hours": null,
    "next": []
+  },
+  {
+   "m": "v-tama/digimon/wizardmon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/myotismon",
+     "when": {
+      "trainingsMin": 10,
+      "time": "night"
+     }
+    },
+    {
+     "to": "v-tama/digimon/phantomon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {
