@@ -33032,7 +33032,7 @@
    "id": "v-tama/digimon/aeroveedramon",
    "name": "AeroVeedramon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A Veedramon that won so many battles it grew wings. Few Veedramon exist at all, so this form is close to a legend. In the air it is almost unbeatable. Moves: V-Wing Blade, Dragon Impulse. More: https://digimon.net/reference_en/detail.php?directory_name=earov-dramon",
    "stats": {
     "power": 24,
@@ -33051,26 +33051,43 @@
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-aeroveedramon.png#0,0,102,88",
-     "sprites/digimon-aeroveedramon.png#102,0,102,88",
-     "sprites/digimon-aeroveedramon.png#204,0,102,88",
-     "sprites/digimon-aeroveedramon.png#306,0,102,88",
-     "sprites/digimon-aeroveedramon.png#408,0,102,88",
-     "sprites/digimon-aeroveedramon.png#510,0,102,88",
-     "sprites/digimon-aeroveedramon.png#612,0,102,88",
-     "sprites/digimon-aeroveedramon.png#714,0,102,88",
-     "sprites/digimon-aeroveedramon.png#0,88,102,88",
-     "sprites/digimon-aeroveedramon.png#102,88,102,88",
-     "sprites/digimon-aeroveedramon.png#204,88,102,88",
-     "sprites/digimon-aeroveedramon.png#306,88,102,88",
-     "sprites/digimon-aeroveedramon.png#408,88,102,88",
-     "sprites/digimon-aeroveedramon.png#510,88,102,88",
-     "sprites/digimon-aeroveedramon.png#612,88,102,88",
-     "sprites/digimon-aeroveedramon.png#714,88,102,88"
+     "sprites/digimon-aeroveedramon.png#0,0,108,95",
+     "sprites/digimon-aeroveedramon.png#108,0,108,95",
+     "sprites/digimon-aeroveedramon.png#216,0,108,95",
+     "sprites/digimon-aeroveedramon.png#324,0,108,95",
+     "sprites/digimon-aeroveedramon.png#432,0,108,95",
+     "sprites/digimon-aeroveedramon.png#540,0,108,95",
+     "sprites/digimon-aeroveedramon.png#648,0,108,95",
+     "sprites/digimon-aeroveedramon.png#756,0,108,95",
+     "sprites/digimon-aeroveedramon.png#864,0,108,95",
+     "sprites/digimon-aeroveedramon.png#972,0,108,95",
+     "sprites/digimon-aeroveedramon.png#0,95,108,95",
+     "sprites/digimon-aeroveedramon.png#108,95,108,95",
+     "sprites/digimon-aeroveedramon.png#216,95,108,95",
+     "sprites/digimon-aeroveedramon.png#324,95,108,95",
+     "sprites/digimon-aeroveedramon.png#432,95,108,95",
+     "sprites/digimon-aeroveedramon.png#540,95,108,95"
+    ],
+    "walk": [
+     "sprites/digimon-aeroveedramon.png#0,190,108,95",
+     "sprites/digimon-aeroveedramon.png#108,190,108,95",
+     "sprites/digimon-aeroveedramon.png#216,190,108,95",
+     "sprites/digimon-aeroveedramon.png#324,190,108,95",
+     "sprites/digimon-aeroveedramon.png#432,190,108,95",
+     "sprites/digimon-aeroveedramon.png#540,190,108,95",
+     "sprites/digimon-aeroveedramon.png#648,190,108,95",
+     "sprites/digimon-aeroveedramon.png#756,190,108,95",
+     "sprites/digimon-aeroveedramon.png#864,190,108,95",
+     "sprites/digimon-aeroveedramon.png#972,190,108,95",
+     "sprites/digimon-aeroveedramon.png#0,285,108,95",
+     "sprites/digimon-aeroveedramon.png#108,285,108,95"
     ]
    }
   },
