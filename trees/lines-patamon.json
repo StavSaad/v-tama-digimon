@@ -182,12 +182,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/icedevimon",
-     "when": {
-      "place": "pines"
-     }
-    },
-    {
      "to": "v-tama/digimon/devimon",
      "when": {}
     }
@@ -211,16 +205,16 @@
      }
     },
     {
+     "to": "v-tama/digimon/devimon",
+     "when": {
+      "mistakesMin": 2
+     }
+    },
+    {
      "to": "v-tama/digimon/piddomon",
      "when": {}
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/icedevimon",
-   "level": "adult",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/digimon/piddomon",
