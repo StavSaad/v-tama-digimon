@@ -136,6 +136,15 @@
       "bondMin": 95,
       "winsMin": 10
      }
+    },
+    {
+     "to": "v-tama/digimon/rafflesimon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/lotosmon"
+      }
+     }
     }
    ]
   },
@@ -333,7 +342,17 @@
    "m": "v-tama/digimon/lotosmon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/rafflesimon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/rosemon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/floramon",
@@ -377,6 +396,12 @@
      }
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/rafflesimon",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
