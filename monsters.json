@@ -2123,7 +2123,7 @@
    "id": "v-tama/digimon/geogreymon",
    "name": "GeoGreymon",
    "creator": "v-tama",
-   "version": 15,
+   "version": 16,
    "look": "A close cousin of Greymon whose whole body has grown into a weapon, with a larger, sharper helmet. It mixes huge blasts of fire with a crushing horn charge. Moves: Mega Flame, Mega Burst, Horn Impulse. More: https://digimon.net/reference_en/detail.php?directory_name=geogreymon",
    "stats": {
     "power": 17,
@@ -2138,10 +2138,28 @@
    ],
    "usual": "adult",
    "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   },
    "sprites": {
     "walk": [
-     "sprites/digimon-geogreymon.png#0,166,111,83",
-     "sprites/digimon-geogreymon.png#0,166,111,83",
+     "sprites/digimon-geogreymon.png#555,0,111,83",
+     "sprites/digimon-geogreymon.png#555,0,111,83",
+     "sprites/digimon-geogreymon.png#666,0,111,83",
+     "sprites/digimon-geogreymon.png#777,0,111,83",
+     "sprites/digimon-geogreymon.png#0,83,111,83",
+     "sprites/digimon-geogreymon.png#111,83,111,83",
+     "sprites/digimon-geogreymon.png#222,83,111,83",
+     "sprites/digimon-geogreymon.png#333,83,111,83",
+     "sprites/digimon-geogreymon.png#444,83,111,83",
+     "sprites/digimon-geogreymon.png#555,83,111,83",
+     "sprites/digimon-geogreymon.png#666,83,111,83",
+     "sprites/digimon-geogreymon.png#777,83,111,83",
+     "sprites/digimon-geogreymon.png#0,166,111,83"
+    ],
+    "attack": [
      "sprites/digimon-geogreymon.png#111,166,111,83",
      "sprites/digimon-geogreymon.png#222,166,111,83",
      "sprites/digimon-geogreymon.png#333,166,111,83",
@@ -2152,10 +2170,14 @@
      "sprites/digimon-geogreymon.png#0,249,111,83",
      "sprites/digimon-geogreymon.png#111,249,111,83",
      "sprites/digimon-geogreymon.png#222,249,111,83",
-     "sprites/digimon-geogreymon.png#333,249,111,83"
+     "sprites/digimon-geogreymon.png#333,249,111,83",
+     "sprites/digimon-geogreymon.png#444,249,111,83",
+     "sprites/digimon-geogreymon.png#555,249,111,83",
+     "sprites/digimon-geogreymon.png#666,249,111,83",
+     "sprites/digimon-geogreymon.png#777,249,111,83",
+     "sprites/digimon-geogreymon.png#0,332,111,83"
     ],
-    "attack": [
-     "sprites/digimon-geogreymon.png#0,332,111,83",
+    "defeat": [
      "sprites/digimon-geogreymon.png#111,332,111,83",
      "sprites/digimon-geogreymon.png#222,332,111,83",
      "sprites/digimon-geogreymon.png#333,332,111,83",
@@ -2166,46 +2188,32 @@
      "sprites/digimon-geogreymon.png#0,415,111,83",
      "sprites/digimon-geogreymon.png#111,415,111,83",
      "sprites/digimon-geogreymon.png#222,415,111,83",
+     "sprites/digimon-geogreymon.png#222,415,111,83",
      "sprites/digimon-geogreymon.png#333,415,111,83",
      "sprites/digimon-geogreymon.png#444,415,111,83",
      "sprites/digimon-geogreymon.png#555,415,111,83",
      "sprites/digimon-geogreymon.png#666,415,111,83",
-     "sprites/digimon-geogreymon.png#777,415,111,83"
-    ],
-    "defeat": [
+     "sprites/digimon-geogreymon.png#777,415,111,83",
      "sprites/digimon-geogreymon.png#0,498,111,83",
-     "sprites/digimon-geogreymon.png#111,498,111,83",
-     "sprites/digimon-geogreymon.png#222,498,111,83",
-     "sprites/digimon-geogreymon.png#333,498,111,83",
-     "sprites/digimon-geogreymon.png#444,498,111,83",
-     "sprites/digimon-geogreymon.png#555,498,111,83",
-     "sprites/digimon-geogreymon.png#666,498,111,83",
-     "sprites/digimon-geogreymon.png#777,498,111,83",
-     "sprites/digimon-geogreymon.png#0,581,111,83",
-     "sprites/digimon-geogreymon.png#111,581,111,83",
-     "sprites/digimon-geogreymon.png#111,581,111,83",
-     "sprites/digimon-geogreymon.png#222,581,111,83",
-     "sprites/digimon-geogreymon.png#333,581,111,83",
-     "sprites/digimon-geogreymon.png#444,581,111,83",
-     "sprites/digimon-geogreymon.png#555,581,111,83",
-     "sprites/digimon-geogreymon.png#666,581,111,83",
-     "sprites/digimon-geogreymon.png#777,581,111,83",
-     "sprites/digimon-geogreymon.png#0,664,111,83"
+     "sprites/digimon-geogreymon.png#111,498,111,83"
     ],
     "idle": [
      "sprites/digimon-geogreymon.png#0,0,111,83",
      "sprites/digimon-geogreymon.png#0,0,111,83",
      "sprites/digimon-geogreymon.png#111,0,111,83",
+     "sprites/digimon-geogreymon.png#111,0,111,83",
+     "sprites/digimon-geogreymon.png#222,0,111,83",
      "sprites/digimon-geogreymon.png#222,0,111,83",
      "sprites/digimon-geogreymon.png#333,0,111,83",
+     "sprites/digimon-geogreymon.png#333,0,111,83",
      "sprites/digimon-geogreymon.png#444,0,111,83",
-     "sprites/digimon-geogreymon.png#555,0,111,83",
-     "sprites/digimon-geogreymon.png#666,0,111,83",
-     "sprites/digimon-geogreymon.png#777,0,111,83",
-     "sprites/digimon-geogreymon.png#0,83,111,83",
-     "sprites/digimon-geogreymon.png#111,83,111,83",
-     "sprites/digimon-geogreymon.png#222,83,111,83",
-     "sprites/digimon-geogreymon.png#222,83,111,83"
+     "sprites/digimon-geogreymon.png#444,0,111,83",
+     "sprites/digimon-geogreymon.png#333,0,111,83",
+     "sprites/digimon-geogreymon.png#333,0,111,83",
+     "sprites/digimon-geogreymon.png#222,0,111,83",
+     "sprites/digimon-geogreymon.png#222,0,111,83",
+     "sprites/digimon-geogreymon.png#111,0,111,83",
+     "sprites/digimon-geogreymon.png#111,0,111,83"
     ]
    }
   },
@@ -37780,7 +37788,7 @@
    "id": "v-tama/digimon/strikedramon",
    "name": "Strikedramon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A dragon commando that hopes to join the Virus Busters. It is kind at heart, but the sight of a Virus Digimon sends it into a rage that only ends when nothing is left. Its red hair then burns with pale fire. Moves: Fang Strike. More: https://digimon.net/reference_en/detail.php?directory_name=strikedramon",
    "stats": {
     "power": 13,
@@ -37840,38 +37848,22 @@
      "sprites/digimon-strikedramon.png#204,0,68,89",
      "sprites/digimon-strikedramon.png#272,0,68,89",
      "sprites/digimon-strikedramon.png#272,0,68,89",
-     "sprites/digimon-strikedramon.png#340,0,68,89",
-     "sprites/digimon-strikedramon.png#340,0,68,89",
-     "sprites/digimon-strikedramon.png#408,0,68,89",
-     "sprites/digimon-strikedramon.png#408,0,68,89",
-     "sprites/digimon-strikedramon.png#476,0,68,89",
-     "sprites/digimon-strikedramon.png#476,0,68,89",
-     "sprites/digimon-strikedramon.png#0,0,68,89",
-     "sprites/digimon-strikedramon.png#0,0,68,89",
-     "sprites/digimon-strikedramon.png#68,0,68,89",
-     "sprites/digimon-strikedramon.png#68,0,68,89",
-     "sprites/digimon-strikedramon.png#136,0,68,89",
-     "sprites/digimon-strikedramon.png#136,0,68,89",
      "sprites/digimon-strikedramon.png#204,0,68,89",
      "sprites/digimon-strikedramon.png#204,0,68,89",
-     "sprites/digimon-strikedramon.png#272,0,68,89",
-     "sprites/digimon-strikedramon.png#272,0,68,89",
-     "sprites/digimon-strikedramon.png#340,0,68,89",
-     "sprites/digimon-strikedramon.png#340,0,68,89",
-     "sprites/digimon-strikedramon.png#408,0,68,89",
-     "sprites/digimon-strikedramon.png#408,0,68,89",
-     "sprites/digimon-strikedramon.png#476,0,68,89",
-     "sprites/digimon-strikedramon.png#476,0,68,89"
+     "sprites/digimon-strikedramon.png#136,0,68,89",
+     "sprites/digimon-strikedramon.png#136,0,68,89",
+     "sprites/digimon-strikedramon.png#68,0,68,89",
+     "sprites/digimon-strikedramon.png#68,0,68,89"
     ],
     "walk": [
+     "sprites/digimon-strikedramon.png#340,0,102,89",
+     "sprites/digimon-strikedramon.png#442,0,102,89",
+     "sprites/digimon-strikedramon.png#544,0,102,89",
+     "sprites/digimon-strikedramon.png#646,0,102,89",
+     "sprites/digimon-strikedramon.png#748,0,102,89",
      "sprites/digimon-strikedramon.png#0,89,102,89",
      "sprites/digimon-strikedramon.png#102,89,102,89",
-     "sprites/digimon-strikedramon.png#204,89,102,89",
-     "sprites/digimon-strikedramon.png#306,89,102,89",
-     "sprites/digimon-strikedramon.png#408,89,102,89",
-     "sprites/digimon-strikedramon.png#510,89,102,89",
-     "sprites/digimon-strikedramon.png#612,89,102,89",
-     "sprites/digimon-strikedramon.png#714,89,102,89"
+     "sprites/digimon-strikedramon.png#204,89,102,89"
     ],
     "attack": [
      "sprites/digimon-strikedramon.png#0,178,282,118",
