@@ -38824,56 +38824,6 @@
    "drawn": 3495920748
   },
   {
-   "id": "v-tama/digimon/omnimon-sw",
-   "name": "Omnimon Shuang Wu",
-   "creator": "v-tama",
-   "version": 1,
-   "look": "A special Omnimon that doubles up its weapons: it fights with two swords or with two cannons, and switches between them as the battle demands. Moves: Dual Cannon Divine Punishment, Double Annihilation Slash. More: https://wikimon.net/Omegamon_Shuang_Wu",
-   "stats": {
-    "power": 43,
-    "guard": 33,
-    "speed": 40
-   },
-   "traits": [
-    "v-tama/traits/attribute/vaccine",
-    "v-tama/traits/field/virus-busters",
-    "v-tama/traits/field/metal-empire"
-   ],
-   "usual": "me/level/2i3izf",
-   "secret": true,
-   "sprites": {
-    "idle": [
-     "sprites/digimon-omnimon-sw/idle_1.png"
-    ]
-   },
-   "drawn": 3495920748
-  },
-  {
-   "id": "v-tama/digimon/gallantmon-grani",
-   "name": "Gallantmon + Grani",
-   "creator": "v-tama",
-   "version": 1,
-   "look": "Gallantmon riding Grani, a flying craft that people built as a digital weapon. The knight who fought on the ground now rules the sky as well. Moves: Dragon Driver, Yuggoth Blaster. More: https://wikimon.net/Dukemon_%2B_Grani",
-   "stats": {
-    "power": 33,
-    "guard": 28,
-    "speed": 27
-   },
-   "traits": [
-    "v-tama/traits/attribute/virus",
-    "v-tama/traits/field/virus-busters",
-    "v-tama/traits/field/wind-guardians"
-   ],
-   "usual": "legend",
-   "secret": true,
-   "sprites": {
-    "idle": [
-     "sprites/digimon-gallantmon-grani/idle_1.png"
-    ]
-   },
-   "drawn": 3495920748
-  },
-  {
    "id": "v-tama/digimon/medievalgallantmon",
    "name": "MedievalGallantmon",
    "creator": "v-tama",
