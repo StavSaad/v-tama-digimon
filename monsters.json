@@ -40003,7 +40003,7 @@
    "id": "v-tama/digimon/habakirimon",
    "name": "Habakirimon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A four-armed swordsman from eastern legends, the loyal follower of a god that destroyed the world and made it again. Its huge seven-branched sword can split into seven blades that it steers by thought. Moves: Habakiri, Aramasa. More: https://digimon.net/reference_en/detail.php?directory_name=habakirimon",
    "stats": {
     "power": 38,
@@ -40014,7 +40014,7 @@
     "v-tama/traits/attribute/vaccine",
     "v-tama/traits/field/nature-spirits",
     "v-tama/traits/field/virus-busters",
-    "v-tama/traits/field/celestial-walker"
+    "v-tama/traits/field/toho-braves"
    ],
    "usual": "legend",
    "secret": true,
