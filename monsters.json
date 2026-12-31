@@ -37839,7 +37839,7 @@
    "id": "v-tama/digimon/ravemon-bm",
    "name": "Ravemon: Burst Mode",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "Ravemon at its very limit for a short time, in an aura holding the energy of the whole sky. It dances in rage and stabs like a bolt of lightning. Moves: Crimson Formation, Mourning Dance, Lightning Thrust. More: https://digimon.net/reference_en/detail.php?directory_name=ravmonburstmode",
    "stats": {
     "power": 40,
@@ -37852,22 +37852,110 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "me/level/2i3izf",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-ravemon-bm.png#0,0,130,109",
-     "sprites/digimon-ravemon-bm.png#130,0,130,109",
-     "sprites/digimon-ravemon-bm.png#260,0,130,109",
-     "sprites/digimon-ravemon-bm.png#390,0,130,109",
-     "sprites/digimon-ravemon-bm.png#520,0,130,109",
-     "sprites/digimon-ravemon-bm.png#650,0,130,109",
-     "sprites/digimon-ravemon-bm.png#780,0,130,109",
-     "sprites/digimon-ravemon-bm.png#910,0,130,109"
+     "sprites/digimon-ravemon-bm.png#0,0,154,110",
+     "sprites/digimon-ravemon-bm.png#154,0,154,110",
+     "sprites/digimon-ravemon-bm.png#308,0,154,110",
+     "sprites/digimon-ravemon-bm.png#462,0,154,110",
+     "sprites/digimon-ravemon-bm.png#616,0,154,110",
+     "sprites/digimon-ravemon-bm.png#770,0,154,110",
+     "sprites/digimon-ravemon-bm.png#924,0,154,110",
+     "sprites/digimon-ravemon-bm.png#0,110,154,110",
+     "sprites/digimon-ravemon-bm.png#154,110,154,110",
+     "sprites/digimon-ravemon-bm.png#308,110,154,110",
+     "sprites/digimon-ravemon-bm.png#462,110,154,110",
+     "sprites/digimon-ravemon-bm.png#616,110,154,110",
+     "sprites/digimon-ravemon-bm.png#770,110,154,110",
+     "sprites/digimon-ravemon-bm.png#924,110,154,110",
+     "sprites/digimon-ravemon-bm.png#0,220,154,110",
+     "sprites/digimon-ravemon-bm.png#154,220,154,110"
+    ],
+    "walk": [
+     "sprites/digimon-ravemon-bm.png#0,330,150,132",
+     "sprites/digimon-ravemon-bm.png#150,330,150,132",
+     "sprites/digimon-ravemon-bm.png#300,330,150,132",
+     "sprites/digimon-ravemon-bm.png#450,330,150,132",
+     "sprites/digimon-ravemon-bm.png#600,330,150,132",
+     "sprites/digimon-ravemon-bm.png#750,330,150,132",
+     "sprites/digimon-ravemon-bm.png#900,330,150,132",
+     "sprites/digimon-ravemon-bm.png#1050,330,150,132",
+     "sprites/digimon-ravemon-bm.png#0,462,150,132",
+     "sprites/digimon-ravemon-bm.png#150,462,150,132",
+     "sprites/digimon-ravemon-bm.png#300,462,150,132",
+     "sprites/digimon-ravemon-bm.png#450,462,150,132"
+    ],
+    "attack": [
+     "sprites/digimon-ravemon-bm.png#0,594,384,152",
+     "sprites/digimon-ravemon-bm.png#384,594,384,152",
+     "sprites/digimon-ravemon-bm.png#768,594,384,152",
+     "sprites/digimon-ravemon-bm.png#0,746,384,152",
+     "sprites/digimon-ravemon-bm.png#384,746,384,152",
+     "sprites/digimon-ravemon-bm.png#768,746,384,152",
+     "sprites/digimon-ravemon-bm.png#0,898,384,152",
+     "sprites/digimon-ravemon-bm.png#384,898,384,152",
+     "sprites/digimon-ravemon-bm.png#768,898,384,152",
+     "sprites/digimon-ravemon-bm.png#0,1050,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1050,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1050,384,152",
+     "sprites/digimon-ravemon-bm.png#0,1202,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1202,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1202,384,152",
+     "sprites/digimon-ravemon-bm.png#0,594,384,152"
+    ],
+    "defeat": [
+     "sprites/digimon-ravemon-bm.png#0,1354,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1354,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1354,384,152",
+     "sprites/digimon-ravemon-bm.png#0,1506,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1506,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1506,384,152",
+     "sprites/digimon-ravemon-bm.png#0,1658,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1658,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1658,384,152",
+     "sprites/digimon-ravemon-bm.png#0,1810,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1810,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1810,384,152",
+     "sprites/digimon-ravemon-bm.png#0,1962,384,152",
+     "sprites/digimon-ravemon-bm.png#384,1962,384,152",
+     "sprites/digimon-ravemon-bm.png#768,1962,384,152",
+     "sprites/digimon-ravemon-bm.png#0,2114,384,152",
+     "sprites/digimon-ravemon-bm.png#384,2114,384,152",
+     "sprites/digimon-ravemon-bm.png#768,2114,384,152"
     ]
    }
   },
@@ -39064,9 +39152,9 @@
   },
   {
    "id": "v-tama/egg/feathered",
-   "name": "Feathered Egg",
+   "name": "Corvid Egg",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "",
    "stats": {
     "power": 0,
