@@ -33972,7 +33972,7 @@
    "id": "v-tama/digimon/crescemon",
    "name": "Crescemon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A graceful fighter said to be twice as strong in moonlight. It confuses foes with dancing steps, and joins its two weapons into a bow that shoots ice or darkness. Moves: Lunatic Dance, Ice Archery, Dark Archery. More: https://digimon.net/reference_en/detail.php?directory_name=crescemon",
    "stats": {
     "power": 18,
@@ -33987,22 +33987,109 @@
     "v-tama/traits/field/astral-sentinel"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-crescemon.png#0,0,69,90",
-     "sprites/digimon-crescemon.png#69,0,69,90",
-     "sprites/digimon-crescemon.png#138,0,69,90",
-     "sprites/digimon-crescemon.png#207,0,69,90",
-     "sprites/digimon-crescemon.png#276,0,69,90",
-     "sprites/digimon-crescemon.png#207,0,69,90",
-     "sprites/digimon-crescemon.png#138,0,69,90",
-     "sprites/digimon-crescemon.png#69,0,69,90"
+     "sprites/digimon-crescemon.png#0,0,244,120",
+     "sprites/digimon-crescemon.png#244,0,244,120",
+     "sprites/digimon-crescemon.png#488,0,244,120",
+     "sprites/digimon-crescemon.png#732,0,244,120",
+     "sprites/digimon-crescemon.png#0,120,244,120",
+     "sprites/digimon-crescemon.png#244,120,244,120",
+     "sprites/digimon-crescemon.png#488,120,244,120",
+     "sprites/digimon-crescemon.png#732,120,244,120",
+     "sprites/digimon-crescemon.png#0,240,244,120",
+     "sprites/digimon-crescemon.png#244,240,244,120",
+     "sprites/digimon-crescemon.png#488,240,244,120",
+     "sprites/digimon-crescemon.png#732,240,244,120",
+     "sprites/digimon-crescemon.png#0,360,244,120",
+     "sprites/digimon-crescemon.png#244,360,244,120",
+     "sprites/digimon-crescemon.png#488,360,244,120",
+     "sprites/digimon-crescemon.png#732,360,244,120"
+    ],
+    "walk": [
+     "sprites/digimon-crescemon.png#0,480,244,120",
+     "sprites/digimon-crescemon.png#244,480,244,120",
+     "sprites/digimon-crescemon.png#488,480,244,120",
+     "sprites/digimon-crescemon.png#732,480,244,120",
+     "sprites/digimon-crescemon.png#0,600,244,120",
+     "sprites/digimon-crescemon.png#244,600,244,120",
+     "sprites/digimon-crescemon.png#488,600,244,120",
+     "sprites/digimon-crescemon.png#732,600,244,120"
+    ],
+    "attack": [
+     "sprites/digimon-crescemon.png#0,720,244,120",
+     "sprites/digimon-crescemon.png#244,720,244,120",
+     "sprites/digimon-crescemon.png#488,720,244,120",
+     "sprites/digimon-crescemon.png#732,720,244,120",
+     "sprites/digimon-crescemon.png#0,840,244,120",
+     "sprites/digimon-crescemon.png#244,840,244,120",
+     "sprites/digimon-crescemon.png#488,840,244,120",
+     "sprites/digimon-crescemon.png#732,840,244,120",
+     "sprites/digimon-crescemon.png#0,960,244,120",
+     "sprites/digimon-crescemon.png#244,960,244,120",
+     "sprites/digimon-crescemon.png#488,960,244,120",
+     "sprites/digimon-crescemon.png#732,960,244,120",
+     "sprites/digimon-crescemon.png#0,1080,244,120",
+     "sprites/digimon-crescemon.png#244,1080,244,120",
+     "sprites/digimon-crescemon.png#488,1080,244,120",
+     "sprites/digimon-crescemon.png#732,1080,244,120",
+     "sprites/digimon-crescemon.png#0,1200,244,120",
+     "sprites/digimon-crescemon.png#244,720,244,120",
+     "sprites/digimon-crescemon.png#244,1200,244,120"
+    ],
+    "defeat": [
+     "sprites/digimon-crescemon.png#0,1320,244,120",
+     "sprites/digimon-crescemon.png#244,1320,244,120",
+     "sprites/digimon-crescemon.png#488,1320,244,120",
+     "sprites/digimon-crescemon.png#732,1320,244,120",
+     "sprites/digimon-crescemon.png#0,1440,244,120",
+     "sprites/digimon-crescemon.png#244,1440,244,120",
+     "sprites/digimon-crescemon.png#488,1440,244,120",
+     "sprites/digimon-crescemon.png#732,1440,244,120",
+     "sprites/digimon-crescemon.png#0,1560,244,120",
+     "sprites/digimon-crescemon.png#0,1560,244,120",
+     "sprites/digimon-crescemon.png#0,1560,244,120",
+     "sprites/digimon-crescemon.png#0,1560,244,120",
+     "sprites/digimon-crescemon.png#0,1560,244,120",
+     "sprites/digimon-crescemon.png#0,1560,244,120",
+     "sprites/digimon-crescemon.png#244,1560,244,120",
+     "sprites/digimon-crescemon.png#488,1560,244,120",
+     "sprites/digimon-crescemon.png#732,1560,244,120",
+     "sprites/digimon-crescemon.png#0,1680,244,120"
     ]
    }
   },
@@ -34477,7 +34564,7 @@
    "id": "v-tama/digimon/flaremon",
    "name": "Flaremon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A lion fighter with a burning mane. It looks frightening, but it would go through anything for a friend. Its roar sends out a wave of cleansing fire. Moves: Crimson Wave of the Beast King, Crimson Lion Dance, Purifying Howl. More: https://digimon.net/reference_en/detail.php?directory_name=flaremon",
    "stats": {
     "power": 22,
@@ -34492,22 +34579,107 @@
     "v-tama/traits/field/celestial-walker"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-flaremon.png#0,0,80,97",
-     "sprites/digimon-flaremon.png#80,0,80,97",
-     "sprites/digimon-flaremon.png#160,0,80,97",
-     "sprites/digimon-flaremon.png#240,0,80,97",
-     "sprites/digimon-flaremon.png#320,0,80,97",
-     "sprites/digimon-flaremon.png#400,0,80,97",
-     "sprites/digimon-flaremon.png#480,0,80,97",
-     "sprites/digimon-flaremon.png#560,0,80,97"
+     "sprites/digimon-flaremon.png#0,0,260,111",
+     "sprites/digimon-flaremon.png#260,0,260,111",
+     "sprites/digimon-flaremon.png#520,0,260,111",
+     "sprites/digimon-flaremon.png#780,0,260,111",
+     "sprites/digimon-flaremon.png#0,111,260,111",
+     "sprites/digimon-flaremon.png#260,111,260,111",
+     "sprites/digimon-flaremon.png#520,111,260,111",
+     "sprites/digimon-flaremon.png#780,111,260,111",
+     "sprites/digimon-flaremon.png#0,222,260,111",
+     "sprites/digimon-flaremon.png#260,222,260,111",
+     "sprites/digimon-flaremon.png#520,222,260,111",
+     "sprites/digimon-flaremon.png#780,222,260,111",
+     "sprites/digimon-flaremon.png#0,333,260,111",
+     "sprites/digimon-flaremon.png#260,333,260,111",
+     "sprites/digimon-flaremon.png#520,333,260,111",
+     "sprites/digimon-flaremon.png#780,333,260,111"
+    ],
+    "walk": [
+     "sprites/digimon-flaremon.png#0,444,260,111",
+     "sprites/digimon-flaremon.png#260,444,260,111",
+     "sprites/digimon-flaremon.png#520,444,260,111",
+     "sprites/digimon-flaremon.png#780,444,260,111",
+     "sprites/digimon-flaremon.png#0,555,260,111",
+     "sprites/digimon-flaremon.png#260,555,260,111",
+     "sprites/digimon-flaremon.png#520,555,260,111",
+     "sprites/digimon-flaremon.png#780,555,260,111"
+    ],
+    "attack": [
+     "sprites/digimon-flaremon.png#0,666,260,111",
+     "sprites/digimon-flaremon.png#260,666,260,111",
+     "sprites/digimon-flaremon.png#520,666,260,111",
+     "sprites/digimon-flaremon.png#780,666,260,111",
+     "sprites/digimon-flaremon.png#0,777,260,111",
+     "sprites/digimon-flaremon.png#260,777,260,111",
+     "sprites/digimon-flaremon.png#520,777,260,111",
+     "sprites/digimon-flaremon.png#780,777,260,111",
+     "sprites/digimon-flaremon.png#0,888,260,111",
+     "sprites/digimon-flaremon.png#260,888,260,111",
+     "sprites/digimon-flaremon.png#520,888,260,111",
+     "sprites/digimon-flaremon.png#780,888,260,111",
+     "sprites/digimon-flaremon.png#0,999,260,111",
+     "sprites/digimon-flaremon.png#260,999,260,111",
+     "sprites/digimon-flaremon.png#520,999,260,111",
+     "sprites/digimon-flaremon.png#780,999,260,111",
+     "sprites/digimon-flaremon.png#0,1110,260,111"
+    ],
+    "defeat": [
+     "sprites/digimon-flaremon.png#0,1221,260,111",
+     "sprites/digimon-flaremon.png#260,1221,260,111",
+     "sprites/digimon-flaremon.png#520,1221,260,111",
+     "sprites/digimon-flaremon.png#780,1221,260,111",
+     "sprites/digimon-flaremon.png#0,1332,260,111",
+     "sprites/digimon-flaremon.png#260,1332,260,111",
+     "sprites/digimon-flaremon.png#520,1332,260,111",
+     "sprites/digimon-flaremon.png#780,1332,260,111",
+     "sprites/digimon-flaremon.png#0,1443,260,111",
+     "sprites/digimon-flaremon.png#0,1443,260,111",
+     "sprites/digimon-flaremon.png#0,1443,260,111",
+     "sprites/digimon-flaremon.png#0,1443,260,111",
+     "sprites/digimon-flaremon.png#0,1443,260,111",
+     "sprites/digimon-flaremon.png#0,1443,260,111",
+     "sprites/digimon-flaremon.png#260,1443,260,111",
+     "sprites/digimon-flaremon.png#520,1443,260,111",
+     "sprites/digimon-flaremon.png#780,1443,260,111",
+     "sprites/digimon-flaremon.png#0,1554,260,111"
     ]
    }
   },
