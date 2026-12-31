@@ -73,6 +73,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/veedramon",
+     "when": {
+      "trainingsMin": 6
+     }
+    },
+    {
      "to": "v-tama/digimon/exveemon",
      "when": {}
     }
@@ -195,6 +201,34 @@
   {
    "m": "v-tama/digimon/magnamon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/veedramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/aeroveedramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/aeroveedramon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/ulforceveedramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/ulforceveedramon",
+   "level": "legend",
    "hours": null,
    "next": []
   }
