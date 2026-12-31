@@ -40827,7 +40827,7 @@
    "id": "v-tama/digimon/goblimon",
    "name": "Goblimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A little troublemaker that is clever but not brave. Goblimon hide in groups and wait to ambush someone, and run off in all directions when it goes wrong. Moves: Goblin Strike. More: https://digimon.net/reference_en/detail.php?directory_name=goburimon",
    "stats": {
     "power": 6,
@@ -40840,10 +40840,38 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -40864,6 +40892,55 @@
      "sprites/digimon-goblimon.png#110,0,55,63",
      "sprites/digimon-goblimon.png#55,0,55,63",
      "sprites/digimon-goblimon.png#55,0,55,63"
+    ],
+    "walk": [
+     "sprites/digimon-goblimon.png#0,63,263,80",
+     "sprites/digimon-goblimon.png#263,63,263,80",
+     "sprites/digimon-goblimon.png#526,63,263,80",
+     "sprites/digimon-goblimon.png#789,63,263,80",
+     "sprites/digimon-goblimon.png#0,143,263,80",
+     "sprites/digimon-goblimon.png#263,143,263,80",
+     "sprites/digimon-goblimon.png#526,143,263,80",
+     "sprites/digimon-goblimon.png#789,143,263,80"
+    ],
+    "attack": [
+     "sprites/digimon-goblimon.png#0,223,263,80",
+     "sprites/digimon-goblimon.png#263,223,263,80",
+     "sprites/digimon-goblimon.png#526,223,263,80",
+     "sprites/digimon-goblimon.png#789,223,263,80",
+     "sprites/digimon-goblimon.png#0,303,263,80",
+     "sprites/digimon-goblimon.png#263,303,263,80",
+     "sprites/digimon-goblimon.png#526,303,263,80",
+     "sprites/digimon-goblimon.png#789,303,263,80",
+     "sprites/digimon-goblimon.png#0,383,263,80",
+     "sprites/digimon-goblimon.png#263,383,263,80",
+     "sprites/digimon-goblimon.png#526,383,263,80",
+     "sprites/digimon-goblimon.png#789,383,263,80",
+     "sprites/digimon-goblimon.png#0,463,263,80",
+     "sprites/digimon-goblimon.png#263,463,263,80",
+     "sprites/digimon-goblimon.png#263,223,263,80",
+     "sprites/digimon-goblimon.png#526,463,263,80",
+     "sprites/digimon-goblimon.png#0,223,263,80"
+    ],
+    "defeat": [
+     "sprites/digimon-goblimon.png#0,543,263,80",
+     "sprites/digimon-goblimon.png#263,543,263,80",
+     "sprites/digimon-goblimon.png#526,543,263,80",
+     "sprites/digimon-goblimon.png#789,543,263,80",
+     "sprites/digimon-goblimon.png#0,623,263,80",
+     "sprites/digimon-goblimon.png#263,623,263,80",
+     "sprites/digimon-goblimon.png#526,623,263,80",
+     "sprites/digimon-goblimon.png#789,623,263,80",
+     "sprites/digimon-goblimon.png#0,703,263,80",
+     "sprites/digimon-goblimon.png#263,703,263,80",
+     "sprites/digimon-goblimon.png#526,703,263,80",
+     "sprites/digimon-goblimon.png#526,703,263,80",
+     "sprites/digimon-goblimon.png#526,703,263,80",
+     "sprites/digimon-goblimon.png#789,703,263,80",
+     "sprites/digimon-goblimon.png#0,783,263,80",
+     "sprites/digimon-goblimon.png#263,783,263,80",
+     "sprites/digimon-goblimon.png#526,783,263,80",
+     "sprites/digimon-goblimon.png#789,783,263,80"
     ]
    }
   },
@@ -42246,7 +42323,7 @@
    "id": "v-tama/digimon/shamamon",
    "name": "Shamamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "The Goblimon that hears the will of the gods and tells its clan. It dances a strange dance until the message comes, and the clan plans by it. Moves: Shama Hammer. More: https://digimon.net/reference_en/detail.php?directory_name=shamamon",
    "stats": {
     "power": 6,
@@ -42259,10 +42336,38 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -42283,6 +42388,55 @@
      "sprites/digimon-shamamon.png#112,0,56,63",
      "sprites/digimon-shamamon.png#56,0,56,63",
      "sprites/digimon-shamamon.png#56,0,56,63"
+    ],
+    "walk": [
+     "sprites/digimon-shamamon.png#0,63,194,96",
+     "sprites/digimon-shamamon.png#194,63,194,96",
+     "sprites/digimon-shamamon.png#388,63,194,96",
+     "sprites/digimon-shamamon.png#582,63,194,96",
+     "sprites/digimon-shamamon.png#776,63,194,96",
+     "sprites/digimon-shamamon.png#0,159,194,96",
+     "sprites/digimon-shamamon.png#194,159,194,96",
+     "sprites/digimon-shamamon.png#388,159,194,96"
+    ],
+    "attack": [
+     "sprites/digimon-shamamon.png#0,255,194,96",
+     "sprites/digimon-shamamon.png#194,255,194,96",
+     "sprites/digimon-shamamon.png#388,255,194,96",
+     "sprites/digimon-shamamon.png#582,255,194,96",
+     "sprites/digimon-shamamon.png#776,255,194,96",
+     "sprites/digimon-shamamon.png#0,351,194,96",
+     "sprites/digimon-shamamon.png#194,351,194,96",
+     "sprites/digimon-shamamon.png#388,351,194,96",
+     "sprites/digimon-shamamon.png#582,351,194,96",
+     "sprites/digimon-shamamon.png#776,351,194,96",
+     "sprites/digimon-shamamon.png#0,447,194,96",
+     "sprites/digimon-shamamon.png#194,447,194,96",
+     "sprites/digimon-shamamon.png#388,447,194,96",
+     "sprites/digimon-shamamon.png#582,447,194,96",
+     "sprites/digimon-shamamon.png#194,255,194,96",
+     "sprites/digimon-shamamon.png#776,447,194,96",
+     "sprites/digimon-shamamon.png#0,255,194,96"
+    ],
+    "defeat": [
+     "sprites/digimon-shamamon.png#0,543,194,96",
+     "sprites/digimon-shamamon.png#194,543,194,96",
+     "sprites/digimon-shamamon.png#388,543,194,96",
+     "sprites/digimon-shamamon.png#582,543,194,96",
+     "sprites/digimon-shamamon.png#776,543,194,96",
+     "sprites/digimon-shamamon.png#0,639,194,96",
+     "sprites/digimon-shamamon.png#194,639,194,96",
+     "sprites/digimon-shamamon.png#388,639,194,96",
+     "sprites/digimon-shamamon.png#582,639,194,96",
+     "sprites/digimon-shamamon.png#776,639,194,96",
+     "sprites/digimon-shamamon.png#0,735,194,96",
+     "sprites/digimon-shamamon.png#0,735,194,96",
+     "sprites/digimon-shamamon.png#0,735,194,96",
+     "sprites/digimon-shamamon.png#194,735,194,96",
+     "sprites/digimon-shamamon.png#388,735,194,96",
+     "sprites/digimon-shamamon.png#582,735,194,96",
+     "sprites/digimon-shamamon.png#776,735,194,96",
+     "sprites/digimon-shamamon.png#0,831,194,96"
     ]
    }
   },
@@ -42334,7 +42488,7 @@
    "id": "v-tama/digimon/snowgoblimon",
    "name": "SnowGoblimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A Goblimon that grew up in the snow, with a warm hat and vest. The soles of its feet are so thick that it can walk over snow without trouble. Moves: Snow Goblin Volt. More: https://digimon.net/reference_en/detail.php?directory_name=snowgoburimon",
    "stats": {
     "power": 6,
@@ -42347,10 +42501,38 @@
     "v-tama/traits/field/deep-savers"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -42371,6 +42553,54 @@
      "sprites/digimon-snowgoblimon.png#112,0,56,63",
      "sprites/digimon-snowgoblimon.png#56,0,56,63",
      "sprites/digimon-snowgoblimon.png#56,0,56,63"
+    ],
+    "walk": [
+     "sprites/digimon-snowgoblimon.png#0,63,242,83",
+     "sprites/digimon-snowgoblimon.png#242,63,242,83",
+     "sprites/digimon-snowgoblimon.png#484,63,242,83",
+     "sprites/digimon-snowgoblimon.png#726,63,242,83",
+     "sprites/digimon-snowgoblimon.png#0,146,242,83",
+     "sprites/digimon-snowgoblimon.png#242,146,242,83",
+     "sprites/digimon-snowgoblimon.png#484,146,242,83",
+     "sprites/digimon-snowgoblimon.png#726,146,242,83"
+    ],
+    "attack": [
+     "sprites/digimon-snowgoblimon.png#0,229,242,83",
+     "sprites/digimon-snowgoblimon.png#242,229,242,83",
+     "sprites/digimon-snowgoblimon.png#484,229,242,83",
+     "sprites/digimon-snowgoblimon.png#726,229,242,83",
+     "sprites/digimon-snowgoblimon.png#0,312,242,83",
+     "sprites/digimon-snowgoblimon.png#242,312,242,83",
+     "sprites/digimon-snowgoblimon.png#484,312,242,83",
+     "sprites/digimon-snowgoblimon.png#726,312,242,83",
+     "sprites/digimon-snowgoblimon.png#0,395,242,83",
+     "sprites/digimon-snowgoblimon.png#242,395,242,83",
+     "sprites/digimon-snowgoblimon.png#484,395,242,83",
+     "sprites/digimon-snowgoblimon.png#726,395,242,83",
+     "sprites/digimon-snowgoblimon.png#0,478,242,83",
+     "sprites/digimon-snowgoblimon.png#242,229,242,83",
+     "sprites/digimon-snowgoblimon.png#242,478,242,83",
+     "sprites/digimon-snowgoblimon.png#0,229,242,83"
+    ],
+    "defeat": [
+     "sprites/digimon-snowgoblimon.png#0,561,242,83",
+     "sprites/digimon-snowgoblimon.png#242,561,242,83",
+     "sprites/digimon-snowgoblimon.png#484,561,242,83",
+     "sprites/digimon-snowgoblimon.png#726,561,242,83",
+     "sprites/digimon-snowgoblimon.png#0,644,242,83",
+     "sprites/digimon-snowgoblimon.png#242,644,242,83",
+     "sprites/digimon-snowgoblimon.png#484,644,242,83",
+     "sprites/digimon-snowgoblimon.png#726,644,242,83",
+     "sprites/digimon-snowgoblimon.png#0,727,242,83",
+     "sprites/digimon-snowgoblimon.png#242,727,242,83",
+     "sprites/digimon-snowgoblimon.png#484,727,242,83",
+     "sprites/digimon-snowgoblimon.png#484,727,242,83",
+     "sprites/digimon-snowgoblimon.png#484,727,242,83",
+     "sprites/digimon-snowgoblimon.png#726,727,242,83",
+     "sprites/digimon-snowgoblimon.png#0,810,242,83",
+     "sprites/digimon-snowgoblimon.png#242,810,242,83",
+     "sprites/digimon-snowgoblimon.png#484,810,242,83",
+     "sprites/digimon-snowgoblimon.png#726,810,242,83"
     ]
    }
   },
