@@ -42908,7 +42908,7 @@
    "id": "v-tama/digimon/sangloupmon",
    "name": "Sangloupmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A noble wolf that drinks blood and has been around since the Digital World began. It can break itself up into data and travel across the net, so it is almost impossible to catch. Moves: Sticker Blade, Black Mind. More: https://digimon.net/reference_en/detail.php?directory_name=sangloupmon",
    "stats": {
     "power": 13,
@@ -42921,30 +42921,106 @@
     "v-tama/traits/field/nightmare-soldiers"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-sangloupmon.png#0,0,70,80",
-     "sprites/digimon-sangloupmon.png#0,0,70,80",
-     "sprites/digimon-sangloupmon.png#70,0,70,80",
-     "sprites/digimon-sangloupmon.png#70,0,70,80",
-     "sprites/digimon-sangloupmon.png#140,0,70,80",
-     "sprites/digimon-sangloupmon.png#140,0,70,80",
-     "sprites/digimon-sangloupmon.png#210,0,70,80",
-     "sprites/digimon-sangloupmon.png#210,0,70,80",
-     "sprites/digimon-sangloupmon.png#280,0,70,80",
-     "sprites/digimon-sangloupmon.png#280,0,70,80",
-     "sprites/digimon-sangloupmon.png#210,0,70,80",
-     "sprites/digimon-sangloupmon.png#210,0,70,80",
-     "sprites/digimon-sangloupmon.png#140,0,70,80",
-     "sprites/digimon-sangloupmon.png#140,0,70,80",
-     "sprites/digimon-sangloupmon.png#70,0,70,80",
-     "sprites/digimon-sangloupmon.png#70,0,70,80"
+     "sprites/digimon-sangloupmon.png#0,0,72,75",
+     "sprites/digimon-sangloupmon.png#72,0,72,75",
+     "sprites/digimon-sangloupmon.png#144,0,72,75",
+     "sprites/digimon-sangloupmon.png#216,0,72,75",
+     "sprites/digimon-sangloupmon.png#288,0,72,75",
+     "sprites/digimon-sangloupmon.png#360,0,72,75",
+     "sprites/digimon-sangloupmon.png#432,0,72,75",
+     "sprites/digimon-sangloupmon.png#504,0,72,75",
+     "sprites/digimon-sangloupmon.png#576,0,72,75",
+     "sprites/digimon-sangloupmon.png#648,0,72,75",
+     "sprites/digimon-sangloupmon.png#720,0,72,75",
+     "sprites/digimon-sangloupmon.png#792,0,72,75",
+     "sprites/digimon-sangloupmon.png#864,0,72,75",
+     "sprites/digimon-sangloupmon.png#936,0,72,75",
+     "sprites/digimon-sangloupmon.png#1008,0,72,75",
+     "sprites/digimon-sangloupmon.png#0,75,72,75"
+    ],
+    "walk": [
+     "sprites/digimon-sangloupmon.png#0,150,92,73",
+     "sprites/digimon-sangloupmon.png#92,150,92,73",
+     "sprites/digimon-sangloupmon.png#184,150,92,73",
+     "sprites/digimon-sangloupmon.png#276,150,92,73",
+     "sprites/digimon-sangloupmon.png#368,150,92,73",
+     "sprites/digimon-sangloupmon.png#460,150,92,73",
+     "sprites/digimon-sangloupmon.png#552,150,92,73",
+     "sprites/digimon-sangloupmon.png#644,150,92,73"
+    ],
+    "attack": [
+     "sprites/digimon-sangloupmon.png#0,223,340,84",
+     "sprites/digimon-sangloupmon.png#340,223,340,84",
+     "sprites/digimon-sangloupmon.png#680,223,340,84",
+     "sprites/digimon-sangloupmon.png#0,307,340,84",
+     "sprites/digimon-sangloupmon.png#340,307,340,84",
+     "sprites/digimon-sangloupmon.png#680,307,340,84",
+     "sprites/digimon-sangloupmon.png#0,391,340,84",
+     "sprites/digimon-sangloupmon.png#340,391,340,84",
+     "sprites/digimon-sangloupmon.png#680,391,340,84",
+     "sprites/digimon-sangloupmon.png#0,475,340,84",
+     "sprites/digimon-sangloupmon.png#340,475,340,84",
+     "sprites/digimon-sangloupmon.png#680,475,340,84",
+     "sprites/digimon-sangloupmon.png#0,559,340,84",
+     "sprites/digimon-sangloupmon.png#340,559,340,84",
+     "sprites/digimon-sangloupmon.png#680,559,340,84",
+     "sprites/digimon-sangloupmon.png#0,223,340,84"
+    ],
+    "defeat": [
+     "sprites/digimon-sangloupmon.png#0,643,144,87",
+     "sprites/digimon-sangloupmon.png#144,643,144,87",
+     "sprites/digimon-sangloupmon.png#288,643,144,87",
+     "sprites/digimon-sangloupmon.png#432,643,144,87",
+     "sprites/digimon-sangloupmon.png#576,643,144,87",
+     "sprites/digimon-sangloupmon.png#720,643,144,87",
+     "sprites/digimon-sangloupmon.png#864,643,144,87",
+     "sprites/digimon-sangloupmon.png#0,730,144,87",
+     "sprites/digimon-sangloupmon.png#144,730,144,87",
+     "sprites/digimon-sangloupmon.png#288,730,144,87",
+     "sprites/digimon-sangloupmon.png#288,730,144,87",
+     "sprites/digimon-sangloupmon.png#288,730,144,87",
+     "sprites/digimon-sangloupmon.png#288,730,144,87",
+     "sprites/digimon-sangloupmon.png#288,730,144,87",
+     "sprites/digimon-sangloupmon.png#432,730,144,87",
+     "sprites/digimon-sangloupmon.png#576,730,144,87",
+     "sprites/digimon-sangloupmon.png#720,730,144,87",
+     "sprites/digimon-sangloupmon.png#864,730,144,87"
     ]
    }
   },
