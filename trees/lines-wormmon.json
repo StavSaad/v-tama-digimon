@@ -58,10 +58,7 @@
      "to": "v-tama/digimon/hudiemon",
      "when": {
       "bondMin": 80,
-      "memory": {
-       "id": "meadow",
-       "count": 1
-      }
+      "place": "meadow"
      }
     },
     {
