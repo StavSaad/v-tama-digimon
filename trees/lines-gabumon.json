@@ -78,6 +78,12 @@
       "bondMin": 95,
       "mistakesMax": 3
      }
+    },
+    {
+     "to": "v-tama/digimon/zeedgarurumon",
+     "when": {
+      "winsMin": 10
+     }
     }
    ]
   },
@@ -223,6 +229,12 @@
   {
    "m": "v-tama/digimon/omnimon-zwart",
    "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/zeedgarurumon",
+   "level": "legend",
    "hours": null,
    "next": []
   }
