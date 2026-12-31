@@ -171,6 +171,25 @@
    "m": "v-tama/digimon/imperialdramon-fm",
    "level": "legend",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/imperialdramon-pm",
+     "when": {
+      "recent": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/omnimon",
+        "lives": 3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/imperialdramon-pm",
+   "level": "me/level/2i3izf",
+   "hours": null,
    "next": []
   },
   {
