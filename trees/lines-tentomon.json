@@ -125,6 +125,20 @@
    "m": "v-tama/digimon/okuwamon",
    "level": "elder",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/grankuwagamon",
+     "when": {
+      "bondMin": 90,
+      "winsMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/grankuwagamon",
+   "level": "legend",
+   "hours": null,
    "next": []
   },
   {
