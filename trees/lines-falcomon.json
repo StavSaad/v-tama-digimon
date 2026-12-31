@@ -114,6 +114,19 @@
    "m": "v-tama/digimon/karatenmon",
    "level": "elder",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/tengumon",
+     "when": {
+      "winsMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tengumon",
+   "level": "legend",
+   "hours": null,
    "next": []
   },
   {
