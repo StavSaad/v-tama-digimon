@@ -3213,7 +3213,7 @@
    "id": "v-tama/digimon/zeedgarurumon",
    "name": "ZeedGarurumon",
    "creator": "v-tama",
-   "version": 15,
+   "version": 16,
    "look": "A walking artillery beast related to MetalGarurumon. It can lock on to hundreds of targets, fire live rounds for hours and finish with the giant cannon on its back. Moves: Zeed Cannon, Fullmetal Blaze, Blowback Breath. More: https://digimon.net/reference_en/detail.php?directory_name=zdgarurumon",
    "stats": {
     "power": 36,
