@@ -107,7 +107,12 @@
    "m": "v-tama/digimon/shellmon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/marinebullmon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/sangomon",
@@ -136,7 +141,12 @@
    "m": "v-tama/digimon/morishellmon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/marinebullmon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/gesomon",
