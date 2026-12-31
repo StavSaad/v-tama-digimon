@@ -61,6 +61,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/monochromon",
+     "when": {
+      "trainingsMin": 5
+     }
+    },
+    {
      "to": "v-tama/digimon/ankylomon",
      "when": {}
     }
@@ -125,6 +131,35 @@
   },
   {
    "m": "v-tama/digimon/etemon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/monochromon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/triceramon",
+     "when": {
+      "winsMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/vermilimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/vermilimon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/triceramon",
    "level": "elder",
    "hours": null,
    "next": []
