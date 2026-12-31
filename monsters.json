@@ -46130,6 +46130,25 @@
      "sprites/egg-earthen/idle_1.png"
     ]
    }
+  },
+  {
+   "id": "v-tama/egg/blooming",
+   "name": "Blooming Egg",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "",
+   "stats": {
+    "power": 0,
+    "guard": 0,
+    "speed": 0
+   },
+   "traits": [],
+   "usual": "egg",
+   "sprites": {
+    "idle": [
+     "sprites/egg-blooming/idle_1.png"
+    ]
+   }
   }
  ],
  "traits": [
