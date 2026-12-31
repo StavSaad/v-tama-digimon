@@ -33934,7 +33934,7 @@
    "id": "v-tama/digimon/coronamon",
    "name": "Coronamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A little lion cub born from data about the sun. It is honest, simple and has a strong sense of justice. It burns up its own stamina to throw fire from its forehead. Moves: Corona Knuckles, Corona Flame, Petit Prominence. More: https://digimon.net/reference_en/detail.php?directory_name=coronamon",
    "stats": {
     "power": 7,
@@ -33949,22 +33949,106 @@
     "v-tama/traits/field/celestial-walker"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-coronamon.png#0,0,44,69",
-     "sprites/digimon-coronamon.png#44,0,44,69",
-     "sprites/digimon-coronamon.png#88,0,44,69",
-     "sprites/digimon-coronamon.png#132,0,44,69",
-     "sprites/digimon-coronamon.png#176,0,44,69",
-     "sprites/digimon-coronamon.png#220,0,44,69",
-     "sprites/digimon-coronamon.png#264,0,44,69",
-     "sprites/digimon-coronamon.png#308,0,44,69"
+     "sprites/digimon-coronamon.png#0,0,42,65",
+     "sprites/digimon-coronamon.png#42,0,42,65",
+     "sprites/digimon-coronamon.png#84,0,42,65",
+     "sprites/digimon-coronamon.png#126,0,42,65",
+     "sprites/digimon-coronamon.png#168,0,42,65",
+     "sprites/digimon-coronamon.png#210,0,42,65",
+     "sprites/digimon-coronamon.png#252,0,42,65",
+     "sprites/digimon-coronamon.png#294,0,42,65",
+     "sprites/digimon-coronamon.png#336,0,42,65",
+     "sprites/digimon-coronamon.png#378,0,42,65",
+     "sprites/digimon-coronamon.png#420,0,42,65",
+     "sprites/digimon-coronamon.png#462,0,42,65",
+     "sprites/digimon-coronamon.png#504,0,42,65",
+     "sprites/digimon-coronamon.png#546,0,42,65",
+     "sprites/digimon-coronamon.png#588,0,42,65",
+     "sprites/digimon-coronamon.png#630,0,42,65"
+    ],
+    "walk": [
+     "sprites/digimon-coronamon.png#0,65,52,63",
+     "sprites/digimon-coronamon.png#52,65,52,63",
+     "sprites/digimon-coronamon.png#104,65,52,63",
+     "sprites/digimon-coronamon.png#156,65,52,63",
+     "sprites/digimon-coronamon.png#208,65,52,63",
+     "sprites/digimon-coronamon.png#260,65,52,63",
+     "sprites/digimon-coronamon.png#312,65,52,63",
+     "sprites/digimon-coronamon.png#364,65,52,63"
+    ],
+    "attack": [
+     "sprites/digimon-coronamon.png#0,128,266,68",
+     "sprites/digimon-coronamon.png#266,128,266,68",
+     "sprites/digimon-coronamon.png#532,128,266,68",
+     "sprites/digimon-coronamon.png#798,128,266,68",
+     "sprites/digimon-coronamon.png#0,196,266,68",
+     "sprites/digimon-coronamon.png#266,196,266,68",
+     "sprites/digimon-coronamon.png#532,196,266,68",
+     "sprites/digimon-coronamon.png#798,196,266,68",
+     "sprites/digimon-coronamon.png#0,264,266,68",
+     "sprites/digimon-coronamon.png#266,264,266,68",
+     "sprites/digimon-coronamon.png#532,264,266,68",
+     "sprites/digimon-coronamon.png#798,264,266,68",
+     "sprites/digimon-coronamon.png#0,332,266,68",
+     "sprites/digimon-coronamon.png#266,332,266,68",
+     "sprites/digimon-coronamon.png#532,332,266,68",
+     "sprites/digimon-coronamon.png#0,128,266,68"
+    ],
+    "defeat": [
+     "sprites/digimon-coronamon.png#0,400,266,68",
+     "sprites/digimon-coronamon.png#266,400,266,68",
+     "sprites/digimon-coronamon.png#532,400,266,68",
+     "sprites/digimon-coronamon.png#798,400,266,68",
+     "sprites/digimon-coronamon.png#0,468,266,68",
+     "sprites/digimon-coronamon.png#266,468,266,68",
+     "sprites/digimon-coronamon.png#532,468,266,68",
+     "sprites/digimon-coronamon.png#798,468,266,68",
+     "sprites/digimon-coronamon.png#0,536,266,68",
+     "sprites/digimon-coronamon.png#266,536,266,68",
+     "sprites/digimon-coronamon.png#532,536,266,68",
+     "sprites/digimon-coronamon.png#532,536,266,68",
+     "sprites/digimon-coronamon.png#532,536,266,68",
+     "sprites/digimon-coronamon.png#532,536,266,68",
+     "sprites/digimon-coronamon.png#798,536,266,68",
+     "sprites/digimon-coronamon.png#0,604,266,68",
+     "sprites/digimon-coronamon.png#266,604,266,68",
+     "sprites/digimon-coronamon.png#532,604,266,68"
     ]
    }
   },
@@ -35624,7 +35708,7 @@
    "id": "v-tama/digimon/lunamon",
    "name": "Lunamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 5,
    "look": "A shy rabbit born from data about the moon. Its big ears hear sounds from any distance. It gets lonely quickly and grows very attached to others. Moves: Luna Claw, Tearing Shot, Lop-Ear Ripple. More: https://digimon.net/reference_en/detail.php?directory_name=lunamon",
    "stats": {
     "power": 5,
@@ -35639,22 +35723,110 @@
     "v-tama/traits/field/astral-sentinel"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-lunamon.png#0,0,53,64",
-     "sprites/digimon-lunamon.png#53,0,53,64",
-     "sprites/digimon-lunamon.png#106,0,53,64",
-     "sprites/digimon-lunamon.png#159,0,53,64",
-     "sprites/digimon-lunamon.png#212,0,53,64",
-     "sprites/digimon-lunamon.png#159,0,53,64",
-     "sprites/digimon-lunamon.png#106,0,53,64",
-     "sprites/digimon-lunamon.png#53,0,53,64"
+     "sprites/digimon-lunamon.png#0,0,50,61",
+     "sprites/digimon-lunamon.png#0,0,50,61",
+     "sprites/digimon-lunamon.png#50,0,50,61",
+     "sprites/digimon-lunamon.png#100,0,50,61",
+     "sprites/digimon-lunamon.png#150,0,50,61",
+     "sprites/digimon-lunamon.png#200,0,50,61",
+     "sprites/digimon-lunamon.png#250,0,50,61",
+     "sprites/digimon-lunamon.png#300,0,50,61",
+     "sprites/digimon-lunamon.png#300,0,50,61",
+     "sprites/digimon-lunamon.png#300,0,50,61",
+     "sprites/digimon-lunamon.png#250,0,50,61",
+     "sprites/digimon-lunamon.png#350,0,50,61",
+     "sprites/digimon-lunamon.png#400,0,50,61",
+     "sprites/digimon-lunamon.png#450,0,50,61",
+     "sprites/digimon-lunamon.png#500,0,50,61",
+     "sprites/digimon-lunamon.png#0,0,50,61"
+    ],
+    "walk": [
+     "sprites/digimon-lunamon.png#0,61,54,61",
+     "sprites/digimon-lunamon.png#54,61,54,61",
+     "sprites/digimon-lunamon.png#108,61,54,61",
+     "sprites/digimon-lunamon.png#162,61,54,61",
+     "sprites/digimon-lunamon.png#216,61,54,61",
+     "sprites/digimon-lunamon.png#270,61,54,61",
+     "sprites/digimon-lunamon.png#324,61,54,61",
+     "sprites/digimon-lunamon.png#378,61,54,61",
+     "sprites/digimon-lunamon.png#432,61,54,61",
+     "sprites/digimon-lunamon.png#486,61,54,61",
+     "sprites/digimon-lunamon.png#540,61,54,61",
+     "sprites/digimon-lunamon.png#594,61,54,61"
+    ],
+    "attack": [
+     "sprites/digimon-lunamon.png#0,122,272,68",
+     "sprites/digimon-lunamon.png#272,122,272,68",
+     "sprites/digimon-lunamon.png#544,122,272,68",
+     "sprites/digimon-lunamon.png#816,122,272,68",
+     "sprites/digimon-lunamon.png#0,190,272,68",
+     "sprites/digimon-lunamon.png#272,190,272,68",
+     "sprites/digimon-lunamon.png#544,190,272,68",
+     "sprites/digimon-lunamon.png#816,190,272,68",
+     "sprites/digimon-lunamon.png#0,258,272,68",
+     "sprites/digimon-lunamon.png#272,258,272,68",
+     "sprites/digimon-lunamon.png#544,258,272,68",
+     "sprites/digimon-lunamon.png#816,258,272,68",
+     "sprites/digimon-lunamon.png#0,326,272,68",
+     "sprites/digimon-lunamon.png#272,326,272,68",
+     "sprites/digimon-lunamon.png#544,326,272,68",
+     "sprites/digimon-lunamon.png#0,122,272,68"
+    ],
+    "defeat": [
+     "sprites/digimon-lunamon.png#0,394,272,68",
+     "sprites/digimon-lunamon.png#272,394,272,68",
+     "sprites/digimon-lunamon.png#544,394,272,68",
+     "sprites/digimon-lunamon.png#816,394,272,68",
+     "sprites/digimon-lunamon.png#0,462,272,68",
+     "sprites/digimon-lunamon.png#272,462,272,68",
+     "sprites/digimon-lunamon.png#544,462,272,68",
+     "sprites/digimon-lunamon.png#816,462,272,68",
+     "sprites/digimon-lunamon.png#0,530,272,68",
+     "sprites/digimon-lunamon.png#272,530,272,68",
+     "sprites/digimon-lunamon.png#544,530,272,68",
+     "sprites/digimon-lunamon.png#544,530,272,68",
+     "sprites/digimon-lunamon.png#544,530,272,68",
+     "sprites/digimon-lunamon.png#544,530,272,68",
+     "sprites/digimon-lunamon.png#816,530,272,68",
+     "sprites/digimon-lunamon.png#0,598,272,68",
+     "sprites/digimon-lunamon.png#272,598,272,68",
+     "sprites/digimon-lunamon.png#544,598,272,68"
     ]
    }
   },
