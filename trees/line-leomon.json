@@ -31,6 +31,10 @@
      "when": {
       "trainingsMin": 6
      }
+    },
+    {
+     "to": "v-tama/digimon/grapleomon",
+     "when": {}
     }
    ]
   },
@@ -68,6 +72,12 @@
   },
   {
    "m": "v-tama/digimon/iceleomon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/grapleomon",
    "level": "elder",
    "hours": null,
    "next": []
