@@ -64,7 +64,12 @@
    "m": "v-tama/digimon/mikemon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/bastemon",
+     "when": {}
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/gatomon",
@@ -235,6 +240,12 @@
   {
    "m": "v-tama/digimon/mastemon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/bastemon",
+   "level": "elder",
    "hours": null,
    "next": []
   }
