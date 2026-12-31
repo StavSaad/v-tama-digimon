@@ -34744,7 +34744,7 @@
    "id": "v-tama/digimon/grapleomon",
    "name": "GrapLeomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A Leomon who studied data from fighting games and made up moves of its own. Its own fighting spirit drives the turbines on its arms and legs, and that takes enormous will. Moves: The King of Fists, Cyclonic Kick. More: https://digimon.net/reference_en/detail.php?directory_name=grappuleomon",
    "stats": {
     "power": 21,
@@ -34757,22 +34757,106 @@
     "v-tama/traits/field/nightmare-soldiers"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-grapleomon.png#0,0,72,94",
-     "sprites/digimon-grapleomon.png#72,0,72,94",
-     "sprites/digimon-grapleomon.png#144,0,72,94",
-     "sprites/digimon-grapleomon.png#216,0,72,94",
-     "sprites/digimon-grapleomon.png#288,0,72,94",
-     "sprites/digimon-grapleomon.png#216,0,72,94",
-     "sprites/digimon-grapleomon.png#144,0,72,94",
-     "sprites/digimon-grapleomon.png#72,0,72,94"
+     "sprites/digimon-grapleomon.png#0,0,228,109",
+     "sprites/digimon-grapleomon.png#228,0,228,109",
+     "sprites/digimon-grapleomon.png#456,0,228,109",
+     "sprites/digimon-grapleomon.png#684,0,228,109",
+     "sprites/digimon-grapleomon.png#912,0,228,109",
+     "sprites/digimon-grapleomon.png#1140,0,228,109",
+     "sprites/digimon-grapleomon.png#1368,0,228,109",
+     "sprites/digimon-grapleomon.png#1596,0,228,109",
+     "sprites/digimon-grapleomon.png#0,109,228,109",
+     "sprites/digimon-grapleomon.png#228,109,228,109",
+     "sprites/digimon-grapleomon.png#456,109,228,109",
+     "sprites/digimon-grapleomon.png#684,0,228,109",
+     "sprites/digimon-grapleomon.png#912,0,228,109",
+     "sprites/digimon-grapleomon.png#1140,0,228,109",
+     "sprites/digimon-grapleomon.png#684,109,228,109",
+     "sprites/digimon-grapleomon.png#912,109,228,109"
+    ],
+    "walk": [
+     "sprites/digimon-grapleomon.png#0,218,228,109",
+     "sprites/digimon-grapleomon.png#228,218,228,109",
+     "sprites/digimon-grapleomon.png#456,218,228,109",
+     "sprites/digimon-grapleomon.png#684,218,228,109",
+     "sprites/digimon-grapleomon.png#912,218,228,109",
+     "sprites/digimon-grapleomon.png#1140,218,228,109",
+     "sprites/digimon-grapleomon.png#1368,218,228,109",
+     "sprites/digimon-grapleomon.png#1596,218,228,109"
+    ],
+    "attack": [
+     "sprites/digimon-grapleomon.png#0,327,228,109",
+     "sprites/digimon-grapleomon.png#228,327,228,109",
+     "sprites/digimon-grapleomon.png#456,327,228,109",
+     "sprites/digimon-grapleomon.png#684,327,228,109",
+     "sprites/digimon-grapleomon.png#912,327,228,109",
+     "sprites/digimon-grapleomon.png#1140,327,228,109",
+     "sprites/digimon-grapleomon.png#1368,327,228,109",
+     "sprites/digimon-grapleomon.png#1596,327,228,109",
+     "sprites/digimon-grapleomon.png#0,436,228,109",
+     "sprites/digimon-grapleomon.png#228,436,228,109",
+     "sprites/digimon-grapleomon.png#456,436,228,109",
+     "sprites/digimon-grapleomon.png#684,436,228,109",
+     "sprites/digimon-grapleomon.png#912,436,228,109",
+     "sprites/digimon-grapleomon.png#1140,436,228,109",
+     "sprites/digimon-grapleomon.png#1368,436,228,109",
+     "sprites/digimon-grapleomon.png#0,327,228,109"
+    ],
+    "defeat": [
+     "sprites/digimon-grapleomon.png#0,545,228,109",
+     "sprites/digimon-grapleomon.png#228,545,228,109",
+     "sprites/digimon-grapleomon.png#456,545,228,109",
+     "sprites/digimon-grapleomon.png#684,545,228,109",
+     "sprites/digimon-grapleomon.png#912,545,228,109",
+     "sprites/digimon-grapleomon.png#1140,545,228,109",
+     "sprites/digimon-grapleomon.png#1368,545,228,109",
+     "sprites/digimon-grapleomon.png#1596,545,228,109",
+     "sprites/digimon-grapleomon.png#0,654,228,109",
+     "sprites/digimon-grapleomon.png#228,654,228,109",
+     "sprites/digimon-grapleomon.png#228,654,228,109",
+     "sprites/digimon-grapleomon.png#228,654,228,109",
+     "sprites/digimon-grapleomon.png#228,654,228,109",
+     "sprites/digimon-grapleomon.png#456,654,228,109",
+     "sprites/digimon-grapleomon.png#684,654,228,109",
+     "sprites/digimon-grapleomon.png#912,654,228,109",
+     "sprites/digimon-grapleomon.png#1140,654,228,109",
+     "sprites/digimon-grapleomon.png#1368,654,228,109"
     ]
    }
   },
