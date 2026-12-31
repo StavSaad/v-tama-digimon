@@ -145,6 +145,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/mushroomon",
+     "when": {
+      "trainingsMin": 4
+     }
+    },
+    {
      "to": "v-tama/digimon/lalamon",
      "when": {}
     }
