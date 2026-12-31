@@ -42608,7 +42608,7 @@
    "id": "v-tama/digimon/seasarmon",
    "name": "Seasarmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "A guardian beast like the shisa statues that keep evil away. It looks fierce but is gentle, and protects its friends whatever it costs. It likes to lie in the sun, which gives it its strength. Moves: Ancient Firewall, Tiida Iya. More: https://digimon.net/reference_en/detail.php?directory_name=siesamon",
    "stats": {
     "power": 10,
@@ -42621,30 +42621,107 @@
     "v-tama/traits/field/toho-braves"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-seasarmon.png#0,0,77,76",
-     "sprites/digimon-seasarmon.png#0,0,77,76",
-     "sprites/digimon-seasarmon.png#77,0,77,76",
-     "sprites/digimon-seasarmon.png#77,0,77,76",
-     "sprites/digimon-seasarmon.png#154,0,77,76",
-     "sprites/digimon-seasarmon.png#154,0,77,76",
-     "sprites/digimon-seasarmon.png#231,0,77,76",
-     "sprites/digimon-seasarmon.png#231,0,77,76",
-     "sprites/digimon-seasarmon.png#308,0,77,76",
-     "sprites/digimon-seasarmon.png#308,0,77,76",
-     "sprites/digimon-seasarmon.png#231,0,77,76",
-     "sprites/digimon-seasarmon.png#231,0,77,76",
-     "sprites/digimon-seasarmon.png#154,0,77,76",
-     "sprites/digimon-seasarmon.png#154,0,77,76",
-     "sprites/digimon-seasarmon.png#77,0,77,76",
-     "sprites/digimon-seasarmon.png#77,0,77,76"
+     "sprites/digimon-seasarmon.png#0,0,223,98",
+     "sprites/digimon-seasarmon.png#223,0,223,98",
+     "sprites/digimon-seasarmon.png#446,0,223,98",
+     "sprites/digimon-seasarmon.png#669,0,223,98",
+     "sprites/digimon-seasarmon.png#0,98,223,98",
+     "sprites/digimon-seasarmon.png#223,98,223,98",
+     "sprites/digimon-seasarmon.png#446,98,223,98",
+     "sprites/digimon-seasarmon.png#669,98,223,98",
+     "sprites/digimon-seasarmon.png#0,196,223,98",
+     "sprites/digimon-seasarmon.png#223,196,223,98",
+     "sprites/digimon-seasarmon.png#446,196,223,98",
+     "sprites/digimon-seasarmon.png#669,196,223,98",
+     "sprites/digimon-seasarmon.png#0,294,223,98",
+     "sprites/digimon-seasarmon.png#223,294,223,98",
+     "sprites/digimon-seasarmon.png#446,294,223,98",
+     "sprites/digimon-seasarmon.png#669,294,223,98"
+    ],
+    "walk": [
+     "sprites/digimon-seasarmon.png#0,392,223,98",
+     "sprites/digimon-seasarmon.png#223,392,223,98",
+     "sprites/digimon-seasarmon.png#446,392,223,98",
+     "sprites/digimon-seasarmon.png#669,392,223,98",
+     "sprites/digimon-seasarmon.png#0,490,223,98",
+     "sprites/digimon-seasarmon.png#223,490,223,98",
+     "sprites/digimon-seasarmon.png#446,490,223,98",
+     "sprites/digimon-seasarmon.png#669,490,223,98"
+    ],
+    "attack": [
+     "sprites/digimon-seasarmon.png#0,588,223,98",
+     "sprites/digimon-seasarmon.png#223,588,223,98",
+     "sprites/digimon-seasarmon.png#446,588,223,98",
+     "sprites/digimon-seasarmon.png#669,588,223,98",
+     "sprites/digimon-seasarmon.png#0,686,223,98",
+     "sprites/digimon-seasarmon.png#223,686,223,98",
+     "sprites/digimon-seasarmon.png#446,686,223,98",
+     "sprites/digimon-seasarmon.png#669,686,223,98",
+     "sprites/digimon-seasarmon.png#0,784,223,98",
+     "sprites/digimon-seasarmon.png#223,784,223,98",
+     "sprites/digimon-seasarmon.png#446,784,223,98",
+     "sprites/digimon-seasarmon.png#669,784,223,98",
+     "sprites/digimon-seasarmon.png#0,882,223,98",
+     "sprites/digimon-seasarmon.png#223,882,223,98",
+     "sprites/digimon-seasarmon.png#446,882,223,98",
+     "sprites/digimon-seasarmon.png#669,882,223,98",
+     "sprites/digimon-seasarmon.png#0,588,223,98"
+    ],
+    "defeat": [
+     "sprites/digimon-seasarmon.png#0,980,223,98",
+     "sprites/digimon-seasarmon.png#223,980,223,98",
+     "sprites/digimon-seasarmon.png#446,980,223,98",
+     "sprites/digimon-seasarmon.png#669,980,223,98",
+     "sprites/digimon-seasarmon.png#0,1078,223,98",
+     "sprites/digimon-seasarmon.png#223,1078,223,98",
+     "sprites/digimon-seasarmon.png#446,1078,223,98",
+     "sprites/digimon-seasarmon.png#669,1078,223,98",
+     "sprites/digimon-seasarmon.png#0,1176,223,98",
+     "sprites/digimon-seasarmon.png#669,1078,223,98",
+     "sprites/digimon-seasarmon.png#0,1176,223,98",
+     "sprites/digimon-seasarmon.png#0,1176,223,98",
+     "sprites/digimon-seasarmon.png#0,1176,223,98",
+     "sprites/digimon-seasarmon.png#0,1176,223,98",
+     "sprites/digimon-seasarmon.png#223,1176,223,98",
+     "sprites/digimon-seasarmon.png#446,1176,223,98",
+     "sprites/digimon-seasarmon.png#669,1176,223,98",
+     "sprites/digimon-seasarmon.png#0,1274,223,98"
     ]
    }
   },
