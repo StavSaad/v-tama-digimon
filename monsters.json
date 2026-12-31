@@ -40870,7 +40870,7 @@
    "id": "v-tama/digimon/titamon",
    "name": "Titamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A titan born from the grudges of Digimon beaten by the Olympos XII, and out for their heads. The skulls on its arms hold the power of its victims and rise as an army of ghosts, so it is called the One-Man Division. Moves: Soul Core Attack, Phantom Blade, Dark Army Pact. More: https://digimon.net/reference_en/detail.php?directory_name=titamon",
    "stats": {
     "power": 41,
@@ -40884,13 +40884,116 @@
     "v-tama/traits/field/celestial-walker"
    ],
    "usual": "legend",
-   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-titamon/idle_1.png"
+     "sprites/digimon-titamon.png#0,0,110,124",
+     "sprites/digimon-titamon.png#0,0,110,124",
+     "sprites/digimon-titamon.png#110,0,110,124",
+     "sprites/digimon-titamon.png#220,0,110,124",
+     "sprites/digimon-titamon.png#330,0,110,124",
+     "sprites/digimon-titamon.png#440,0,110,124",
+     "sprites/digimon-titamon.png#550,0,110,124",
+     "sprites/digimon-titamon.png#550,0,110,124",
+     "sprites/digimon-titamon.png#550,0,110,124",
+     "sprites/digimon-titamon.png#550,0,110,124",
+     "sprites/digimon-titamon.png#660,0,110,124",
+     "sprites/digimon-titamon.png#770,0,110,124",
+     "sprites/digimon-titamon.png#880,0,110,124",
+     "sprites/digimon-titamon.png#0,0,110,124",
+     "sprites/digimon-titamon.png#0,0,110,124",
+     "sprites/digimon-titamon.png#0,0,110,124"
+    ],
+    "walk": [
+     "sprites/digimon-titamon.png#0,124,110,128",
+     "sprites/digimon-titamon.png#110,124,110,128",
+     "sprites/digimon-titamon.png#220,124,110,128",
+     "sprites/digimon-titamon.png#330,124,110,128",
+     "sprites/digimon-titamon.png#440,124,110,128",
+     "sprites/digimon-titamon.png#550,124,110,128",
+     "sprites/digimon-titamon.png#660,124,110,128",
+     "sprites/digimon-titamon.png#770,124,110,128",
+     "sprites/digimon-titamon.png#880,124,110,128",
+     "sprites/digimon-titamon.png#990,124,110,128",
+     "sprites/digimon-titamon.png#1100,124,110,128",
+     "sprites/digimon-titamon.png#1210,124,110,128"
+    ],
+    "attack": [
+     "sprites/digimon-titamon.png#0,252,282,146",
+     "sprites/digimon-titamon.png#282,252,282,146",
+     "sprites/digimon-titamon.png#564,252,282,146",
+     "sprites/digimon-titamon.png#846,252,282,146",
+     "sprites/digimon-titamon.png#1128,252,282,146",
+     "sprites/digimon-titamon.png#1410,252,282,146",
+     "sprites/digimon-titamon.png#0,398,282,146",
+     "sprites/digimon-titamon.png#282,398,282,146",
+     "sprites/digimon-titamon.png#564,398,282,146",
+     "sprites/digimon-titamon.png#846,398,282,146",
+     "sprites/digimon-titamon.png#1128,398,282,146",
+     "sprites/digimon-titamon.png#1410,398,282,146",
+     "sprites/digimon-titamon.png#0,544,282,146",
+     "sprites/digimon-titamon.png#282,544,282,146",
+     "sprites/digimon-titamon.png#564,544,282,146",
+     "sprites/digimon-titamon.png#846,544,282,146",
+     "sprites/digimon-titamon.png#1128,544,282,146",
+     "sprites/digimon-titamon.png#1410,544,282,146",
+     "sprites/digimon-titamon.png#0,690,282,146",
+     "sprites/digimon-titamon.png#0,252,282,146"
+    ],
+    "defeat": [
+     "sprites/digimon-titamon.png#0,836,112,124",
+     "sprites/digimon-titamon.png#112,836,112,124",
+     "sprites/digimon-titamon.png#224,836,112,124",
+     "sprites/digimon-titamon.png#336,836,112,124",
+     "sprites/digimon-titamon.png#448,836,112,124",
+     "sprites/digimon-titamon.png#560,836,112,124",
+     "sprites/digimon-titamon.png#672,836,112,124",
+     "sprites/digimon-titamon.png#784,836,112,124",
+     "sprites/digimon-titamon.png#896,836,112,124",
+     "sprites/digimon-titamon.png#784,836,112,124",
+     "sprites/digimon-titamon.png#1008,836,112,124",
+     "sprites/digimon-titamon.png#1008,836,112,124",
+     "sprites/digimon-titamon.png#1120,836,112,124",
+     "sprites/digimon-titamon.png#1232,836,112,124",
+     "sprites/digimon-titamon.png#1344,836,112,124",
+     "sprites/digimon-titamon.png#1456,836,112,124",
+     "sprites/digimon-titamon.png#1568,836,112,124",
+     "sprites/digimon-titamon.png#1680,836,112,124"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/gracenovamon",
