@@ -4,7 +4,7 @@
    "id": "v-tama/digimon/botamon",
    "name": "Botamon",
    "creator": "v-tama",
-   "version": 18,
+   "version": 19,
    "look": "A newborn covered in dark fuzz over a soft, slimy body. It is far too young to fight, so it scares others off by blowing bubbles. Moves: Acid Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=botamon",
    "stats": {
     "power": 2,
@@ -12,10 +12,8 @@
     "speed": 1
    },
    "traits": [
-    "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nature-spirits",
-    "v-tama/traits/field/nightmare-soldiers",
-    "v-tama/traits/field/virus-busters"
+    "v-tama/traits/field/unknown",
+    "v-tama/traits/attribute/no-data"
    ],
    "usual": "hatchling",
    "art": "cindle",
@@ -104,7 +102,7 @@
    "id": "v-tama/digimon/koromon",
    "name": "Koromon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "What Botamon becomes once it grows and sheds its fuzz. It hops about with plenty of energy, but real battles are still too much for it. Moves: Foam. More: https://digimon.net/reference_en/detail.php?directory_name=koromon",
    "stats": {
     "power": 3,
@@ -112,9 +110,8 @@
     "speed": 3
    },
    "traits": [
-    "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/virus-busters",
-    "v-tama/traits/field/dragons-roar"
+    "v-tama/traits/field/unknown",
+    "v-tama/traits/attribute/no-data"
    ],
    "usual": "toddler",
    "art": "claykin",
@@ -936,7 +933,7 @@
    "id": "v-tama/digimon/nyokimon",
    "name": "Nyokimon",
    "creator": "v-tama",
-   "version": 14,
+   "version": 15,
    "look": "A seed-like newborn with something resembling a Botamon inside its clear skin. Gentle and a bit timid, it startles enemies and then runs. It may grow into a plant or even a dragon. Moves: Seed Cracker. More: https://digimon.net/reference_en/detail.php?directory_name=nyokimon",
    "stats": {
     "power": 1,
@@ -945,7 +942,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/wind-guardians"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1024,7 +1021,7 @@
    "id": "v-tama/digimon/pabumon",
    "name": "Pabumon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "It looks like a plain green bubble but is a living creature full of expressions. Very fragile, it makes swarms of tiny foam copies and sticks enemies down so it can flee. Moves: Adhesive Bubble Blow. More: https://digimon.net/reference_en/detail.php?directory_name=bubbmon",
    "stats": {
     "power": 1,
@@ -1033,7 +1030,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nature-spirits"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1196,7 +1193,7 @@
    "id": "v-tama/digimon/pichimon",
    "name": "Pichimon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A tiny creature from the Net Ocean, driven purely by feeling and always rushing around. It wants to make friends but has not worked out how, and its big red eyes win over nearly everyone. Moves: Bubble Blow. More: https://digimon.net/reference_en/detail.php?directory_name=pitchmon",
    "stats": {
     "power": 2,
@@ -1205,7 +1202,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/deep-savers"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1283,7 +1280,7 @@
    "id": "v-tama/digimon/poyomon",
    "name": "Poyomon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A see-through baby that drifts through the sea like a jellyfish. Its body is the simplest of any known Digimon, so researchers hope it can explain where they all came from. Moves: Acid Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=poyomon",
    "stats": {
     "power": 2,
@@ -1292,8 +1289,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/deep-savers",
-    "v-tama/traits/field/virus-busters"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1378,7 +1374,7 @@
    "id": "v-tama/digimon/yukimibotamon",
    "name": "YukimiBotamon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A white, fluffy relative of Botamon that is cold to the touch. It likes chilly places, hates fire, and breathes air so cold that the moisture sparkles as it falls. Moves: Diamond Dust. More: https://digimon.net/reference_en/detail.php?directory_name=yukimibotamon",
    "stats": {
     "power": 2,
@@ -1387,7 +1383,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/virus-busters"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1470,7 +1466,7 @@
    "id": "v-tama/digimon/chibomon",
    "name": "Chibomon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A small blue dragon baby, friendly and curious. It is weak now, but it could grow into any kind of dragon, which makes tamers and researchers prize it. Moves: Acid Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=chicomon",
    "stats": {
     "power": 2,
@@ -1479,7 +1475,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/dragons-roar"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1656,7 +1652,7 @@
    "id": "v-tama/digimon/pururumon",
    "name": "Pururumon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A wobbly, chubby baby with little fins that are good for scratching but not for flying. It loves sunny days and lying in the grass. Moves: Acid Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=pururumon",
    "stats": {
     "power": 1,
@@ -1664,8 +1660,8 @@
     "speed": 2
    },
    "traits": [
-    "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/wind-guardians"
+    "v-tama/traits/field/unknown",
+    "v-tama/traits/attribute/no-data"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1747,7 +1743,7 @@
    "id": "v-tama/digimon/tsubomon",
    "name": "Tsubomon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "It looks like a seed but is not a plant at all. It bounces across land and water alike, and strong winds can carry it far away. Moves: Acid Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=tsubumon",
    "stats": {
     "power": 1,
@@ -1756,7 +1752,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/deep-savers"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -1831,7 +1827,7 @@
    "id": "v-tama/digimon/jyarimon",
    "name": "Jyarimon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A very rare dragon baby with a naturally hot body and tiny fangs. It is drawn to anything bigger than itself, which is a big reason why so few survive. Moves: Heated Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=jyarimon",
    "stats": {
     "power": 2,
@@ -1840,7 +1836,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/dragons-roar"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -2641,7 +2637,7 @@
    "id": "v-tama/digimon/tsunomon",
    "name": "Tsunumon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A small, furry Digimon with a single horn that hardened from one of Punimon's feelers. It is playful, loves pranks and has no real urge to fight yet. Moves: Acid Bubbles. More: https://digimon.net/reference_en/detail.php?directory_name=tunomon",
    "stats": {
     "power": 3,
@@ -2649,8 +2645,8 @@
     "speed": 3
    },
    "traits": [
-    "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nature-spirits"
+    "v-tama/traits/field/unknown",
+    "v-tama/traits/attribute/no-data"
    ],
    "usual": "toddler",
    "sprites": {
@@ -13600,7 +13596,7 @@
    "id": "v-tama/digimon/kuramon",
    "name": "Kuramon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A mysterious one-eyed creature hatched from people's anger and misuse of the Internet. It multiplies like a virus and causes small network faults. Moves: Glare Eye. More: https://digimon.net/reference_en/detail.php?directory_name=kuramon",
    "stats": {
     "power": 1,
@@ -13609,7 +13605,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nightmare-soldiers"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -17288,7 +17284,7 @@
    "id": "v-tama/digimon/metalkoromon",
    "name": "MetalKoromon",
    "creator": "v-tama",
-   "version": 14,
+   "version": 15,
    "look": "A tiny machine baby with red eyes that sense light. A very simple program makes it scurry towards or away from brightness. It scatters iron dust to confuse enemies. Moves: Jamming Powder. More: https://wikimon.net/Choromon",
    "stats": {
     "power": 1,
@@ -17297,8 +17293,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nightmare-soldiers",
-    "v-tama/traits/field/metal-empire"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -25356,7 +25351,7 @@
    "id": "v-tama/digimon/puttimon",
    "name": "Puttimon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A winged baby from which all angels begin. It cannot tell right from wrong yet and gets into cute mischief, but it brings happiness and good luck. Moves: Angel Dust. More: https://digimon.net/reference_en/detail.php?directory_name=puttimon",
    "stats": {
     "power": 1,
@@ -25365,7 +25360,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/virus-busters"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "sprites": {
@@ -35628,7 +35623,7 @@
    "id": "v-tama/digimon/moonmon",
    "name": "Moonmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A little one like a falling dewdrop, seen only on bright moonlit evenings. It bounces around when it is happy and blows cold, pale blue bubbles. Moves: Moonlight Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=moonmon",
    "stats": {
     "power": 2,
@@ -35637,8 +35632,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nightmare-soldiers",
-    "v-tama/traits/field/astral-sentinel"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
    "secret": true,
@@ -36388,7 +36382,7 @@
    "id": "v-tama/digimon/sunmon",
    "name": "Sunmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A tiny sun with a flame on its head. It is seen only on sunny days, floating about gently and blowing hot, glowing bubbles. Moves: Sunlight Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=sunmon",
    "stats": {
     "power": 3,
@@ -36397,8 +36391,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/virus-busters",
-    "v-tama/traits/field/celestial-walker"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
    "secret": true,
@@ -37679,7 +37672,7 @@
    "id": "v-tama/digimon/ketomon",
    "name": "Ketomon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A slime baby whose big eyes can tell whether another Digimon is good or brutal, so it warns its friends early. Cornered, it bursts into tears that sting like acid. Moves: Poppin' Tear. More: https://digimon.net/reference_en/detail.php?directory_name=ketomon",
    "stats": {
     "power": 1,
@@ -37688,7 +37681,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/metal-empire"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "hatchling",
    "animation": {
@@ -37814,7 +37807,7 @@
    "id": "v-tama/digimon/hopmon",
    "name": "Hopmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A baby dragon covered in scales too tiny to see, so it is tougher than it looks. It has got over its fears and already can't stand anything wicked. It bounces like a rubber ball and hits with its bottom. Moves: Hop Hip. More: https://digimon.net/reference_en/detail.php?directory_name=hopmon",
    "stats": {
     "power": 3,
@@ -37823,7 +37816,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/metal-empire"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
    "animation": {
@@ -39075,7 +39068,7 @@
    "id": "v-tama/digimon/babydmon",
    "name": "Babydmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A baby dragon that was found only recently. Its data holds traces of the Ancient Digimon, so it must be related to a species that is long gone. One careless move near it and it spits hot gas that stings the eyes. Moves: Hot Gas. More: https://digimon.net/reference_en/detail.php?directory_name=babydmon",
    "stats": {
     "power": 3,
@@ -39084,7 +39077,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/dragons-roar"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
    "secret": true,
@@ -42017,7 +42010,7 @@
    "id": "v-tama/digimon/chicchimon",
    "name": "Chicchimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A chick covered in fluffy yellow down. It can't fly yet, so it hops about and beats its little wings as hard as it can. It is always grooming its long crest. In danger it lets out a cry so shrill that it stuns the enemy, and runs. Moves: Sonic Chirp. More: https://digimon.net/reference_en/detail.php?directory_name=chicchimon",
    "stats": {
     "power": 2,
@@ -42026,8 +42019,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/wind-guardians",
-    "v-tama/traits/field/virus-busters"
+    "v-tama/traits/field/wind-guardians"
    ],
    "usual": "toddler",
    "secret": true,
@@ -42061,7 +42053,7 @@
    "id": "v-tama/digimon/dorimon",
    "name": "Dorimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A wild little thing that doesn't want to be tamed. It charges at anyone who comes near, with its hard, pointed ears as horns, but once it is running it can't turn. Moves: Metal Drop. More: https://digimon.net/reference_en/detail.php?directory_name=dorimon",
    "stats": {
     "power": 4,
@@ -42070,7 +42062,7 @@
    },
    "traits": [
     "v-tama/traits/attribute/no-data",
-    "v-tama/traits/field/nature-spirits"
+    "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
    "secret": true,
