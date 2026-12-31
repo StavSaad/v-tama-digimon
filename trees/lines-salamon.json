@@ -121,6 +121,15 @@
     {
      "to": "v-tama/digimon/ophanimon",
      "when": {}
+    },
+    {
+     "to": "v-tama/digimon/mastemon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/ladydevimon"
+      }
+     }
     }
    ]
   },
@@ -169,6 +178,15 @@
        "games": 10
       }
      }
+    },
+    {
+     "to": "v-tama/digimon/mastemon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/angewomon"
+      }
+     }
     }
    ]
   },
@@ -210,6 +228,12 @@
   },
   {
    "m": "v-tama/digimon/ophanimon-fm",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/mastemon",
    "level": "legend",
    "hours": null,
    "next": []
