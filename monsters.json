@@ -41276,7 +41276,7 @@
    "id": "v-tama/digimon/muchomon",
    "name": "Muchomon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "A bird from the warm south that can't fly, just like Penmon. It is always cheerful, dances to samba and is very proud of its bright colours. Moves: Tropical Beak. More: https://digimon.net/reference_en/detail.php?directory_name=muchomon",
    "stats": {
     "power": 6,
@@ -41289,10 +41289,38 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -41313,6 +41341,59 @@
      "sprites/digimon-muchomon.png#136,0,68,60",
      "sprites/digimon-muchomon.png#68,0,68,60",
      "sprites/digimon-muchomon.png#68,0,68,60"
+    ],
+    "walk": [
+     "sprites/digimon-muchomon.png#0,60,154,81",
+     "sprites/digimon-muchomon.png#154,60,154,81",
+     "sprites/digimon-muchomon.png#308,60,154,81",
+     "sprites/digimon-muchomon.png#462,60,154,81",
+     "sprites/digimon-muchomon.png#616,60,154,81",
+     "sprites/digimon-muchomon.png#770,60,154,81",
+     "sprites/digimon-muchomon.png#924,60,154,81",
+     "sprites/digimon-muchomon.png#0,141,154,81",
+     "sprites/digimon-muchomon.png#154,141,154,81",
+     "sprites/digimon-muchomon.png#308,141,154,81",
+     "sprites/digimon-muchomon.png#462,141,154,81",
+     "sprites/digimon-muchomon.png#616,141,154,81"
+    ],
+    "attack": [
+     "sprites/digimon-muchomon.png#0,222,154,81",
+     "sprites/digimon-muchomon.png#154,222,154,81",
+     "sprites/digimon-muchomon.png#308,222,154,81",
+     "sprites/digimon-muchomon.png#462,222,154,81",
+     "sprites/digimon-muchomon.png#616,222,154,81",
+     "sprites/digimon-muchomon.png#770,222,154,81",
+     "sprites/digimon-muchomon.png#924,222,154,81",
+     "sprites/digimon-muchomon.png#0,303,154,81",
+     "sprites/digimon-muchomon.png#154,303,154,81",
+     "sprites/digimon-muchomon.png#308,303,154,81",
+     "sprites/digimon-muchomon.png#462,303,154,81",
+     "sprites/digimon-muchomon.png#616,303,154,81",
+     "sprites/digimon-muchomon.png#770,303,154,81",
+     "sprites/digimon-muchomon.png#924,303,154,81",
+     "sprites/digimon-muchomon.png#0,384,154,81",
+     "sprites/digimon-muchomon.png#154,384,154,81",
+     "sprites/digimon-muchomon.png#0,222,154,81"
+    ],
+    "defeat": [
+     "sprites/digimon-muchomon.png#0,465,154,81",
+     "sprites/digimon-muchomon.png#154,465,154,81",
+     "sprites/digimon-muchomon.png#308,465,154,81",
+     "sprites/digimon-muchomon.png#462,465,154,81",
+     "sprites/digimon-muchomon.png#616,465,154,81",
+     "sprites/digimon-muchomon.png#770,465,154,81",
+     "sprites/digimon-muchomon.png#924,465,154,81",
+     "sprites/digimon-muchomon.png#0,546,154,81",
+     "sprites/digimon-muchomon.png#154,546,154,81",
+     "sprites/digimon-muchomon.png#308,546,154,81",
+     "sprites/digimon-muchomon.png#462,546,154,81",
+     "sprites/digimon-muchomon.png#462,546,154,81",
+     "sprites/digimon-muchomon.png#462,546,154,81",
+     "sprites/digimon-muchomon.png#616,546,154,81",
+     "sprites/digimon-muchomon.png#770,546,154,81",
+     "sprites/digimon-muchomon.png#924,546,154,81",
+     "sprites/digimon-muchomon.png#0,627,154,81",
+     "sprites/digimon-muchomon.png#154,627,154,81"
     ]
    }
   },
@@ -41580,7 +41661,7 @@
    "id": "v-tama/digimon/penmon",
    "name": "Penmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "A friendly penguin found in a computer at an Antarctic base. It waddles along behind people and can't fly, but it slides over ice on its belly at great speed and swims very well. Moves: Super Slap. More: https://digimon.net/reference_en/detail.php?directory_name=penmon",
    "stats": {
     "power": 5,
@@ -41593,10 +41674,38 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -41617,6 +41726,59 @@
      "sprites/digimon-penmon.png#138,0,69,61",
      "sprites/digimon-penmon.png#69,0,69,61",
      "sprites/digimon-penmon.png#69,0,69,61"
+    ],
+    "walk": [
+     "sprites/digimon-penmon.png#0,61,139,82",
+     "sprites/digimon-penmon.png#139,61,139,82",
+     "sprites/digimon-penmon.png#278,61,139,82",
+     "sprites/digimon-penmon.png#417,61,139,82",
+     "sprites/digimon-penmon.png#556,61,139,82",
+     "sprites/digimon-penmon.png#695,61,139,82",
+     "sprites/digimon-penmon.png#834,61,139,82",
+     "sprites/digimon-penmon.png#0,143,139,82",
+     "sprites/digimon-penmon.png#139,143,139,82",
+     "sprites/digimon-penmon.png#278,143,139,82",
+     "sprites/digimon-penmon.png#417,143,139,82",
+     "sprites/digimon-penmon.png#556,143,139,82"
+    ],
+    "attack": [
+     "sprites/digimon-penmon.png#0,225,139,82",
+     "sprites/digimon-penmon.png#139,225,139,82",
+     "sprites/digimon-penmon.png#278,225,139,82",
+     "sprites/digimon-penmon.png#417,225,139,82",
+     "sprites/digimon-penmon.png#556,225,139,82",
+     "sprites/digimon-penmon.png#695,225,139,82",
+     "sprites/digimon-penmon.png#834,225,139,82",
+     "sprites/digimon-penmon.png#0,307,139,82",
+     "sprites/digimon-penmon.png#139,307,139,82",
+     "sprites/digimon-penmon.png#278,307,139,82",
+     "sprites/digimon-penmon.png#417,307,139,82",
+     "sprites/digimon-penmon.png#556,307,139,82",
+     "sprites/digimon-penmon.png#695,307,139,82",
+     "sprites/digimon-penmon.png#834,307,139,82",
+     "sprites/digimon-penmon.png#0,389,139,82",
+     "sprites/digimon-penmon.png#139,389,139,82",
+     "sprites/digimon-penmon.png#0,225,139,82"
+    ],
+    "defeat": [
+     "sprites/digimon-penmon.png#0,471,139,82",
+     "sprites/digimon-penmon.png#139,471,139,82",
+     "sprites/digimon-penmon.png#278,471,139,82",
+     "sprites/digimon-penmon.png#417,471,139,82",
+     "sprites/digimon-penmon.png#556,471,139,82",
+     "sprites/digimon-penmon.png#695,471,139,82",
+     "sprites/digimon-penmon.png#834,471,139,82",
+     "sprites/digimon-penmon.png#0,553,139,82",
+     "sprites/digimon-penmon.png#139,553,139,82",
+     "sprites/digimon-penmon.png#278,553,139,82",
+     "sprites/digimon-penmon.png#417,553,139,82",
+     "sprites/digimon-penmon.png#417,553,139,82",
+     "sprites/digimon-penmon.png#417,553,139,82",
+     "sprites/digimon-penmon.png#556,553,139,82",
+     "sprites/digimon-penmon.png#695,553,139,82",
+     "sprites/digimon-penmon.png#834,553,139,82",
+     "sprites/digimon-penmon.png#0,635,139,82",
+     "sprites/digimon-penmon.png#139,635,139,82"
     ]
    }
   },
