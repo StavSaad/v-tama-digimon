@@ -10866,7 +10866,7 @@
    "id": "v-tama/digimon/rosemon-bm",
    "name": "Rosemon: Burst Mode",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "Rosemon at the very limit of her power for a short time, glowing with love and beauty. She fights with blown kisses and shining jewels. Moves: Charité, Aguichant Lèvres, Tifaret. More: https://digimon.net/reference_en/detail.php?directory_name=rosemonburstmode",
    "stats": {
     "power": 33,
@@ -10881,7 +10881,6 @@
    "usual": "me/level/2i3izf",
    "sprites": {
     "walk": [
-     "sprites/digimon-rosemon-bm.png#0,416,895,208",
      "sprites/digimon-rosemon-bm.png#895,416,895,208",
      "sprites/digimon-rosemon-bm.png#1790,416,895,208",
      "sprites/digimon-rosemon-bm.png#2685,416,895,208",
@@ -10890,10 +10889,15 @@
      "sprites/digimon-rosemon-bm.png#5370,416,895,208",
      "sprites/digimon-rosemon-bm.png#6265,416,895,208",
      "sprites/digimon-rosemon-bm.png#0,624,895,208",
-     "sprites/digimon-rosemon-bm.png#895,624,895,208"
+     "sprites/digimon-rosemon-bm.png#895,624,895,208",
+     "sprites/digimon-rosemon-bm.png#1790,624,895,208"
     ],
     "attack": [
-     "sprites/digimon-rosemon-bm.png#0,832,895,208",
+     "sprites/digimon-rosemon-bm.png#2685,624,895,208",
+     "sprites/digimon-rosemon-bm.png#3580,624,895,208",
+     "sprites/digimon-rosemon-bm.png#4475,624,895,208",
+     "sprites/digimon-rosemon-bm.png#5370,624,895,208",
+     "sprites/digimon-rosemon-bm.png#6265,624,895,208",
      "sprites/digimon-rosemon-bm.png#0,832,895,208",
      "sprites/digimon-rosemon-bm.png#895,832,895,208",
      "sprites/digimon-rosemon-bm.png#1790,832,895,208",
@@ -10904,13 +10908,14 @@
      "sprites/digimon-rosemon-bm.png#6265,832,895,208",
      "sprites/digimon-rosemon-bm.png#0,1040,895,208",
      "sprites/digimon-rosemon-bm.png#895,1040,895,208",
-     "sprites/digimon-rosemon-bm.png#1790,1040,895,208",
+     "sprites/digimon-rosemon-bm.png#1790,1040,895,208"
+    ],
+    "defeat": [
      "sprites/digimon-rosemon-bm.png#2685,1040,895,208",
      "sprites/digimon-rosemon-bm.png#3580,1040,895,208",
      "sprites/digimon-rosemon-bm.png#4475,1040,895,208",
-     "sprites/digimon-rosemon-bm.png#5370,1040,895,208"
-    ],
-    "defeat": [
+     "sprites/digimon-rosemon-bm.png#5370,1040,895,208",
+     "sprites/digimon-rosemon-bm.png#6265,1040,895,208",
      "sprites/digimon-rosemon-bm.png#0,1248,895,208",
      "sprites/digimon-rosemon-bm.png#895,1248,895,208",
      "sprites/digimon-rosemon-bm.png#1790,1248,895,208",
@@ -10924,14 +10929,9 @@
      "sprites/digimon-rosemon-bm.png#1790,1456,895,208",
      "sprites/digimon-rosemon-bm.png#2685,1456,895,208",
      "sprites/digimon-rosemon-bm.png#3580,1456,895,208",
-     "sprites/digimon-rosemon-bm.png#3580,1456,895,208",
-     "sprites/digimon-rosemon-bm.png#3580,1456,895,208",
      "sprites/digimon-rosemon-bm.png#4475,1456,895,208",
      "sprites/digimon-rosemon-bm.png#5370,1456,895,208",
-     "sprites/digimon-rosemon-bm.png#6265,1456,895,208",
-     "sprites/digimon-rosemon-bm.png#0,1664,895,208",
-     "sprites/digimon-rosemon-bm.png#895,1664,895,208",
-     "sprites/digimon-rosemon-bm.png#1790,1664,895,208"
+     "sprites/digimon-rosemon-bm.png#6265,1456,895,208"
     ],
     "idle": [
      "sprites/digimon-rosemon-bm.png#0,0,895,208",
@@ -10940,9 +10940,6 @@
      "sprites/digimon-rosemon-bm.png#2685,0,895,208",
      "sprites/digimon-rosemon-bm.png#3580,0,895,208",
      "sprites/digimon-rosemon-bm.png#4475,0,895,208",
-     "sprites/digimon-rosemon-bm.png#4475,0,895,208",
-     "sprites/digimon-rosemon-bm.png#5370,0,895,208",
-     "sprites/digimon-rosemon-bm.png#5370,0,895,208",
      "sprites/digimon-rosemon-bm.png#5370,0,895,208",
      "sprites/digimon-rosemon-bm.png#6265,0,895,208",
      "sprites/digimon-rosemon-bm.png#0,208,895,208",
@@ -10950,7 +10947,10 @@
      "sprites/digimon-rosemon-bm.png#1790,208,895,208",
      "sprites/digimon-rosemon-bm.png#2685,208,895,208",
      "sprites/digimon-rosemon-bm.png#3580,208,895,208",
-     "sprites/digimon-rosemon-bm.png#4475,208,895,208"
+     "sprites/digimon-rosemon-bm.png#4475,208,895,208",
+     "sprites/digimon-rosemon-bm.png#5370,208,895,208",
+     "sprites/digimon-rosemon-bm.png#6265,208,895,208",
+     "sprites/digimon-rosemon-bm.png#0,416,895,208"
     ]
    }
   },
