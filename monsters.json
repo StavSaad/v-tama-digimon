@@ -42056,7 +42056,7 @@
    "id": "v-tama/digimon/sorcermon",
    "name": "Sorcermon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A friend of Wizardmon from the magic world of Witchelny. It uses the magic of light and ice, and can heal wounds with a prayer. Moves: Crystal Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=sorcerimon",
    "stats": {
     "power": 10,
@@ -42071,10 +42071,38 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -42095,6 +42123,60 @@
      "sprites/digimon-sorcermon.png#150,0,75,79",
      "sprites/digimon-sorcermon.png#75,0,75,79",
      "sprites/digimon-sorcermon.png#75,0,75,79"
+    ],
+    "walk": [
+     "sprites/digimon-sorcermon.png#0,79,321,120",
+     "sprites/digimon-sorcermon.png#321,79,321,120",
+     "sprites/digimon-sorcermon.png#642,79,321,120",
+     "sprites/digimon-sorcermon.png#963,79,321,120",
+     "sprites/digimon-sorcermon.png#0,199,321,120",
+     "sprites/digimon-sorcermon.png#321,199,321,120",
+     "sprites/digimon-sorcermon.png#642,199,321,120",
+     "sprites/digimon-sorcermon.png#963,199,321,120",
+     "sprites/digimon-sorcermon.png#0,319,321,120",
+     "sprites/digimon-sorcermon.png#321,319,321,120",
+     "sprites/digimon-sorcermon.png#642,319,321,120",
+     "sprites/digimon-sorcermon.png#963,319,321,120"
+    ],
+    "attack": [
+     "sprites/digimon-sorcermon.png#0,439,321,120",
+     "sprites/digimon-sorcermon.png#321,439,321,120",
+     "sprites/digimon-sorcermon.png#642,439,321,120",
+     "sprites/digimon-sorcermon.png#963,439,321,120",
+     "sprites/digimon-sorcermon.png#0,559,321,120",
+     "sprites/digimon-sorcermon.png#321,559,321,120",
+     "sprites/digimon-sorcermon.png#642,559,321,120",
+     "sprites/digimon-sorcermon.png#963,559,321,120",
+     "sprites/digimon-sorcermon.png#0,679,321,120",
+     "sprites/digimon-sorcermon.png#321,679,321,120",
+     "sprites/digimon-sorcermon.png#642,679,321,120",
+     "sprites/digimon-sorcermon.png#963,679,321,120",
+     "sprites/digimon-sorcermon.png#0,799,321,120",
+     "sprites/digimon-sorcermon.png#321,799,321,120",
+     "sprites/digimon-sorcermon.png#642,799,321,120",
+     "sprites/digimon-sorcermon.png#963,799,321,120",
+     "sprites/digimon-sorcermon.png#0,919,321,120",
+     "sprites/digimon-sorcermon.png#0,439,321,120"
+    ],
+    "defeat": [
+     "sprites/digimon-sorcermon.png#0,1039,321,120",
+     "sprites/digimon-sorcermon.png#321,1039,321,120",
+     "sprites/digimon-sorcermon.png#642,1039,321,120",
+     "sprites/digimon-sorcermon.png#963,1039,321,120",
+     "sprites/digimon-sorcermon.png#0,1159,321,120",
+     "sprites/digimon-sorcermon.png#321,1159,321,120",
+     "sprites/digimon-sorcermon.png#642,1159,321,120",
+     "sprites/digimon-sorcermon.png#963,1159,321,120",
+     "sprites/digimon-sorcermon.png#0,1279,321,120",
+     "sprites/digimon-sorcermon.png#0,1279,321,120",
+     "sprites/digimon-sorcermon.png#0,1279,321,120",
+     "sprites/digimon-sorcermon.png#0,1279,321,120",
+     "sprites/digimon-sorcermon.png#0,1279,321,120",
+     "sprites/digimon-sorcermon.png#0,1279,321,120",
+     "sprites/digimon-sorcermon.png#321,1279,321,120",
+     "sprites/digimon-sorcermon.png#642,1279,321,120",
+     "sprites/digimon-sorcermon.png#963,1279,321,120",
+     "sprites/digimon-sorcermon.png#0,1399,321,120"
     ]
    }
   },
@@ -42371,7 +42453,7 @@
    "id": "v-tama/digimon/wizardmon",
    "name": "Wizardmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "A wizard from another world, Witchelny, who came to train and become a great one. It has mastered the magic of fire and earth. It likes mischief, but it is shy and always hides its face. Moves: Thunder Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=wizarmon",
    "stats": {
     "power": 11,
@@ -42384,10 +42466,38 @@
     "v-tama/traits/field/nightmare-soldiers"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
@@ -42408,6 +42518,60 @@
      "sprites/digimon-wizardmon.png#164,0,82,78",
      "sprites/digimon-wizardmon.png#82,0,82,78",
      "sprites/digimon-wizardmon.png#82,0,82,78"
+    ],
+    "walk": [
+     "sprites/digimon-wizardmon.png#0,78,272,104",
+     "sprites/digimon-wizardmon.png#272,78,272,104",
+     "sprites/digimon-wizardmon.png#544,78,272,104",
+     "sprites/digimon-wizardmon.png#816,78,272,104",
+     "sprites/digimon-wizardmon.png#0,182,272,104",
+     "sprites/digimon-wizardmon.png#272,182,272,104",
+     "sprites/digimon-wizardmon.png#544,182,272,104",
+     "sprites/digimon-wizardmon.png#816,182,272,104",
+     "sprites/digimon-wizardmon.png#0,286,272,104",
+     "sprites/digimon-wizardmon.png#272,286,272,104",
+     "sprites/digimon-wizardmon.png#544,286,272,104",
+     "sprites/digimon-wizardmon.png#816,286,272,104"
+    ],
+    "attack": [
+     "sprites/digimon-wizardmon.png#0,390,272,104",
+     "sprites/digimon-wizardmon.png#272,390,272,104",
+     "sprites/digimon-wizardmon.png#544,390,272,104",
+     "sprites/digimon-wizardmon.png#816,390,272,104",
+     "sprites/digimon-wizardmon.png#0,494,272,104",
+     "sprites/digimon-wizardmon.png#272,494,272,104",
+     "sprites/digimon-wizardmon.png#544,494,272,104",
+     "sprites/digimon-wizardmon.png#816,494,272,104",
+     "sprites/digimon-wizardmon.png#0,598,272,104",
+     "sprites/digimon-wizardmon.png#272,598,272,104",
+     "sprites/digimon-wizardmon.png#544,598,272,104",
+     "sprites/digimon-wizardmon.png#816,598,272,104",
+     "sprites/digimon-wizardmon.png#0,702,272,104",
+     "sprites/digimon-wizardmon.png#272,702,272,104",
+     "sprites/digimon-wizardmon.png#544,702,272,104",
+     "sprites/digimon-wizardmon.png#816,702,272,104",
+     "sprites/digimon-wizardmon.png#0,806,272,104",
+     "sprites/digimon-wizardmon.png#0,390,272,104"
+    ],
+    "defeat": [
+     "sprites/digimon-wizardmon.png#0,910,272,104",
+     "sprites/digimon-wizardmon.png#272,910,272,104",
+     "sprites/digimon-wizardmon.png#544,910,272,104",
+     "sprites/digimon-wizardmon.png#816,910,272,104",
+     "sprites/digimon-wizardmon.png#0,1014,272,104",
+     "sprites/digimon-wizardmon.png#272,1014,272,104",
+     "sprites/digimon-wizardmon.png#544,1014,272,104",
+     "sprites/digimon-wizardmon.png#816,1014,272,104",
+     "sprites/digimon-wizardmon.png#0,1118,272,104",
+     "sprites/digimon-wizardmon.png#0,1118,272,104",
+     "sprites/digimon-wizardmon.png#0,1118,272,104",
+     "sprites/digimon-wizardmon.png#0,1118,272,104",
+     "sprites/digimon-wizardmon.png#0,1118,272,104",
+     "sprites/digimon-wizardmon.png#0,1118,272,104",
+     "sprites/digimon-wizardmon.png#272,1118,272,104",
+     "sprites/digimon-wizardmon.png#544,1118,272,104",
+     "sprites/digimon-wizardmon.png#816,1118,272,104",
+     "sprites/digimon-wizardmon.png#0,1222,272,104"
     ]
    }
   },
