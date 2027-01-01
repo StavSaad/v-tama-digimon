@@ -2347,7 +2347,7 @@
    "id": "v-tama/digimon/rizegreymon",
    "name": "RizeGreymon",
    "creator": "v-tama",
-   "version": 14,
+   "version": 16,
    "look": "A flying cyborg with an enormous revolver for a left arm. Each shot is so violent that it can normally fire only one at a time, and it backs this up with beam cannons in its wings and chest. Moves: Trident Revolver, Rising Destroyer, Solid Strike. More: https://digimon.net/reference_en/detail.php?directory_name=rizegreymon",
    "stats": {
     "power": 30,
@@ -2361,22 +2361,115 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-rizegreymon.png#0,0,105,134",
-     "sprites/digimon-rizegreymon.png#105,0,105,134",
-     "sprites/digimon-rizegreymon.png#210,0,105,134",
-     "sprites/digimon-rizegreymon.png#315,0,105,134",
-     "sprites/digimon-rizegreymon.png#420,0,105,134",
-     "sprites/digimon-rizegreymon.png#315,0,105,134",
-     "sprites/digimon-rizegreymon.png#210,0,105,134",
-     "sprites/digimon-rizegreymon.png#105,0,105,134"
+     "sprites/digimon-rizegreymon.png#0,0,414,138",
+     "sprites/digimon-rizegreymon.png#414,0,414,138",
+     "sprites/digimon-rizegreymon.png#0,0,414,138",
+     "sprites/digimon-rizegreymon.png#828,0,414,138",
+     "sprites/digimon-rizegreymon.png#1242,0,414,138",
+     "sprites/digimon-rizegreymon.png#1656,0,414,138",
+     "sprites/digimon-rizegreymon.png#2070,0,414,138",
+     "sprites/digimon-rizegreymon.png#2484,0,414,138",
+     "sprites/digimon-rizegreymon.png#2898,0,414,138",
+     "sprites/digimon-rizegreymon.png#0,138,414,138",
+     "sprites/digimon-rizegreymon.png#414,138,414,138",
+     "sprites/digimon-rizegreymon.png#828,138,414,138",
+     "sprites/digimon-rizegreymon.png#1242,138,414,138",
+     "sprites/digimon-rizegreymon.png#1656,138,414,138",
+     "sprites/digimon-rizegreymon.png#2070,138,414,138",
+     "sprites/digimon-rizegreymon.png#2484,138,414,138"
+    ],
+    "walk": [
+     "sprites/digimon-rizegreymon.png#0,276,414,138",
+     "sprites/digimon-rizegreymon.png#414,276,414,138",
+     "sprites/digimon-rizegreymon.png#828,276,414,138",
+     "sprites/digimon-rizegreymon.png#1242,276,414,138",
+     "sprites/digimon-rizegreymon.png#1656,276,414,138",
+     "sprites/digimon-rizegreymon.png#2070,276,414,138",
+     "sprites/digimon-rizegreymon.png#2484,276,414,138",
+     "sprites/digimon-rizegreymon.png#2898,276,414,138",
+     "sprites/digimon-rizegreymon.png#0,414,414,138",
+     "sprites/digimon-rizegreymon.png#414,414,414,138",
+     "sprites/digimon-rizegreymon.png#828,414,414,138",
+     "sprites/digimon-rizegreymon.png#1242,414,414,138"
+    ],
+    "attack": [
+     "sprites/digimon-rizegreymon.png#0,552,414,138",
+     "sprites/digimon-rizegreymon.png#414,552,414,138",
+     "sprites/digimon-rizegreymon.png#828,552,414,138",
+     "sprites/digimon-rizegreymon.png#1242,552,414,138",
+     "sprites/digimon-rizegreymon.png#1656,552,414,138",
+     "sprites/digimon-rizegreymon.png#2070,552,414,138",
+     "sprites/digimon-rizegreymon.png#2484,552,414,138",
+     "sprites/digimon-rizegreymon.png#2898,552,414,138",
+     "sprites/digimon-rizegreymon.png#0,690,414,138",
+     "sprites/digimon-rizegreymon.png#414,690,414,138",
+     "sprites/digimon-rizegreymon.png#828,690,414,138",
+     "sprites/digimon-rizegreymon.png#1242,690,414,138",
+     "sprites/digimon-rizegreymon.png#1656,690,414,138",
+     "sprites/digimon-rizegreymon.png#2070,690,414,138",
+     "sprites/digimon-rizegreymon.png#2484,690,414,138",
+     "sprites/digimon-rizegreymon.png#2898,690,414,138",
+     "sprites/digimon-rizegreymon.png#0,828,414,138",
+     "sprites/digimon-rizegreymon.png#414,828,414,138",
+     "sprites/digimon-rizegreymon.png#828,828,414,138",
+     "sprites/digimon-rizegreymon.png#1242,828,414,138",
+     "sprites/digimon-rizegreymon.png#0,552,414,138"
+    ],
+    "defeat": [
+     "sprites/digimon-rizegreymon.png#0,966,414,138",
+     "sprites/digimon-rizegreymon.png#414,966,414,138",
+     "sprites/digimon-rizegreymon.png#828,966,414,138",
+     "sprites/digimon-rizegreymon.png#1242,966,414,138",
+     "sprites/digimon-rizegreymon.png#1656,966,414,138",
+     "sprites/digimon-rizegreymon.png#2070,966,414,138",
+     "sprites/digimon-rizegreymon.png#2484,966,414,138",
+     "sprites/digimon-rizegreymon.png#2898,966,414,138",
+     "sprites/digimon-rizegreymon.png#0,1104,414,138",
+     "sprites/digimon-rizegreymon.png#0,1104,414,138",
+     "sprites/digimon-rizegreymon.png#0,1104,414,138",
+     "sprites/digimon-rizegreymon.png#0,1104,414,138",
+     "sprites/digimon-rizegreymon.png#0,1104,414,138",
+     "sprites/digimon-rizegreymon.png#414,1104,414,138",
+     "sprites/digimon-rizegreymon.png#828,1104,414,138",
+     "sprites/digimon-rizegreymon.png#1242,1104,414,138",
+     "sprites/digimon-rizegreymon.png#1656,1104,414,138",
+     "sprites/digimon-rizegreymon.png#2070,1104,414,138"
     ]
    }
   },
