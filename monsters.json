@@ -30919,6 +30919,128 @@
    }
   },
   {
+   "id": "v-tama/digimon/aegiochusmon-blue",
+   "name": "Aegiochusmon: Blue",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Aegiochusmon drawing on cyborg data, which gathers in its upper body around the crystal in its chest. Its giant left arm locks on to a target and never misses, and can even come off and chase a foe by itself. Moves: Penetra-laser, Wing Cutter, Powered Ignition. More: https://digimon.net/reference_en/detail.php?directory_name=aegiochusmon%3Ablue",
+   "stats": {
+    "power": 23,
+    "guard": 17,
+    "speed": 16
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/metal-empire",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "elder",
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
+   "sprites": {
+    "walk": [
+     "sprites/digimon-aegiochusmon-blue.png#0,576,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,576,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,576,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,720,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,720,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,720,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,864,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,864,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,864,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1008,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,1008,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,1008,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1152,316,144"
+    ],
+    "attack": [
+     "sprites/digimon-aegiochusmon-blue.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,1296,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1440,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,1440,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1584,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,1584,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1728,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,1728,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1872,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,1872,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,2016,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,2016,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,2160,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,2160,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,2304,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,2304,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,2448,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,2448,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,2592,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,2592,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,2736,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#524,2736,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,1296,524,144"
+    ],
+    "defeat": [
+     "sprites/digimon-aegiochusmon-blue.png#0,2880,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,2880,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,2880,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,3024,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,3024,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,3024,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,3168,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,3168,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,3168,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,3312,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,3312,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,3312,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,3312,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,3456,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,3456,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,3456,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,3600,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,3600,316,144"
+    ],
+    "idle": [
+     "sprites/digimon-aegiochusmon-blue.png#0,0,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,0,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,0,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,0,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,0,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,144,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,144,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,144,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,288,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,288,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#632,288,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#0,432,316,144",
+     "sprites/digimon-aegiochusmon-blue.png#316,432,316,144"
+    ]
+   }
+  },
+  {
    "id": "v-tama/digimon/sistermon-noir",
    "name": "Sistermon Noir",
    "creator": "v-tama",
