@@ -117,6 +117,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/tigervespamon",
+     "when": {
+      "winsMin": 12
+     }
+    },
+    {
      "to": "v-tama/digimon/imperialdramon-dm-black",
      "when": {
       "mistakesMin": 3
@@ -265,6 +271,12 @@
   {
    "m": "v-tama/digimon/arukenimon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/tigervespamon",
+   "level": "legend",
    "hours": null,
    "next": []
   }
