@@ -237,7 +237,7 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/gaiomon-itto",
+     "to": "v-tama/digimon/gaiomon",
      "when": {
       "recent": [
        {
@@ -249,7 +249,7 @@
      }
     },
     {
-     "to": "v-tama/digimon/gaiomon-itto",
+     "to": "v-tama/digimon/gaiomon",
      "when": {
       "recent": [
        {
@@ -258,15 +258,6 @@
         "lives": 3
        }
       ]
-     }
-    },
-    {
-     "to": "v-tama/digimon/gaiomon",
-     "when": {
-      "rate": {
-       "min": 70,
-       "games": 10
-      }
      }
     },
     {
@@ -445,11 +436,18 @@
    "m": "v-tama/digimon/gaiomon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/gaiomon-itto",
+     "when": {
+      "bondMin": 100
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/gaiomon-itto",
-   "level": "legend",
+   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }
