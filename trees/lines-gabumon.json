@@ -80,6 +80,15 @@
      }
     },
     {
+     "to": "v-tama/digimon/cresgarurumon",
+     "when": {
+      "rate": {
+       "min": 80,
+       "games": 10
+      }
+     }
+    },
+    {
      "to": "v-tama/digimon/zeedgarurumon",
      "when": {
       "winsMin": 10
@@ -247,6 +256,12 @@
      }
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/cresgarurumon",
+   "level": "legend",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
