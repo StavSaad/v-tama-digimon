@@ -39532,7 +39532,7 @@
    "id": "v-tama/digimon/saberleomon",
    "name": "SaberLeomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A huge ancient lion that runs at the speed of sound. It may be a Leomon gone wild. It shoots the poisoned hairs of its mane and tears with giant fangs and claws. Moves: Howling Crusher, Infinity Arrow. More: https://digimon.net/reference_en/detail.php?directory_name=saberleomon",
    "stats": {
     "power": 31,
@@ -39545,22 +39545,125 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 16
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-saberleomon.png#0,0,108,103",
-     "sprites/digimon-saberleomon.png#108,0,108,103",
-     "sprites/digimon-saberleomon.png#216,0,108,103",
-     "sprites/digimon-saberleomon.png#324,0,108,103",
-     "sprites/digimon-saberleomon.png#432,0,108,103",
-     "sprites/digimon-saberleomon.png#324,0,108,103",
-     "sprites/digimon-saberleomon.png#216,0,108,103",
-     "sprites/digimon-saberleomon.png#108,0,108,103"
+     "sprites/digimon-saberleomon.png#0,0,558,118",
+     "sprites/digimon-saberleomon.png#558,0,558,118",
+     "sprites/digimon-saberleomon.png#1116,0,558,118",
+     "sprites/digimon-saberleomon.png#1674,0,558,118",
+     "sprites/digimon-saberleomon.png#2232,0,558,118",
+     "sprites/digimon-saberleomon.png#2790,0,558,118",
+     "sprites/digimon-saberleomon.png#3348,0,558,118",
+     "sprites/digimon-saberleomon.png#3906,0,558,118",
+     "sprites/digimon-saberleomon.png#0,118,558,118",
+     "sprites/digimon-saberleomon.png#558,118,558,118",
+     "sprites/digimon-saberleomon.png#1116,118,558,118",
+     "sprites/digimon-saberleomon.png#1674,118,558,118",
+     "sprites/digimon-saberleomon.png#2232,118,558,118",
+     "sprites/digimon-saberleomon.png#2790,118,558,118",
+     "sprites/digimon-saberleomon.png#3348,118,558,118",
+     "sprites/digimon-saberleomon.png#3906,118,558,118"
+    ],
+    "walk": [
+     "sprites/digimon-saberleomon.png#0,236,558,118",
+     "sprites/digimon-saberleomon.png#558,236,558,118",
+     "sprites/digimon-saberleomon.png#1116,236,558,118",
+     "sprites/digimon-saberleomon.png#1674,236,558,118",
+     "sprites/digimon-saberleomon.png#2232,236,558,118",
+     "sprites/digimon-saberleomon.png#2790,236,558,118",
+     "sprites/digimon-saberleomon.png#3348,236,558,118",
+     "sprites/digimon-saberleomon.png#3906,236,558,118",
+     "sprites/digimon-saberleomon.png#0,354,558,118",
+     "sprites/digimon-saberleomon.png#558,354,558,118",
+     "sprites/digimon-saberleomon.png#1116,354,558,118",
+     "sprites/digimon-saberleomon.png#1674,354,558,118",
+     "sprites/digimon-saberleomon.png#2232,354,558,118",
+     "sprites/digimon-saberleomon.png#2790,354,558,118",
+     "sprites/digimon-saberleomon.png#3348,354,558,118",
+     "sprites/digimon-saberleomon.png#3906,354,558,118",
+     "sprites/digimon-saberleomon.png#0,472,558,118",
+     "sprites/digimon-saberleomon.png#558,472,558,118"
+    ],
+    "attack": [
+     "sprites/digimon-saberleomon.png#0,590,558,118",
+     "sprites/digimon-saberleomon.png#558,590,558,118",
+     "sprites/digimon-saberleomon.png#1116,590,558,118",
+     "sprites/digimon-saberleomon.png#1674,590,558,118",
+     "sprites/digimon-saberleomon.png#2232,590,558,118",
+     "sprites/digimon-saberleomon.png#2790,590,558,118",
+     "sprites/digimon-saberleomon.png#3348,590,558,118",
+     "sprites/digimon-saberleomon.png#3906,590,558,118",
+     "sprites/digimon-saberleomon.png#0,708,558,118",
+     "sprites/digimon-saberleomon.png#558,708,558,118",
+     "sprites/digimon-saberleomon.png#1116,708,558,118",
+     "sprites/digimon-saberleomon.png#1674,708,558,118",
+     "sprites/digimon-saberleomon.png#2232,708,558,118",
+     "sprites/digimon-saberleomon.png#2790,708,558,118",
+     "sprites/digimon-saberleomon.png#3348,708,558,118",
+     "sprites/digimon-saberleomon.png#3906,708,558,118",
+     "sprites/digimon-saberleomon.png#0,826,558,118",
+     "sprites/digimon-saberleomon.png#558,826,558,118",
+     "sprites/digimon-saberleomon.png#1116,826,558,118",
+     "sprites/digimon-saberleomon.png#1674,826,558,118",
+     "sprites/digimon-saberleomon.png#2232,826,558,118",
+     "sprites/digimon-saberleomon.png#2790,826,558,118",
+     "sprites/digimon-saberleomon.png#0,590,558,118"
+    ],
+    "defeat": [
+     "sprites/digimon-saberleomon.png#0,944,558,118",
+     "sprites/digimon-saberleomon.png#558,944,558,118",
+     "sprites/digimon-saberleomon.png#1116,944,558,118",
+     "sprites/digimon-saberleomon.png#1674,944,558,118",
+     "sprites/digimon-saberleomon.png#2232,944,558,118",
+     "sprites/digimon-saberleomon.png#2790,944,558,118",
+     "sprites/digimon-saberleomon.png#3348,944,558,118",
+     "sprites/digimon-saberleomon.png#3906,944,558,118",
+     "sprites/digimon-saberleomon.png#0,1062,558,118",
+     "sprites/digimon-saberleomon.png#0,1062,558,118",
+     "sprites/digimon-saberleomon.png#0,1062,558,118",
+     "sprites/digimon-saberleomon.png#0,1062,558,118",
+     "sprites/digimon-saberleomon.png#0,1062,558,118",
+     "sprites/digimon-saberleomon.png#0,1062,558,118",
+     "sprites/digimon-saberleomon.png#558,1062,558,118",
+     "sprites/digimon-saberleomon.png#1116,1062,558,118",
+     "sprites/digimon-saberleomon.png#1674,1062,558,118",
+     "sprites/digimon-saberleomon.png#2232,1062,558,118",
+     "sprites/digimon-saberleomon.png#2790,1062,558,118"
     ]
    }
   },
