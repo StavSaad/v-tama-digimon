@@ -3735,7 +3735,7 @@
    "id": "v-tama/digimon/cresgarurumon",
    "name": "CresGarurumon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A man-shaped relative of MetalGarurumon in golden armour that turns attacks aside. It is a skilled swordsman with a crescent blade and can shape ice into many more weapons. Moves: Yellow Beast Crescent Blade, Beast Cyclone, Fury: Ice Moon Fang. More: https://digimon.net/reference_en/detail.php?directory_name=cresgarurumon",
    "stats": {
     "power": 25,
@@ -3750,10 +3750,33 @@
    "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-cresgarurumon/idle_1.png"
+     "sprites/digimon-cresgarurumon.png#0,0,148,116",
+     "sprites/digimon-cresgarurumon.png#148,0,148,116",
+     "sprites/digimon-cresgarurumon.png#296,0,148,116",
+     "sprites/digimon-cresgarurumon.png#444,0,148,116",
+     "sprites/digimon-cresgarurumon.png#592,0,148,116",
+     "sprites/digimon-cresgarurumon.png#740,0,148,116",
+     "sprites/digimon-cresgarurumon.png#888,0,148,116",
+     "sprites/digimon-cresgarurumon.png#1036,0,148,116",
+     "sprites/digimon-cresgarurumon.png#0,116,148,116",
+     "sprites/digimon-cresgarurumon.png#148,116,148,116",
+     "sprites/digimon-cresgarurumon.png#296,116,148,116",
+     "sprites/digimon-cresgarurumon.png#444,116,148,116",
+     "sprites/digimon-cresgarurumon.png#592,116,148,116",
+     "sprites/digimon-cresgarurumon.png#740,116,148,116",
+     "sprites/digimon-cresgarurumon.png#888,116,148,116",
+     "sprites/digimon-cresgarurumon.png#1036,116,148,116",
+     "sprites/digimon-cresgarurumon.png#0,232,148,116",
+     "sprites/digimon-cresgarurumon.png#148,232,148,116",
+     "sprites/digimon-cresgarurumon.png#296,232,148,116",
+     "sprites/digimon-cresgarurumon.png#444,232,148,116"
     ]
    },
-   "drawn": 3495920748
+   "animation": {
+    "idle": {
+     "fps": 12
+    }
+   }
   },
   {
    "id": "v-tama/digimon/zeedgarurumon",
