@@ -30731,19 +30731,19 @@
    "id": "v-tama/digimon/aegiomon",
    "name": "Aegiomon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A peaceful musician, half human and half mountain goat, who plays the pan flute. It dislikes fighting, but shows unexpected strength when protecting someone. Moves: Attract Echo, Iron Trust, Stun Beat Blow. More: https://digimon.net/reference_en/detail.php?directory_name=aegiomon",
    "stats": {
-    "power": 5,
-    "guard": 4,
-    "speed": 7
+    "power": 10,
+    "guard": 8,
+    "speed": 14
    },
    "traits": [
     "v-tama/traits/attribute/vaccine",
     "v-tama/traits/field/virus-busters",
     "v-tama/traits/field/celestial-walker"
    ],
-   "usual": "youngster",
+   "usual": "adult",
    "sprites": {
     "walk": [
      "sprites/digimon-aegiomon.png#0,168,182,84",
