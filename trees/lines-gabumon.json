@@ -236,7 +236,17 @@
    "m": "v-tama/digimon/zeedgarurumon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/omnimon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/victorygreymon"
+      }
+     }
+    }
+   ]
   }
  ],
  "levels": {
