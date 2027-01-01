@@ -446,6 +446,22 @@
    "m": "v-tama/digimon/blitzgreymon",
    "level": "legend",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/omnimon-alters",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/cresgarurumon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/omnimon-alters",
+   "level": "me/level/2i3izf",
+   "hours": null,
    "next": []
   }
  ],
