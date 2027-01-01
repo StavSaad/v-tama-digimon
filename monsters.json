@@ -36473,7 +36473,7 @@
    "id": "v-tama/digimon/cyberdramon",
    "name": "Cyberdramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A loner that appears wherever a Virus Digimon shows up, and wipes it out. Its rubber armour resists attacks and makes its own stronger. Its claws erase even the space around a target. Moves: Desolation Claw. More: https://digimon.net/reference_en/detail.php?directory_name=cyberdramon",
    "stats": {
     "power": 23,
@@ -36489,22 +36489,115 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-cyberdramon.png#0,0,73,91",
-     "sprites/digimon-cyberdramon.png#73,0,73,91",
-     "sprites/digimon-cyberdramon.png#146,0,73,91",
-     "sprites/digimon-cyberdramon.png#219,0,73,91",
-     "sprites/digimon-cyberdramon.png#292,0,73,91",
-     "sprites/digimon-cyberdramon.png#219,0,73,91",
-     "sprites/digimon-cyberdramon.png#146,0,73,91",
-     "sprites/digimon-cyberdramon.png#73,0,73,91"
+     "sprites/digimon-cyberdramon.png#0,0,82,103",
+     "sprites/digimon-cyberdramon.png#0,0,82,103",
+     "sprites/digimon-cyberdramon.png#0,0,82,103",
+     "sprites/digimon-cyberdramon.png#82,0,82,103",
+     "sprites/digimon-cyberdramon.png#164,0,82,103",
+     "sprites/digimon-cyberdramon.png#246,0,82,103",
+     "sprites/digimon-cyberdramon.png#328,0,82,103",
+     "sprites/digimon-cyberdramon.png#328,0,82,103",
+     "sprites/digimon-cyberdramon.png#410,0,82,103",
+     "sprites/digimon-cyberdramon.png#410,0,82,103",
+     "sprites/digimon-cyberdramon.png#328,0,82,103",
+     "sprites/digimon-cyberdramon.png#492,0,82,103",
+     "sprites/digimon-cyberdramon.png#574,0,82,103",
+     "sprites/digimon-cyberdramon.png#164,0,82,103",
+     "sprites/digimon-cyberdramon.png#656,0,82,103",
+     "sprites/digimon-cyberdramon.png#0,0,82,103"
+    ],
+    "walk": [
+     "sprites/digimon-cyberdramon.png#0,103,112,107",
+     "sprites/digimon-cyberdramon.png#112,103,112,107",
+     "sprites/digimon-cyberdramon.png#224,103,112,107",
+     "sprites/digimon-cyberdramon.png#336,103,112,107",
+     "sprites/digimon-cyberdramon.png#448,103,112,107",
+     "sprites/digimon-cyberdramon.png#560,103,112,107",
+     "sprites/digimon-cyberdramon.png#672,103,112,107",
+     "sprites/digimon-cyberdramon.png#784,103,112,107",
+     "sprites/digimon-cyberdramon.png#896,103,112,107",
+     "sprites/digimon-cyberdramon.png#1008,103,112,107",
+     "sprites/digimon-cyberdramon.png#1120,103,112,107",
+     "sprites/digimon-cyberdramon.png#1232,103,112,107"
+    ],
+    "attack": [
+     "sprites/digimon-cyberdramon.png#0,210,368,110",
+     "sprites/digimon-cyberdramon.png#368,210,368,110",
+     "sprites/digimon-cyberdramon.png#736,210,368,110",
+     "sprites/digimon-cyberdramon.png#1104,210,368,110",
+     "sprites/digimon-cyberdramon.png#1472,210,368,110",
+     "sprites/digimon-cyberdramon.png#1840,210,368,110",
+     "sprites/digimon-cyberdramon.png#0,320,368,110",
+     "sprites/digimon-cyberdramon.png#368,320,368,110",
+     "sprites/digimon-cyberdramon.png#736,320,368,110",
+     "sprites/digimon-cyberdramon.png#1104,320,368,110",
+     "sprites/digimon-cyberdramon.png#1472,320,368,110",
+     "sprites/digimon-cyberdramon.png#1840,320,368,110",
+     "sprites/digimon-cyberdramon.png#0,430,368,110",
+     "sprites/digimon-cyberdramon.png#368,430,368,110",
+     "sprites/digimon-cyberdramon.png#736,430,368,110",
+     "sprites/digimon-cyberdramon.png#1104,430,368,110",
+     "sprites/digimon-cyberdramon.png#1472,430,368,110",
+     "sprites/digimon-cyberdramon.png#1840,430,368,110",
+     "sprites/digimon-cyberdramon.png#0,540,368,110",
+     "sprites/digimon-cyberdramon.png#368,540,368,110",
+     "sprites/digimon-cyberdramon.png#736,540,368,110"
+    ],
+    "defeat": [
+     "sprites/digimon-cyberdramon.png#0,650,128,107",
+     "sprites/digimon-cyberdramon.png#128,650,128,107",
+     "sprites/digimon-cyberdramon.png#256,650,128,107",
+     "sprites/digimon-cyberdramon.png#384,650,128,107",
+     "sprites/digimon-cyberdramon.png#512,650,128,107",
+     "sprites/digimon-cyberdramon.png#640,650,128,107",
+     "sprites/digimon-cyberdramon.png#768,650,128,107",
+     "sprites/digimon-cyberdramon.png#896,650,128,107",
+     "sprites/digimon-cyberdramon.png#1024,650,128,107",
+     "sprites/digimon-cyberdramon.png#1024,650,128,107",
+     "sprites/digimon-cyberdramon.png#1152,650,128,107",
+     "sprites/digimon-cyberdramon.png#1280,650,128,107",
+     "sprites/digimon-cyberdramon.png#1280,650,128,107",
+     "sprites/digimon-cyberdramon.png#1408,650,128,107",
+     "sprites/digimon-cyberdramon.png#1536,650,128,107",
+     "sprites/digimon-cyberdramon.png#1664,650,128,107",
+     "sprites/digimon-cyberdramon.png#1792,650,128,107",
+     "sprites/digimon-cyberdramon.png#1920,650,128,107"
     ]
    }
   },
