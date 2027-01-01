@@ -125,7 +125,14 @@
    "m": "v-tama/digimon/gigadramon",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/gundramon",
+     "when": {
+      "trainingsMin": 8
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/machineramon",
@@ -143,6 +150,12 @@
   {
    "m": "v-tama/digimon/chaosdramon",
    "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/gundramon",
+   "level": "legend",
    "hours": null,
    "next": []
   }
