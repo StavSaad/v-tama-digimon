@@ -34439,19 +34439,19 @@
    "id": "v-tama/digimon/gaiomon-itto",
    "name": "Gaiomon: Itto Mode",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "Gaiomon after it lost a battle and trained beyond what anyone can imagine. Ogre data asleep in its core has woken, and it now fights with a single great sword in a school passed down in the East. It cuts so fast and so quietly that its foes don't notice they were hit. Moves: Binding Whirlwind, Kikurin Thunder Slash, Splendid Blade of Tranquility. More: https://digimon.net/reference_en/detail.php?directory_name=gaioumon_itto",
    "stats": {
-    "power": 36,
-    "guard": 20,
-    "speed": 32
+    "power": 43,
+    "guard": 24,
+    "speed": 38
    },
    "traits": [
     "v-tama/traits/attribute/virus",
     "v-tama/traits/field/nature-spirits",
     "v-tama/traits/field/dragons-roar"
    ],
-   "usual": "legend",
+   "usual": "me/level/2i3izf",
    "animation": {
     "idle": {
      "fps": 12
