@@ -116,16 +116,20 @@
      }
     },
     {
+     "to": "v-tama/digimon/ophanimon",
+     "when": {
+      "bondMin": 90,
+      "winsMin": 8,
+      "mistakesMax": 3
+     }
+    },
+    {
      "to": "v-tama/digimon/magnadramon",
      "when": {
       "trainingsMin": 6,
       "bondMin": 95,
       "mistakesMax": 3
      }
-    },
-    {
-     "to": "v-tama/digimon/ophanimon",
-     "when": {}
     },
     {
      "to": "v-tama/digimon/mastemon",
