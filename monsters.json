@@ -39055,7 +39055,7 @@
    "id": "v-tama/digimon/monodramon",
    "name": "Monodramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A small dragon with bat wings on its arms that can't fly. It loves a brawl and turns up in nearly every one, so even Ogremon is tired of it. Moves: Crack Bite, Knuckle Beater. More: https://digimon.net/reference_en/detail.php?directory_name=monodramon",
    "stats": {
     "power": 7,
@@ -39069,22 +39069,106 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "youngster",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-monodramon.png#0,0,60,61",
-     "sprites/digimon-monodramon.png#60,0,60,61",
-     "sprites/digimon-monodramon.png#120,0,60,61",
-     "sprites/digimon-monodramon.png#180,0,60,61",
-     "sprites/digimon-monodramon.png#240,0,60,61",
-     "sprites/digimon-monodramon.png#180,0,60,61",
-     "sprites/digimon-monodramon.png#120,0,60,61",
-     "sprites/digimon-monodramon.png#60,0,60,61"
+     "sprites/digimon-monodramon.png#0,0,66,59",
+     "sprites/digimon-monodramon.png#0,0,66,59",
+     "sprites/digimon-monodramon.png#0,0,66,59",
+     "sprites/digimon-monodramon.png#0,0,66,59",
+     "sprites/digimon-monodramon.png#66,0,66,59",
+     "sprites/digimon-monodramon.png#132,0,66,59",
+     "sprites/digimon-monodramon.png#132,0,66,59",
+     "sprites/digimon-monodramon.png#198,0,66,59",
+     "sprites/digimon-monodramon.png#264,0,66,59",
+     "sprites/digimon-monodramon.png#264,0,66,59",
+     "sprites/digimon-monodramon.png#264,0,66,59",
+     "sprites/digimon-monodramon.png#330,0,66,59",
+     "sprites/digimon-monodramon.png#396,0,66,59",
+     "sprites/digimon-monodramon.png#462,0,66,59",
+     "sprites/digimon-monodramon.png#462,0,66,59",
+     "sprites/digimon-monodramon.png#528,0,66,59"
+    ],
+    "walk": [
+     "sprites/digimon-monodramon.png#0,59,66,61",
+     "sprites/digimon-monodramon.png#66,59,66,61",
+     "sprites/digimon-monodramon.png#132,59,66,61",
+     "sprites/digimon-monodramon.png#198,59,66,61",
+     "sprites/digimon-monodramon.png#264,59,66,61",
+     "sprites/digimon-monodramon.png#330,59,66,61",
+     "sprites/digimon-monodramon.png#396,59,66,61",
+     "sprites/digimon-monodramon.png#462,59,66,61"
+    ],
+    "attack": [
+     "sprites/digimon-monodramon.png#0,120,176,78",
+     "sprites/digimon-monodramon.png#176,120,176,78",
+     "sprites/digimon-monodramon.png#352,120,176,78",
+     "sprites/digimon-monodramon.png#528,120,176,78",
+     "sprites/digimon-monodramon.png#704,120,176,78",
+     "sprites/digimon-monodramon.png#880,120,176,78",
+     "sprites/digimon-monodramon.png#0,198,176,78",
+     "sprites/digimon-monodramon.png#176,198,176,78",
+     "sprites/digimon-monodramon.png#352,198,176,78",
+     "sprites/digimon-monodramon.png#528,198,176,78",
+     "sprites/digimon-monodramon.png#704,198,176,78",
+     "sprites/digimon-monodramon.png#880,198,176,78",
+     "sprites/digimon-monodramon.png#0,276,176,78",
+     "sprites/digimon-monodramon.png#176,276,176,78",
+     "sprites/digimon-monodramon.png#352,276,176,78",
+     "sprites/digimon-monodramon.png#0,120,176,78"
+    ],
+    "defeat": [
+     "sprites/digimon-monodramon.png#0,354,176,78",
+     "sprites/digimon-monodramon.png#176,354,176,78",
+     "sprites/digimon-monodramon.png#352,354,176,78",
+     "sprites/digimon-monodramon.png#528,354,176,78",
+     "sprites/digimon-monodramon.png#704,354,176,78",
+     "sprites/digimon-monodramon.png#880,354,176,78",
+     "sprites/digimon-monodramon.png#0,432,176,78",
+     "sprites/digimon-monodramon.png#176,432,176,78",
+     "sprites/digimon-monodramon.png#352,432,176,78",
+     "sprites/digimon-monodramon.png#176,432,176,78",
+     "sprites/digimon-monodramon.png#176,432,176,78",
+     "sprites/digimon-monodramon.png#176,432,176,78",
+     "sprites/digimon-monodramon.png#176,432,176,78",
+     "sprites/digimon-monodramon.png#528,432,176,78",
+     "sprites/digimon-monodramon.png#704,432,176,78",
+     "sprites/digimon-monodramon.png#880,432,176,78",
+     "sprites/digimon-monodramon.png#0,510,176,78",
+     "sprites/digimon-monodramon.png#176,510,176,78"
     ]
    }
   },
