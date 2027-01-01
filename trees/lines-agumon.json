@@ -245,25 +245,10 @@
     {
      "to": "v-tama/digimon/gaiomon",
      "when": {
-      "recent": [
-       {
-        "by": "trait",
-        "id": "v-tama/traits/field/toho-braves",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
-     "to": "v-tama/digimon/gaiomon",
-     "when": {
-      "recent": [
-       {
-        "by": "trait",
-        "id": "me/trait/amum9q",
-        "lives": 3
-       }
-      ]
+      "rate": {
+       "min": 80,
+       "games": 10
+      }
      }
     },
     {
