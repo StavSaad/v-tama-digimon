@@ -42616,7 +42616,7 @@
    "id": "v-tama/digimon/cargodramon",
    "name": "Cargodramon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "The troop transport of the D-Brigade, built on stolen tilt-rotor plans. It can hover or race ahead, and holds six soldiers, or hangs one Tankdramon below on wires. Its propellers double as blades in an emergency. Moves: Suppression Strike, Slaughter Blade. More: https://digimon.net/reference_en/detail.php?directory_name=cargodramon",
    "stats": {
     "power": 19,
@@ -42727,7 +42727,6 @@
      "sprites/digimon-cargodramon.png#696,1623,174,120"
     ]
    },
-   "drawn": 3495920748,
    "animation": {
     "defeat": {
      "hold": [
