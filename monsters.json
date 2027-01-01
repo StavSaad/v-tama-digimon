@@ -35201,7 +35201,7 @@
    "id": "v-tama/digimon/airdramon",
    "name": "Airdramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A rare winged serpent that some think is close to a god. Its howl brings storms and its wings whip up tornadoes. It is clever, brutal and very hard to tame. Moves: Spinning Needle. More: https://digimon.net/reference_en/detail.php?directory_name=airdramon",
    "stats": {
     "power": 11,
@@ -35215,22 +35215,114 @@
     "v-tama/traits/field/wind-guardians"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-airdramon.png#0,0,75,92",
-     "sprites/digimon-airdramon.png#75,0,75,92",
-     "sprites/digimon-airdramon.png#150,0,75,92",
-     "sprites/digimon-airdramon.png#225,0,75,92",
-     "sprites/digimon-airdramon.png#300,0,75,92",
-     "sprites/digimon-airdramon.png#375,0,75,92",
-     "sprites/digimon-airdramon.png#450,0,75,92",
-     "sprites/digimon-airdramon.png#525,0,75,92"
+     "sprites/digimon-airdramon.png#0,0,64,88",
+     "sprites/digimon-airdramon.png#64,0,64,88",
+     "sprites/digimon-airdramon.png#128,0,64,88",
+     "sprites/digimon-airdramon.png#192,0,64,88",
+     "sprites/digimon-airdramon.png#256,0,64,88",
+     "sprites/digimon-airdramon.png#320,0,64,88",
+     "sprites/digimon-airdramon.png#384,0,64,88",
+     "sprites/digimon-airdramon.png#448,0,64,88",
+     "sprites/digimon-airdramon.png#512,0,64,88",
+     "sprites/digimon-airdramon.png#576,0,64,88",
+     "sprites/digimon-airdramon.png#640,0,64,88",
+     "sprites/digimon-airdramon.png#704,0,64,88",
+     "sprites/digimon-airdramon.png#768,0,64,88",
+     "sprites/digimon-airdramon.png#832,0,64,88",
+     "sprites/digimon-airdramon.png#896,0,64,88",
+     "sprites/digimon-airdramon.png#960,0,64,88"
+    ],
+    "walk": [
+     "sprites/digimon-airdramon.png#0,88,84,87",
+     "sprites/digimon-airdramon.png#84,88,84,87",
+     "sprites/digimon-airdramon.png#168,88,84,87",
+     "sprites/digimon-airdramon.png#252,88,84,87",
+     "sprites/digimon-airdramon.png#336,88,84,87",
+     "sprites/digimon-airdramon.png#420,88,84,87",
+     "sprites/digimon-airdramon.png#504,88,84,87",
+     "sprites/digimon-airdramon.png#588,88,84,87",
+     "sprites/digimon-airdramon.png#672,88,84,87",
+     "sprites/digimon-airdramon.png#756,88,84,87",
+     "sprites/digimon-airdramon.png#840,88,84,87",
+     "sprites/digimon-airdramon.png#924,88,84,87"
+    ],
+    "attack": [
+     "sprites/digimon-airdramon.png#0,175,288,91",
+     "sprites/digimon-airdramon.png#288,175,288,91",
+     "sprites/digimon-airdramon.png#576,175,288,91",
+     "sprites/digimon-airdramon.png#864,175,288,91",
+     "sprites/digimon-airdramon.png#1152,175,288,91",
+     "sprites/digimon-airdramon.png#1440,175,288,91",
+     "sprites/digimon-airdramon.png#1728,175,288,91",
+     "sprites/digimon-airdramon.png#0,266,288,91",
+     "sprites/digimon-airdramon.png#288,266,288,91",
+     "sprites/digimon-airdramon.png#576,266,288,91",
+     "sprites/digimon-airdramon.png#864,266,288,91",
+     "sprites/digimon-airdramon.png#1152,266,288,91",
+     "sprites/digimon-airdramon.png#1440,266,288,91",
+     "sprites/digimon-airdramon.png#1728,266,288,91",
+     "sprites/digimon-airdramon.png#0,357,288,91",
+     "sprites/digimon-airdramon.png#288,357,288,91",
+     "sprites/digimon-airdramon.png#576,357,288,91",
+     "sprites/digimon-airdramon.png#864,357,288,91",
+     "sprites/digimon-airdramon.png#1152,357,288,91",
+     "sprites/digimon-airdramon.png#1440,357,288,91"
+    ],
+    "defeat": [
+     "sprites/digimon-airdramon.png#0,448,106,94",
+     "sprites/digimon-airdramon.png#106,448,106,94",
+     "sprites/digimon-airdramon.png#212,448,106,94",
+     "sprites/digimon-airdramon.png#318,448,106,94",
+     "sprites/digimon-airdramon.png#424,448,106,94",
+     "sprites/digimon-airdramon.png#530,448,106,94",
+     "sprites/digimon-airdramon.png#636,448,106,94",
+     "sprites/digimon-airdramon.png#742,448,106,94",
+     "sprites/digimon-airdramon.png#848,448,106,94",
+     "sprites/digimon-airdramon.png#954,448,106,94",
+     "sprites/digimon-airdramon.png#954,448,106,94",
+     "sprites/digimon-airdramon.png#954,448,106,94",
+     "sprites/digimon-airdramon.png#954,448,106,94",
+     "sprites/digimon-airdramon.png#954,448,106,94",
+     "sprites/digimon-airdramon.png#1060,448,106,94",
+     "sprites/digimon-airdramon.png#1166,448,106,94",
+     "sprites/digimon-airdramon.png#1272,448,106,94",
+     "sprites/digimon-airdramon.png#1378,448,106,94"
     ]
    }
   },
