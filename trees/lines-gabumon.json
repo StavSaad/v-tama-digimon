@@ -265,7 +265,7 @@
     {
      "to": "v-tama/digimon/omnimon-alter-b",
      "when": {
-      "mistakesMin": 5,
+      "mistakesMin": 4,
       "fuse": {
        "by": "monster",
        "id": "v-tama/digimon/blitzgreymon"
