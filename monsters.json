@@ -44177,7 +44177,7 @@
    "id": "v-tama/digimon/arukenimon",
    "name": "Arukenimon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 3,
    "look": "The spider queen who rules all Dokugumon. She is clever and short-tempered, and takes a human shape to get close to prey that isn't on guard. Moves: Spider Thread, Predation Spider. More: https://digimon.net/reference_en/detail.php?directory_name=archnemon",
    "stats": {
     "power": 19,
@@ -44191,30 +44191,114 @@
     "v-tama/traits/field/nature-spirits"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-arukenimon.png#0,0,101,96",
-     "sprites/digimon-arukenimon.png#0,0,101,96",
-     "sprites/digimon-arukenimon.png#101,0,101,96",
-     "sprites/digimon-arukenimon.png#101,0,101,96",
-     "sprites/digimon-arukenimon.png#202,0,101,96",
-     "sprites/digimon-arukenimon.png#202,0,101,96",
-     "sprites/digimon-arukenimon.png#303,0,101,96",
-     "sprites/digimon-arukenimon.png#303,0,101,96",
-     "sprites/digimon-arukenimon.png#404,0,101,96",
-     "sprites/digimon-arukenimon.png#404,0,101,96",
-     "sprites/digimon-arukenimon.png#303,0,101,96",
-     "sprites/digimon-arukenimon.png#303,0,101,96",
-     "sprites/digimon-arukenimon.png#202,0,101,96",
-     "sprites/digimon-arukenimon.png#202,0,101,96",
-     "sprites/digimon-arukenimon.png#101,0,101,96",
-     "sprites/digimon-arukenimon.png#101,0,101,96"
+     "sprites/digimon-arukenimon.png#0,0,316,132",
+     "sprites/digimon-arukenimon.png#316,0,316,132",
+     "sprites/digimon-arukenimon.png#632,0,316,132",
+     "sprites/digimon-arukenimon.png#0,132,316,132",
+     "sprites/digimon-arukenimon.png#316,132,316,132",
+     "sprites/digimon-arukenimon.png#632,132,316,132",
+     "sprites/digimon-arukenimon.png#0,264,316,132",
+     "sprites/digimon-arukenimon.png#316,264,316,132",
+     "sprites/digimon-arukenimon.png#632,264,316,132",
+     "sprites/digimon-arukenimon.png#0,396,316,132",
+     "sprites/digimon-arukenimon.png#316,396,316,132",
+     "sprites/digimon-arukenimon.png#632,396,316,132",
+     "sprites/digimon-arukenimon.png#0,528,316,132",
+     "sprites/digimon-arukenimon.png#316,528,316,132",
+     "sprites/digimon-arukenimon.png#632,528,316,132",
+     "sprites/digimon-arukenimon.png#0,660,316,132"
+    ],
+    "walk": [
+     "sprites/digimon-arukenimon.png#0,792,316,132",
+     "sprites/digimon-arukenimon.png#316,792,316,132",
+     "sprites/digimon-arukenimon.png#632,792,316,132",
+     "sprites/digimon-arukenimon.png#0,924,316,132",
+     "sprites/digimon-arukenimon.png#316,924,316,132",
+     "sprites/digimon-arukenimon.png#632,924,316,132",
+     "sprites/digimon-arukenimon.png#0,1056,316,132",
+     "sprites/digimon-arukenimon.png#316,1056,316,132",
+     "sprites/digimon-arukenimon.png#632,1056,316,132",
+     "sprites/digimon-arukenimon.png#0,1188,316,132",
+     "sprites/digimon-arukenimon.png#316,1188,316,132",
+     "sprites/digimon-arukenimon.png#632,1188,316,132"
+    ],
+    "attack": [
+     "sprites/digimon-arukenimon.png#0,1320,316,132",
+     "sprites/digimon-arukenimon.png#316,1320,316,132",
+     "sprites/digimon-arukenimon.png#632,1320,316,132",
+     "sprites/digimon-arukenimon.png#0,1452,316,132",
+     "sprites/digimon-arukenimon.png#316,1452,316,132",
+     "sprites/digimon-arukenimon.png#632,1452,316,132",
+     "sprites/digimon-arukenimon.png#0,1584,316,132",
+     "sprites/digimon-arukenimon.png#316,1584,316,132",
+     "sprites/digimon-arukenimon.png#632,1584,316,132",
+     "sprites/digimon-arukenimon.png#0,1716,316,132",
+     "sprites/digimon-arukenimon.png#316,1716,316,132",
+     "sprites/digimon-arukenimon.png#632,1716,316,132",
+     "sprites/digimon-arukenimon.png#0,1848,316,132",
+     "sprites/digimon-arukenimon.png#316,1848,316,132",
+     "sprites/digimon-arukenimon.png#632,1848,316,132",
+     "sprites/digimon-arukenimon.png#0,1980,316,132",
+     "sprites/digimon-arukenimon.png#316,1980,316,132",
+     "sprites/digimon-arukenimon.png#632,1980,316,132",
+     "sprites/digimon-arukenimon.png#0,2112,316,132",
+     "sprites/digimon-arukenimon.png#0,1320,316,132"
+    ],
+    "defeat": [
+     "sprites/digimon-arukenimon.png#0,2244,316,132",
+     "sprites/digimon-arukenimon.png#316,2244,316,132",
+     "sprites/digimon-arukenimon.png#632,2244,316,132",
+     "sprites/digimon-arukenimon.png#632,2244,316,132",
+     "sprites/digimon-arukenimon.png#0,2376,316,132",
+     "sprites/digimon-arukenimon.png#316,2376,316,132",
+     "sprites/digimon-arukenimon.png#632,2376,316,132",
+     "sprites/digimon-arukenimon.png#0,2508,316,132",
+     "sprites/digimon-arukenimon.png#316,2508,316,132",
+     "sprites/digimon-arukenimon.png#0,2508,316,132",
+     "sprites/digimon-arukenimon.png#0,2508,316,132",
+     "sprites/digimon-arukenimon.png#0,2508,316,132",
+     "sprites/digimon-arukenimon.png#0,2508,316,132",
+     "sprites/digimon-arukenimon.png#0,2508,316,132",
+     "sprites/digimon-arukenimon.png#632,2508,316,132",
+     "sprites/digimon-arukenimon.png#0,2640,316,132",
+     "sprites/digimon-arukenimon.png#316,2640,316,132",
+     "sprites/digimon-arukenimon.png#632,2640,316,132"
     ]
    }
   },
