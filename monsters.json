@@ -2173,7 +2173,7 @@
    "id": "v-tama/digimon/skullgreymon",
    "name": "SkullGreymon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "All that is left of a Digimon so obsessed with battle that it kept fighting after its body rotted away. It has no reason or mercy, only instinct, and a missile mounted on its spine. Moves: Oblivion Bird. More: https://digimon.net/reference_en/detail.php?directory_name=skullgreymon",
    "stats": {
     "power": 32,
@@ -2260,17 +2260,7 @@
     ]
    },
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -2298,7 +2288,7 @@
    "id": "v-tama/digimon/geogreymon",
    "name": "GeoGreymon",
    "creator": "v-tama",
-   "version": 19,
+   "version": 20,
    "look": "A close cousin of Greymon whose whole body has grown into a weapon, with a larger, sharper helmet. It mixes huge blasts of fire with a crushing horn charge. Moves: Mega Flame, Mega Burst, Horn Impulse. More: https://digimon.net/reference_en/detail.php?directory_name=geogreymon",
    "stats": {
     "power": 17,
@@ -2313,17 +2303,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -2425,7 +2405,7 @@
    "id": "v-tama/digimon/rizegreymon",
    "name": "RizeGreymon",
    "creator": "v-tama",
-   "version": 16,
+   "version": 17,
    "look": "A flying cyborg with an enormous revolver for a left arm. Each shot is so violent that it can normally fire only one at a time, and it backs this up with beam cannons in its wings and chest. Moves: Trident Revolver, Rising Destroyer, Solid Strike. More: https://digimon.net/reference_en/detail.php?directory_name=rizegreymon",
    "stats": {
     "power": 30,
@@ -2440,17 +2420,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -2555,7 +2525,7 @@
    "id": "v-tama/digimon/shinegreymon",
    "name": "ShineGreymon",
    "creator": "v-tama",
-   "version": 16,
+   "version": 17,
    "look": "A radiant dragon that fights with the heat of the sun. It gathers light in its great wings and can call up a sword holding the power of the earth. Moves: Glorious Burst, Shining Blast, GeoGrey Sword. More: https://digimon.net/reference_en/detail.php?directory_name=shinegreymon",
    "stats": {
     "power": 36,
@@ -2570,17 +2540,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -2706,7 +2666,7 @@
    "id": "v-tama/digimon/omnimon",
    "name": "Omnimon",
    "creator": "v-tama",
-   "version": 19,
+   "version": 20,
    "look": "A Royal Knight born when WarGreymon and MetalGarurumon fused through the wish of people who hoped for good. It carries a sword on one arm and a freezing cannon on the other, and suits any battle. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon",
    "stats": {
     "power": 37,
@@ -2725,14 +2685,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -2758,9 +2711,6 @@
       1,
       8
      ]
-    },
-    "attack": {
-     "fps": 12
     }
    },
    "sprites": {
@@ -2862,7 +2812,7 @@
    "id": "v-tama/digimon/shinegreymon-bm",
    "name": "ShineGreymon: Burst Mode",
    "creator": "v-tama",
-   "version": 14,
+   "version": 15,
    "look": "ShineGreymon pushed to its very limit for a short time, wrapped in flames as hot as the sun. It wields a sword and shield of fire and can join them into one huge blade. Moves: Corona Blaze Sword, Final Shining Burst, Torrid Weiss. More: https://digimon.net/reference_en/detail.php?directory_name=shinegreymonburstmode",
    "stats": {
     "power": 39,
@@ -2876,17 +2826,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -3013,7 +2953,7 @@
    "id": "v-tama/digimon/shinegreymon-rm",
    "name": "ShineGreymon: Ruin Mode",
    "creator": "v-tama",
-   "version": 15,
+   "version": 16,
    "look": "What ShineGreymon becomes when defeat and bitterness turn its sunlight into dark energy. Its attacks grow far stronger, but drawing too much power may turn it back into a Digi-Egg. Moves: Corona Blaze Sword, Final Shining Burst, Torrid Weiss. More: https://digimon.net/reference_en/detail.php?directory_name=shinegreymon_ruin",
    "stats": {
     "power": 41,
@@ -3027,17 +2967,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -3163,7 +3093,7 @@
    "id": "v-tama/digimon/victorygreymon",
    "name": "VictoryGreymon",
    "creator": "v-tama",
-   "version": 15,
+   "version": 16,
    "look": "A heroic cousin of WarGreymon with an enormous sword that smashes rather than cuts. The blade splits in two to arm both hands. It is thought to come from an egg given man-made data. Moves: Dramon Breaker, Trident Gaia, Victory Charge. More: https://digimon.net/reference_en/detail.php?directory_name=victorygreymon",
    "stats": {
     "power": 34,
@@ -3178,17 +3108,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -3313,7 +3233,7 @@
    "id": "v-tama/digimon/blitzgreymon",
    "name": "BlitzGreymon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A lightning-powered cousin of WarGreymon. Stakes on its arms shock enemies from the inside, its back cannons double as boosters, and a plasma barrier protects it. Moves: Plasma Stake, Thunder Vernier, Elec Guard. More: https://digimon.net/reference_en/detail.php?directory_name=blitzgreymon",
    "stats": {
     "power": 36,
@@ -3326,17 +3246,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -3945,7 +3855,7 @@
    "id": "v-tama/digimon/cresgarurumon",
    "name": "CresGarurumon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A man-shaped relative of MetalGarurumon in golden armour that turns attacks aside. It is a skilled swordsman with a crescent blade and can shape ice into many more weapons. Moves: Yellow Beast Crescent Blade, Beast Cyclone, Fury: Ice Moon Fang. More: https://digimon.net/reference_en/detail.php?directory_name=cresgarurumon",
    "stats": {
     "power": 25,
@@ -4044,17 +3954,7 @@
     ]
    },
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -4086,7 +3986,7 @@
    "id": "v-tama/digimon/zeedgarurumon",
    "name": "ZeedGarurumon",
    "creator": "v-tama",
-   "version": 16,
+   "version": 17,
    "look": "A walking artillery beast related to MetalGarurumon. It can lock on to hundreds of targets, fire live rounds for hours and finish with the giant cannon on its back. Moves: Zeed Cannon, Fullmetal Blaze, Blowback Breath. More: https://digimon.net/reference_en/detail.php?directory_name=zdgarurumon",
    "stats": {
     "power": 36,
@@ -4172,17 +4072,7 @@
     ]
    },
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -5507,7 +5397,7 @@
    "id": "v-tama/digimon/karatenmon",
    "name": "Karatenmon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A crow-faced mountain monk who serves the Tengu and has mastered its own spirit through training. It carries two mystic swords and can read an enemy's next move from its heart. Moves: Satori, Shōgekiha. More: https://digimon.net/reference_en/detail.php?directory_name=karatenmon",
    "stats": {
     "power": 21,
@@ -5522,17 +5412,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -5632,7 +5512,7 @@
    "id": "v-tama/digimon/tengumon",
    "name": "Tengumon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A great Tengu who trains a band of Karatenmon deep in the mountains. Whoever defeats the master takes its place. One wave of its war fan raises a burning tornado. Moves: Apostate's Stiletto, Sonten Firestorm. More: https://digimon.net/reference_en/detail.php?directory_name=tengumon",
    "stats": {
     "power": 29,
@@ -5647,17 +5527,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -13488,7 +13358,7 @@
    "id": "v-tama/digimon/mastemon",
    "name": "Mastemon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "Angewomon and LadyDevimon in one body: an angel and a fallen angel who joined hands when the Digital World was in danger. Called the Tactician from Another World, she opens gates to call both families to her side. Moves: Chaos Degrade, Holy Desire, Dark Despair. More: https://digimon.net/reference_en/detail.php?directory_name=mastemon",
    "stats": {
     "power": 32,
@@ -13503,17 +13373,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -15498,7 +15358,7 @@
    "id": "v-tama/digimon/chrysalimon",
    "name": "Chrysalimon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A cocoon stage in which Keramon stores energy for a stronger form. It cannot move, but it has a hard shell and tentacles that destroy data. Moves: Data Crusher. More: https://digimon.net/reference_en/detail.php?directory_name=chrysalimon",
    "stats": {
     "power": 3,
@@ -15512,17 +15372,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -31221,7 +31071,7 @@
    "id": "v-tama/digimon/omnimon-zwart",
    "name": "Omnimon Zwart",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "Omnimon turned black for a time by contact with Black Digitron, a strange ooze. The change makes it even stronger, and it keeps the sword and freezing cannon. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon_zwart",
    "stats": {
     "power": 42,
@@ -31234,14 +31084,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -31267,9 +31110,6 @@
       1,
       8
      ]
-    },
-    "attack": {
-     "fps": 12
     }
    },
    "sprites": {
@@ -31445,7 +31285,7 @@
    "id": "v-tama/digimon/imperialdramon-pm",
    "name": "Imperialdramon: Paladin Mode",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "Imperialdramon's final and strongest form, a holy knight who received Omnimon's power. Ancient legend says it saved the Digital World from ruin, and its sword resets the data of whatever it cuts. Moves: Omni Blade. More: https://digimon.net/reference_en/detail.php?directory_name=imperialdramonpaladinmode",
    "stats": {
     "power": 40,
@@ -31464,17 +31304,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -31580,7 +31410,7 @@
    "id": "v-tama/digimon/megidramon",
    "name": "Megidramon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "The most evil of the Four Great Dragons, so rarely met that some doubt it exists. Its full power is sealed, and waking it would be a disaster. It may be another side of ChaosGallantmon. Moves: Hell Howling, Megiddo Flame. More: https://digimon.net/reference_en/detail.php?directory_name=megidramon",
    "stats": {
     "power": 36,
@@ -31596,17 +31426,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -31707,7 +31527,7 @@
    "id": "v-tama/digimon/goldramon",
    "name": "Goldramon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A golden, six-winged holy dragon and one of the Four Great Dragons. Two smaller dragons sleep in its armguards: one of fire that destroys and one of thunder that restores. Moves: God Flame. More: https://digimon.net/reference_en/detail.php?directory_name=goddramon",
    "stats": {
     "power": 32,
@@ -31722,17 +31542,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -31832,7 +31642,7 @@
    "id": "v-tama/digimon/ophanimon",
    "name": "Ophanimon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "The highest of the female angels and, with Seraphimon and Cherubimon, a protector of the Digital World's core. She stands for mercy and love, as a mother to everyone. Moves: EDEN's Javelin, Sefirot Crystal. More: https://digimon.net/reference_en/detail.php?directory_name=ofanimon",
    "stats": {
     "power": 25,
@@ -31846,17 +31656,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -31962,7 +31762,7 @@
    "id": "v-tama/digimon/ophanimon-fm",
    "name": "Ophanimon: Falldown Mode",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "Ophanimon after anger at endless evil hardened her heart. She now wants to build a new world by her own idea of justice, and cuts down anyone in the way with a burning scythe. Moves: Flame Hellscythe, Demonic Crystal. More: https://digimon.net/reference_en/detail.php?directory_name=ofanimonfalldownmode",
    "stats": {
     "power": 34,
@@ -31975,17 +31775,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -32184,7 +31974,7 @@
    "id": "v-tama/digimon/kapurimon",
    "name": "Kapurimon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A little Digimon in a horned metal helmet that works as an antenna. Its eyes are weak, so it finds its way by sound like a bat, day or night. Its ringing horns can deafen even large foes. Moves: Howling Hertz. More: https://digimon.net/reference_en/detail.php?directory_name=capromon",
    "stats": {
     "power": 2,
@@ -32198,14 +31988,7 @@
    ],
    "usual": "toddler",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 16
-    },
     "defeat": {
-     "fps": 16,
      "hold": [
       1,
       1,
@@ -32243,9 +32026,6 @@
       1,
       10
      ]
-    },
-    "attack": {
-     "fps": 12
     }
    },
    "sprites": {
@@ -32338,7 +32118,7 @@
    "id": "v-tama/digimon/turuiemon",
    "name": "Turuiemon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A rabbit martial artist from the Chinese mountains who hunts the viruses that spread by e-mail. It has great talent but still much to learn, and fights with iron claws and high leaps in a style of its own. Moves: Gauntlet Claw. More: https://digimon.net/reference_en/detail.php?directory_name=turuiemon",
    "stats": {
     "power": 11,
@@ -32352,17 +32132,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -32475,7 +32245,7 @@
    "id": "v-tama/digimon/wendigomon",
    "name": "Wendigomon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "What Lopmon becomes when anger and hatred take over. Some of its old kindness survives deep inside. It is brutally strong and can bend time and space to step through other dimensions. Moves: Howling Destroyer, Club Arm. More: https://digimon.net/reference_en/detail.php?directory_name=wendimon",
    "stats": {
     "power": 14,
@@ -32490,17 +32260,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -32604,7 +32364,7 @@
    "id": "v-tama/digimon/antylamon-good",
    "name": "Antylamon",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A kind rabbit, one of the Twelve Devas who serve Azulongmon. It adores small creatures, and if anyone hurts them, it turns its hands into axes and rages until every enemy is gone. Moves: Bunny Blades. More: https://digimon.net/reference_en/detail.php?directory_name=andiramon",
    "stats": {
     "power": 19,
@@ -32619,17 +32379,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -32718,7 +32468,7 @@
    "id": "v-tama/digimon/antylamon-evil",
    "name": "Antylamon",
    "creator": "v-tama",
-   "version": 15,
+   "version": 16,
    "look": "A holy rabbit that controls the energy flowing through its body. It can be soft and graceful or hit like iron, heals its wounds in a moment and can harden itself like metal. Moves: Meditation Cure, Mantra Chant. More: https://digimon.net/reference_en/detail.php?directory_name=andiramon_2",
    "stats": {
     "power": 19,
@@ -32734,17 +32484,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -32833,7 +32573,7 @@
    "id": "v-tama/digimon/cherubimon-good",
    "name": "Cherubimon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A beast-shaped angel and one of the Three Celestials who guard the core of the Digital World. Its lightning is seen as heaven's punishment. Angels this pure can also fall easily. Moves: Lightning Spear, Heaven's Judgment. More: https://digimon.net/reference_en/detail.php?directory_name=cherubimon",
    "stats": {
     "power": 29,
@@ -32847,17 +32587,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -32957,7 +32687,7 @@
    "id": "v-tama/digimon/cherubimon-evil",
    "name": "Cherubimon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "The dark side of the beast-shaped celestial, showing how easily pure angels can be corrupted. It strikes with spears of lightning and calls down storms. Moves: Lightning Spear, Heaven's Judgment. More: https://digimon.net/reference_en/detail.php?directory_name=cherubimon-vice",
    "stats": {
     "power": 38,
@@ -32971,17 +32701,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -34598,7 +34318,7 @@
    "id": "v-tama/digimon/lotosmon",
    "name": "Lotosmon",
    "creator": "v-tama",
-   "version": 9,
+   "version": 10,
    "look": "A graceful fairy shaped like the lotus, a flower said to bloom in heaven. She is quiet and well mannered, and gives others dreams so sweet that they forget their worries. Anyone who turns her kindness down gets no mercy. Moves: Serpent Cure, Serpent Ruin, Seven's Fantasia. More: https://digimon.net/reference_en/detail.php?directory_name=lotusmon",
    "stats": {
     "power": 21,
@@ -34611,17 +34331,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -34721,7 +34431,7 @@
    "id": "v-tama/digimon/rafflesimon",
    "name": "Rafflesimon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "Rosemon and Lotosmon in one body, the largest flower of the Digital World. It is stunning to look at and terrible to smell. It blooms for only a few days, so few ever see it, yet it spends them dancing without a complaint. Moves: Ballet Gun, Wisselen. More: https://digimon.net/reference_en/detail.php?directory_name=rafflesimon",
    "stats": {
     "power": 36,
@@ -34734,17 +34444,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -34878,7 +34578,7 @@
    "id": "v-tama/digimon/gigaseadramon",
    "name": "GigaSeadramon",
    "creator": "v-tama",
-   "version": 14,
+   "version": 15,
    "look": "A gigantic sea cyborg, longer than Whamon, built in secret by the Crack Team after MetalSeadramon turned out so well. It carries other Digimon inside its body and can surface anywhere on the Net Ocean to start an invasion. Moves: Giga Sea Destroyer, Sky Wave. More: https://digimon.net/reference_en/detail.php?directory_name=gigaseadramon",
    "stats": {
     "power": 34,
@@ -34892,11 +34592,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-gigaseadramon.png#0,0,109,106",
@@ -34914,7 +34609,7 @@
    "id": "v-tama/digimon/gaiomon",
    "name": "Gaiomon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A dragon swordsman related to Greymon, found in a forgotten computer in the East. It has won more battles than anyone can believe and grows stronger with each one. Its twin Kikurin blades leave trails of eerie light that cut whatever touches them. Moves: Will-O'-Wisp Slash, Gaia Reactor, Phosphorus Fire Attack. More: https://digimon.net/reference_en/detail.php?directory_name=gaioumon",
    "stats": {
     "power": 38,
@@ -34928,17 +34623,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -35056,7 +34741,7 @@
    "id": "v-tama/digimon/gaiomon-itto",
    "name": "Gaiomon: Itto Mode",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "Gaiomon after it lost a battle and trained beyond what anyone can imagine. Ogre data asleep in its core has woken, and it now fights with a single great sword in a school passed down in the East. It cuts so fast and so quietly that its foes don't notice they were hit. Moves: Binding Whirlwind, Kikurin Thunder Slash, Splendid Blade of Tranquility. More: https://digimon.net/reference_en/detail.php?directory_name=gaioumon_itto",
    "stats": {
     "power": 43,
@@ -35070,17 +34755,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -35201,7 +34876,7 @@
    "id": "v-tama/digimon/aeroveedramon",
    "name": "AeroVeedramon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A Veedramon that won so many battles it grew wings. Few Veedramon exist at all, so this form is close to a legend. In the air it is almost unbeatable. Moves: V-Wing Blade, Dragon Impulse. More: https://digimon.net/reference_en/detail.php?directory_name=earov-dramon",
    "stats": {
     "power": 24,
@@ -35217,17 +34892,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -35327,7 +34992,7 @@
    "id": "v-tama/digimon/airdramon",
    "name": "Airdramon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A rare winged serpent that some think is close to a god. Its howl brings storms and its wings whip up tornadoes. It is clever, brutal and very hard to tame. Moves: Spinning Needle. More: https://digimon.net/reference_en/detail.php?directory_name=airdramon",
    "stats": {
     "power": 11,
@@ -35342,17 +35007,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -35456,7 +35111,7 @@
    "id": "v-tama/digimon/allomon",
    "name": "Allomon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A fierce dinosaur from the Digimental of Courage, and no friend of Tyrannomon. It runs at breakneck speed with its head held low and breathes scorching wind. Moves: Dino Burst. More: https://digimon.net/reference_en/detail.php?directory_name=allomon",
    "stats": {
     "power": 23,
@@ -35471,11 +35126,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-allomon.png#0,0,68,79",
@@ -35493,7 +35143,7 @@
    "id": "v-tama/digimon/alphamon",
    "name": "Alphamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A Royal Knight who keeps out of sight and holds the so-called Empty Seat. It is there to keep the other knights in check. Its fights end so fast that only the last blow is seen. Moves: Blade of the Dragon King, Soul Digitalization. More: https://digimon.net/reference_en/detail.php?directory_name=alphamon",
    "stats": {
     "power": 30,
@@ -35507,11 +35157,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-alphamon.png#0,0,72,101",
@@ -35529,7 +35174,7 @@
    "id": "v-tama/digimon/azulongmon",
    "name": "Azulongmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The Sovereign who guards the East, a dragon of raging lightning. It is also the most honoured of the Four Great Dragons. It rarely lends its power to anyone. Moves: Sourai. More: https://digimon.net/reference_en/detail.php?directory_name=qinglongmon",
    "stats": {
     "power": 30,
@@ -35544,11 +35189,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-azulongmon.png#0,0,163,139",
@@ -35566,7 +35206,7 @@
    "id": "v-tama/digimon/baihumon",
    "name": "Baihumon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The Sovereign who guards the West, a tiger with the power of steel. It is the youngest of the four but the strongest. Its shockwave turns enemies to metal, and then they slowly rust away. Moves: Kongou. More: https://digimon.net/reference_en/detail.php?directory_name=baihumon",
    "stats": {
     "power": 34,
@@ -35580,11 +35220,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-baihumon.png#0,0,141,104",
@@ -35602,7 +35237,7 @@
    "id": "v-tama/digimon/bancholeomon",
    "name": "BanchoLeomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A lion who follows only its own idea of justice and will stand up even to a Royal Knight. Only five Digimon ever earned the title Bancho. The coat on its shoulders swallows most of every blow. Moves: Lion Slash, Flashy Boss Punch. More: https://digimon.net/reference_en/detail.php?directory_name=bancholeomon",
    "stats": {
     "power": 36,
@@ -35616,11 +35251,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-bancholeomon.png#0,0,71,102",
@@ -35638,7 +35268,7 @@
    "id": "v-tama/digimon/bastemon",
    "name": "Bastemon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "The goddess of cats, showy and sly. The flash of her eyes and jewels puts almost anyone under her spell. She looks slender, but her claws cut through boulders. Moves: Helter Skelter, Vampire Dance. More: https://digimon.net/reference_en/detail.php?directory_name=bastemon",
    "stats": {
     "power": 18,
@@ -35651,17 +35281,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -35759,7 +35379,7 @@
    "id": "v-tama/digimon/beelzemon-bm",
    "name": "Beelzemon: Blast Mode",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "Beelzemon with its power and spirit pushed to the limit. Four black wings carry it, its eyes have turned from red to green, and its mind is calmer. The blaster is now part of its right arm. Moves: Death Slinger, Chaos Flare. More: https://digimon.net/reference_en/detail.php?directory_name=beelzebumonblastmode",
    "stats": {
     "power": 40,
@@ -35774,11 +35394,6 @@
    ],
    "usual": "me/level/2i3izf",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-beelzemon-bm.png#0,0,86,112",
@@ -35796,7 +35411,7 @@
    "id": "v-tama/digimon/betamon",
    "name": "Betamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A gentle amphibian on four legs. It is calm and friendly, but if you make it angry it gives off more than a million volts. Moves: Electric Shock. More: https://digimon.net/reference_en/detail.php?directory_name=betamon",
    "stats": {
     "power": 7,
@@ -35811,17 +35426,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -35921,7 +35526,7 @@
    "id": "v-tama/digimon/modokibetamon",
    "name": "ModokiBetamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "It looks almost exactly like Betamon, but it is very rare. It lives quietly in calm wetlands and, unlike its double, can steer the water around it. Moves: Aqua Tower, Blade Fin. More: https://digimon.net/reference_en/detail.php?directory_name=modokibetamon",
    "stats": {
     "power": 5,
@@ -35935,17 +35540,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36045,7 +35640,7 @@
    "id": "v-tama/digimon/blossomon",
    "name": "Blossomon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A shy giant flower that rarely shows itself and always lives near water. Its petals fall and grow back with the seasons. It throws the small flowers on its vines like sharp stars. Moves: Spiral Flower. More: https://digimon.net/reference_en/detail.php?directory_name=blossomon",
    "stats": {
     "power": 19,
@@ -36059,11 +35654,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-blossomon.png#0,0,99,79",
@@ -36081,7 +35671,7 @@
    "id": "v-tama/digimon/brachiomon",
    "name": "Brachiomon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A huge, gentle plant eater with a very long neck. It never attacks without a reason, but anyone caught under its feet is in trouble. Moves: Brachio Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=brachiomon",
    "stats": {
     "power": 19,
@@ -36097,17 +35687,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36217,7 +35797,7 @@
    "id": "v-tama/digimon/cannondramon",
    "name": "Cannondramon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A heavy cyborg dragon with long-range cannons on its back. It fires from where nobody can reach it, and if someone does get close, its tail is waiting. Moves: Dyna Cannon, Grenade Storm. More: https://digimon.net/reference_en/detail.php?directory_name=cannondramon",
    "stats": {
     "power": 36,
@@ -36231,17 +35811,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36370,7 +35940,7 @@
    "id": "v-tama/digimon/cerberusmon",
    "name": "Cerberusmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "The watchdog of hell. The two heads on its shoulders have minds of their own and warn it of attacks from every side. Its wounds close at once, and it can open a gate into the Dark Area. Moves: Inferno Gate, Mad Dog Fire. More: https://digimon.net/reference_en/detail.php?directory_name=cerberumon",
    "stats": {
     "power": 19,
@@ -36386,11 +35956,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-cerberusmon.png#0,0,106,79",
@@ -36408,7 +35973,7 @@
    "id": "v-tama/digimon/chaosdramon",
    "name": "Chaosdramon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "An upgraded Machinedramon in a crimson body of Red Digizoid, an even harder metal. Attacks bounce off it, and its own program keeps rewriting itself to destroy more. Moves: Hyper Infinity Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=chaosdramon",
    "stats": {
     "power": 52,
@@ -36422,17 +35987,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36554,7 +36109,7 @@
    "id": "v-tama/digimon/coronamon",
    "name": "Coronamon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A little lion cub born from data about the sun. It is honest, simple and has a strong sense of justice. It burns up its own stamina to throw fire from its forehead. Moves: Corona Knuckles, Corona Flame, Petit Prominence. More: https://digimon.net/reference_en/detail.php?directory_name=coronamon",
    "stats": {
     "power": 7,
@@ -36570,17 +36125,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36676,7 +36221,7 @@
    "id": "v-tama/digimon/crescemon",
    "name": "Crescemon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A graceful fighter said to be twice as strong in moonlight. It confuses foes with dancing steps, and joins its two weapons into a bow that shoots ice or darkness. Moves: Lunatic Dance, Ice Archery, Dark Archery. More: https://digimon.net/reference_en/detail.php?directory_name=crescemon",
    "stats": {
     "power": 18,
@@ -36692,17 +36237,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36801,7 +36336,7 @@
    "id": "v-tama/digimon/cyberdramon",
    "name": "Cyberdramon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A loner that appears wherever a Virus Digimon shows up, and wipes it out. Its rubber armour resists attacks and makes its own stronger. Its claws erase even the space around a target. Moves: Desolation Claw. More: https://digimon.net/reference_en/detail.php?directory_name=cyberdramon",
    "stats": {
     "power": 23,
@@ -36818,17 +36353,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -36933,7 +36458,7 @@
    "id": "v-tama/digimon/darkdramon",
    "name": "Darkdramon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "The secret weapon of the D-Brigade, made with a huge amount of dark matter. It went berserk, escaped, and is said to be hunting for BanchoLeomon. The lance on its arm rivals Gallantmon's. Moves: Dark Roar, Gigastick Lance. More: https://digimon.net/reference_en/detail.php?directory_name=darkdramon",
    "stats": {
     "power": 34,
@@ -36948,17 +36473,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37079,7 +36594,7 @@
    "id": "v-tama/digimon/diatrymon",
    "name": "Diatrymon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A living fossil of a bird. It can't fly, but it runs at almost 200 km an hour and attacks anything that moves. There is metal in its feathers, so most hits do nothing. Moves: Mega Dash Impact, Destruction Roar. More: https://digimon.net/reference_en/detail.php?directory_name=diatrymon",
    "stats": {
     "power": 11,
@@ -37092,17 +36607,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37198,7 +36703,7 @@
    "id": "v-tama/digimon/dinohyumon",
    "name": "Dinohyumon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A lizard warrior from a wild land where everyone is born to fight. It swings its greatsword Akinakes as if it weighed nothing, and its fighting looks like a dance. Moves: Lizard Dance. More: https://digimon.net/reference_en/detail.php?directory_name=dinohumon",
    "stats": {
     "power": 12,
@@ -37212,11 +36717,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-dinohyumon.png#0,0,64,80",
@@ -37234,7 +36734,7 @@
    "id": "v-tama/digimon/dokunemon",
    "name": "DoKunemon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A cowardly relative of Kunemon that hides in the woods. It is so poisonous that just touching it is dangerous. Moves: Worm Venom, Poison Ride. More: https://digimon.net/reference_en/detail.php?directory_name=dokunemon",
    "stats": {
     "power": 6,
@@ -37248,17 +36748,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37359,7 +36849,7 @@
    "id": "v-tama/digimon/ebonwumon",
    "name": "Ebonwumon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The Sovereign who guards the North, a giant tortoise with a tree on its back. It is the oldest and gentlest of the four. Its thick fog shows visions that break an enemy's spirit. Moves: Mugen. More: https://digimon.net/reference_en/detail.php?directory_name=xuanwumon",
    "stats": {
     "power": 31,
@@ -37375,11 +36865,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-ebonwumon.png#0,0,112,130",
@@ -37397,7 +36882,7 @@
    "id": "v-tama/digimon/falcomon",
    "name": "Falcomon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "The Falcomon of the 2006 series. Its wings have grown strong enough to fly freely, but it still likes to arrive from above on a big kite, like a ninja. Moves: Scratch Smash, Shuririnken, Uchitake Otoshi. More: https://digimon.net/reference_en/detail.php?directory_name=falcomon-2006",
    "stats": {
     "power": 5,
@@ -37410,17 +36895,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37516,7 +36991,7 @@
    "id": "v-tama/digimon/falcomon-original",
    "name": "Falcomon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A bird from high mountain peaks. Its wings are still too small for flying, only for gliding, but its strong legs race over the rocks. Don't come near it carelessly. Moves: Scratch Smash, Falco Rush. More: https://digimon.net/reference_en/detail.php?directory_name=falcomon",
    "stats": {
     "power": 5,
@@ -37529,17 +37004,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37635,7 +37100,7 @@
    "id": "v-tama/digimon/firamon",
    "name": "Firamon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "The Soaring Lion, a helpful leader who guards old ruins in the Digital World. It wraps itself in flames and dives on enemies from the sky. Moves: Flame Dive, Fira Claw, Fira Bomb. More: https://digimon.net/reference_en/detail.php?directory_name=firamon",
    "stats": {
     "power": 11,
@@ -37651,17 +37116,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37757,7 +37212,7 @@
    "id": "v-tama/digimon/flaremon",
    "name": "Flaremon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A lion fighter with a burning mane. It looks frightening, but it would go through anything for a friend. Its roar sends out a wave of cleansing fire. Moves: Crimson Wave of the Beast King, Crimson Lion Dance, Purifying Howl. More: https://digimon.net/reference_en/detail.php?directory_name=flaremon",
    "stats": {
     "power": 22,
@@ -37773,17 +37228,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -37880,7 +37325,7 @@
    "id": "v-tama/digimon/floramon",
    "name": "Floramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A rare plant Digimon with a flower for a face. It sees Palmon as its rival and thinks very highly of itself. Its pollen makes even big Digimon lose the will to fight. Moves: Rain of Pollen. More: https://digimon.net/reference_en/detail.php?directory_name=floramon",
    "stats": {
     "power": 5,
@@ -37894,17 +37339,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38002,7 +37437,7 @@
    "id": "v-tama/digimon/gaogamon",
    "name": "Gaogamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A bigger Gaomon whose claws have fully grown. It walks on four legs but can stand up like a bear to strike. Once it bites, it doesn't let go. Moves: Dash Double Claw, Gaoga Hound, Spiral Blow. More: https://digimon.net/reference_en/detail.php?directory_name=gaogamon",
    "stats": {
     "power": 11,
@@ -38015,11 +37450,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-gaogamon.png#0,0,83,81",
@@ -38037,7 +37467,7 @@
    "id": "v-tama/digimon/blackgaogamon",
    "name": "BlackGaogamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A Gaogamon that turned black when Black Digitron got into its evolution. It takes hits better than the blue one but is not as fast. Red gloves guard its full-grown claws. Moves: Dash Double Claw, Gaoga Hound, Spiral Blow. More: https://digimon.net/reference_en/detail.php?directory_name=blackgaogamon",
    "stats": {
     "power": 12,
@@ -38050,11 +37480,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-blackgaogamon.png#0,0,83,81",
@@ -38072,7 +37497,7 @@
    "id": "v-tama/digimon/gaomon",
    "name": "Gaomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A quick little boxer, thought to be related to Gazimon. It hits and runs. The gloves seem to protect its claws until they have grown in. Moves: Rolling Upper, Double Backhand, Gao Rush. More: https://digimon.net/reference_en/detail.php?directory_name=gaomon",
    "stats": {
     "power": 5,
@@ -38087,11 +37512,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-gaomon.png#0,0,57,62",
@@ -38109,7 +37529,7 @@
    "id": "v-tama/digimon/grapleomon",
    "name": "GrapLeomon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A Leomon who studied data from fighting games and made up moves of its own. Its own fighting spirit drives the turbines on its arms and legs, and that takes enormous will. Moves: The King of Fists, Cyclonic Kick. More: https://digimon.net/reference_en/detail.php?directory_name=grappuleomon",
    "stats": {
     "power": 21,
@@ -38123,17 +37543,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38229,7 +37639,7 @@
    "id": "v-tama/digimon/greymon-xw",
    "name": "Greymon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "The blue Greymon of the Xros Wars series, bred for attack. It is ruthless and doesn't stop until its opponent is finished. Up close it is almost impossible to beat. Moves: Mega Flame, Atomic Tail, Horn Strike. More: https://digimon.net/reference_en/detail.php?directory_name=greymon",
    "stats": {
     "power": 13,
@@ -38242,17 +37652,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38354,7 +37754,7 @@
    "id": "v-tama/digimon/greymon-xw-orange",
    "name": "Greymon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "An orange version of the Greymon from the Xros Wars series. Like the blue one, it fights with flame, tail and horns, and shows no mercy, not even to its own kind. Moves: Mega Flame, Atomic Tail, Horn Strike. More: https://digimon.net/reference_en/detail.php?directory_name=greymon",
    "stats": {
     "power": 13,
@@ -38367,17 +37767,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38479,7 +37869,7 @@
    "id": "v-tama/digimon/gryphonmon",
    "name": "Gryphonmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "Part bird, part beast, with a snake for a tail. It lives in deserts and mountain caves, toys with its opponents and guards secret information on the Net. Moves: Supersonic Voice. More: https://digimon.net/reference_en/detail.php?directory_name=griffomon",
    "stats": {
     "power": 29,
@@ -38493,17 +37883,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38607,7 +37987,7 @@
    "id": "v-tama/digimon/impmon",
    "name": "Impmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A little devil that loves pranks and makes electrical devices act up. It never bows to anyone stronger. Deep down it is quite lonely. Moves: Summon, Night of Fire. More: https://digimon.net/reference_en/detail.php?directory_name=impmon",
    "stats": {
     "power": 5,
@@ -38620,11 +38000,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-impmon.png#0,0,48,62",
@@ -38642,7 +38017,7 @@
    "id": "v-tama/digimon/justimon",
    "name": "Justimon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A hero in a fluttering red scarf, loved by the smallest Digimon. It comes like the wind, deals out justice and is gone. It swaps its arm for power, electricity or a blade. Moves: Trinity Arm, Justice Kick. More: https://digimon.net/reference_en/detail.php?directory_name=justimon",
    "stats": {
     "power": 30,
@@ -38656,17 +38031,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38772,7 +38137,7 @@
    "id": "v-tama/digimon/shellnumemon",
    "name": "ShellNumemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A Numemon clever enough to find itself a shell. It is terribly jumpy and hides at the smallest scare, but nothing gets through the shell. Moves: Shell's Attack. More: https://digimon.net/reference_en/detail.php?directory_name=karatukinumemon",
    "stats": {
     "power": 6,
@@ -38786,11 +38151,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-shellnumemon.png#0,0,67,64",
@@ -38808,7 +38168,7 @@
    "id": "v-tama/digimon/kunemon",
    "name": "Kunemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A larva with lightning marks that change shape with its mood. It loves pranks, and spits an electric thread that knocks out anyone caught in it. Moves: Electric Thread. More: https://digimon.net/reference_en/detail.php?directory_name=kunemon",
    "stats": {
     "power": 5,
@@ -38822,17 +38182,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -38933,7 +38283,7 @@
    "id": "v-tama/digimon/lekismon",
    "name": "Lekismon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A moon rabbit with an astonishing jump that likes to tease its foes. It throws bubbles that put them to sleep and pulls arrows of ice from its back. Moves: Moon Night Bomb, Tear Arrow, Moon Night Kick. More: https://digimon.net/reference_en/detail.php?directory_name=lekismon",
    "stats": {
     "power": 9,
@@ -38949,17 +38299,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -39055,7 +38395,7 @@
    "id": "v-tama/digimon/lilithmon",
    "name": "Lilithmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "One of the Seven Great Demon Lords, the Goddess of Darkness, and once perhaps an Ophanimon. She rewards the wicked and torments the good. Her Nazar Nail rots whatever it touches. Moves: Phantom Pain. More: https://digimon.net/reference_en/detail.php?directory_name=lilithmon",
    "stats": {
     "power": 32,
@@ -39069,17 +38409,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -39180,7 +38510,7 @@
    "id": "v-tama/digimon/lunamon",
    "name": "Lunamon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A shy rabbit born from data about the moon. Its big ears hear sounds from any distance. It gets lonely quickly and grows very attached to others. Moves: Luna Claw, Tearing Shot, Lop-Ear Ripple. More: https://digimon.net/reference_en/detail.php?directory_name=lunamon",
    "stats": {
     "power": 5,
@@ -39196,17 +38526,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -39306,7 +38626,7 @@
    "id": "v-tama/digimon/machgaogamon",
    "name": "MachGaogamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A boxing cyborg with a mighty rocket engine on its back. It never stays in the air for long, but its sudden bursts of speed are hard to answer. Moves: Gaoga Tornado, Winning Knuckle, Howling Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=machgaogamon",
    "stats": {
     "power": 20,
@@ -39319,11 +38639,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-machgaogamon.png#0,0,87,99",
@@ -39341,7 +38656,7 @@
    "id": "v-tama/digimon/blackmachgaogamon",
    "name": "BlackMachGaogamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A MachGaogamon that turned black through Black Digitron. Its top speed is lower than the blue one's, but it can stay in the air for longer. Moves: Gaoga Tornado, Winning Knuckle, Howling Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=blackmachgaogamon",
    "stats": {
     "power": 20,
@@ -39354,11 +38669,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-blackmachgaogamon.png#0,0,87,99",
@@ -39376,7 +38686,7 @@
    "id": "v-tama/digimon/metaltyrannomon",
    "name": "MetalTyrannomon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A Tyrannomon rebuilt to defend the ground, as Megadramon was for the air. Attacks bounce off its body, and its jaws crush the toughest armour. Moves: Giga Destroyer II, Nuclear Laser. More: https://digimon.net/reference_en/detail.php?directory_name=metaltyranomon",
    "stats": {
     "power": 23,
@@ -39390,17 +38700,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -39500,7 +38800,7 @@
    "id": "v-tama/digimon/miragegaogamon",
    "name": "MirageGaogamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A beast knight clad in Chrondigizoid. It moves so fast that enemies think they are looking at a mirage. Moves: Double Crescent Mirage, Full Moon Blaster, Gale Claw. More: https://digimon.net/reference_en/detail.php?directory_name=miragegaogamon",
    "stats": {
     "power": 28,
@@ -39513,11 +38813,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-miragegaogamon.png#0,0,86,103",
@@ -39535,7 +38830,7 @@
    "id": "v-tama/digimon/miragegaogamon-bm",
    "name": "MirageGaogamon: Burst Mode",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "MirageGaogamon at its very limit for a short time. Its weapons and aura hold the energy of a planet, and it cuts foes down with a glowing crescent blade. Moves: Full Moon Meteor Impact, Final Mirage Burst, Luna Hook Slasher. More: https://digimon.net/reference_en/detail.php?directory_name=miragegaogamon:burstmode",
    "stats": {
     "power": 39,
@@ -39548,11 +38843,6 @@
    ],
    "usual": "me/level/2i3izf",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-miragegaogamon-bm.png#0,0,108,106",
@@ -39570,7 +38860,7 @@
    "id": "v-tama/digimon/monodramon",
    "name": "Monodramon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A small dragon with bat wings on its arms that can't fly. It loves a brawl and turns up in nearly every one, so even Ogremon is tired of it. Moves: Crack Bite, Knuckle Beater. More: https://digimon.net/reference_en/detail.php?directory_name=monodramon",
    "stats": {
     "power": 7,
@@ -39585,17 +38875,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -39691,7 +38971,7 @@
    "id": "v-tama/digimon/moonmon",
    "name": "Moonmon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A little one like a falling dewdrop, seen only on bright moonlit evenings. It bounces around when it is happy and blows cold, pale blue bubbles. Moves: Moonlight Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=moonmon",
    "stats": {
     "power": 2,
@@ -39704,17 +38984,7 @@
    ],
    "usual": "toddler",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -39806,7 +39076,7 @@
    "id": "v-tama/digimon/neptunemon",
    "name": "Neptunemon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "One of the Olympos XII, the god who rules all sea Digimon. His Blue Digizoid armour makes him terribly fast under water. His castle lies so deep that few can bear the pressure. Moves: Vortex Penetration, Wave of Depth. More: https://digimon.net/reference_en/detail.php?directory_name=neptunemon",
    "stats": {
     "power": 31,
@@ -39820,11 +39090,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-neptunemon.png#0,0,99,125",
@@ -39842,7 +39107,7 @@
    "id": "v-tama/digimon/aurumon",
    "name": "Aurumon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A night scout from the Digimental of Love. It sees enemies a kilometre away in the dark and strikes from behind. It is better at spying than at fighting. Moves: Midnight Clutch. More: https://digimon.net/reference_en/detail.php?directory_name=owlmon",
    "stats": {
     "power": 13,
@@ -39856,11 +39121,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-aurumon.png#0,0,60,85",
@@ -39878,7 +39138,7 @@
    "id": "v-tama/digimon/peckmon",
    "name": "Peckmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A bird with strong legs that runs faster than it flies. It throws steel feathers from under its wings and pecks like a woodpecker. Moves: Spiral Claw, Kunai Wing, Thousand Beaks. More: https://digimon.net/reference_en/detail.php?directory_name=peckmon",
    "stats": {
     "power": 9,
@@ -39894,17 +39154,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40000,7 +39250,7 @@
    "id": "v-tama/digimon/plesiomon",
    "name": "Plesiomon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A shining white sea creature from the computer of a British monster research centre. It shows itself only in fog. Its clear, high cry fills everyone who hears it with sorrow. Moves: Sorrow Blue. More: https://digimon.net/reference_en/detail.php?directory_name=plesiomon",
    "stats": {
     "power": 23,
@@ -40014,11 +39264,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-plesiomon.png#0,0,114,113",
@@ -40044,7 +39289,7 @@
    "id": "v-tama/digimon/ponchomon",
    "name": "Ponchomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A ghost from the Digimental of Sincerity that looks like a plant. It moves to a Latin beat and takes anyone who can't keep the rhythm for an enemy. It gets on well with Bakemon. Moves: Blood Dance: Maracas Version, Tequila Knuckle. More: https://digimon.net/reference_en/detail.php?directory_name=ponchomon",
    "stats": {
     "power": 22,
@@ -40057,11 +39302,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-ponchomon.png#0,0,61,79",
@@ -40079,7 +39319,7 @@
    "id": "v-tama/digimon/raptordramon",
    "name": "Raptordramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A savage hunter covered in heavy Chrondigizoid to slow it down. Even so it leaps with enough force to bring down giants with one bite. Moves: Crash Charge, Ambush Crunch. More: https://digimon.net/reference_en/detail.php?directory_name=raptordramon",
    "stats": {
     "power": 12,
@@ -40095,11 +39335,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-raptordramon.png#0,0,97,71",
@@ -40117,7 +39352,7 @@
    "id": "v-tama/digimon/ravemon",
    "name": "Ravemon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A ninja that served the gods as the Silver Crow until they were angry with it and one wing turned black. It hides behind the dark wing and cuts with the white one. Moves: Spiral Raven Claw, Blast Wing. More: https://digimon.net/reference_en/detail.php?directory_name=ravmon",
    "stats": {
     "power": 28,
@@ -40131,17 +39366,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40241,7 +39466,7 @@
    "id": "v-tama/digimon/ravemon-bm",
    "name": "Ravemon: Burst Mode",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "Ravemon at its very limit for a short time, in an aura holding the energy of the whole sky. It dances in rage and stabs like a bolt of lightning. Moves: Crimson Formation, Mourning Dance, Lightning Thrust. More: https://digimon.net/reference_en/detail.php?directory_name=ravmonburstmode",
    "stats": {
     "power": 40,
@@ -40255,17 +39480,7 @@
    ],
    "usual": "me/level/2i3izf",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40365,7 +39580,7 @@
    "id": "v-tama/digimon/saberleomon",
    "name": "SaberLeomon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A huge ancient lion that runs at the speed of sound. It may be a Leomon gone wild. It shoots the poisoned hairs of its mane and tears with giant fangs and claws. Moves: Howling Crusher, Infinity Arrow. More: https://digimon.net/reference_en/detail.php?directory_name=saberleomon",
    "stats": {
     "power": 31,
@@ -40379,17 +39594,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 24
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40504,7 +39709,7 @@
    "id": "v-tama/digimon/sandyanmamon",
    "name": "SandYanmamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "An easygoing desert relative of Yanmamon. It is relaxed until somebody enters its territory, and then it beats up a sandstorm. Moves: Desert Wind. More: https://digimon.net/reference_en/detail.php?directory_name=sandyammamon",
    "stats": {
     "power": 10,
@@ -40518,17 +39723,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40621,7 +39816,7 @@
    "id": "v-tama/digimon/shadramon",
    "name": "Shadramon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "What happens when the Digimental of Courage goes wrong. It commands flames and fights as well as Flamedramon, but it is as wicked as the other is brave. Moves: Flare Buster. More: https://digimon.net/reference_en/detail.php?directory_name=shadramon",
    "stats": {
     "power": 22,
@@ -40637,11 +39832,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-shadramon.png#0,0,61,77",
@@ -40659,7 +39849,7 @@
    "id": "v-tama/digimon/shurimon",
    "name": "Shurimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A perfect ninja from the Digimental of Sincerity. It hides in nature like a leaf in the wind. The throwing stars on its stretching limbs come from where nobody is looking. Moves: Double Star Strike, Double Stars. More: https://digimon.net/reference_en/detail.php?directory_name=shurimon",
    "stats": {
     "power": 18,
@@ -40673,11 +39863,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-shurimon.png#0,0,70,78",
@@ -40695,7 +39880,7 @@
    "id": "v-tama/digimon/snimon",
    "name": "Snimon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A mantis built in a laboratory to hunt viruses. It has no eyes and tracks its prey with red feelers. It is so cold that even Vaccine and Data Digimon fear it. Moves: Shadow Sickle. More: https://digimon.net/reference_en/detail.php?directory_name=snimon",
    "stats": {
     "power": 13,
@@ -40709,17 +39894,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40814,7 +39989,7 @@
    "id": "v-tama/digimon/spinomon",
    "name": "Spinomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "One of the strongest dinosaurs in the Digital World, from the deepest jungle. It is brutal but surprisingly clever. The blades on its back hurt whoever attacks it, and always grow back. Moves: Sonic Slash Rain, Blue Prominence. More: https://digimon.net/reference_en/detail.php?directory_name=spinomon",
    "stats": {
     "power": 38,
@@ -40828,11 +40003,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-spinomon.png#0,0,98,114",
@@ -40850,7 +40020,7 @@
    "id": "v-tama/digimon/sukamon",
    "name": "Sukamon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A golden pile of scrap data from a computer's trash can. It is neither strong nor smart, and other Digimon avoid it. Its small friend Chuumon talks it into mischief. Moves: Poop. More: https://digimon.net/reference_en/detail.php?directory_name=scumon",
    "stats": {
     "power": 8,
@@ -40863,17 +40033,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -40973,7 +40133,7 @@
    "id": "v-tama/digimon/sunmon",
    "name": "Sunmon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A tiny sun with a flame on its head. It is seen only on sunny days, floating about gently and blowing hot, glowing bubbles. Moves: Sunlight Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=sunmon",
    "stats": {
     "power": 3,
@@ -40986,17 +40146,7 @@
    ],
    "usual": "toddler",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -41088,7 +40238,7 @@
    "id": "v-tama/digimon/tylomon",
    "name": "Tylomon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "The jet plane of the deep, from the Digimental of Reliability. It is almost as fast as MetalSeadramon and attacks anything in its territory, however big. Moves: Torpedo Attack, Ocean Strike. More: https://digimon.net/reference_en/detail.php?directory_name=tylomon",
    "stats": {
     "power": 20,
@@ -41103,11 +40253,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-tylomon.png#0,0,76,90",
@@ -41125,7 +40270,7 @@
    "id": "v-tama/digimon/veedramon",
    "name": "Veedramon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A legendary dragon found only on the Folder Continent, with a V on its chest. Few people have ever tamed one. In a tight spot it can outdo an Ultimate. Moves: V-Nova Blast. More: https://digimon.net/reference_en/detail.php?directory_name=v-dramon",
    "stats": {
     "power": 15,
@@ -41141,17 +40286,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -41252,7 +40387,7 @@
    "id": "v-tama/digimon/varodurumon",
    "name": "Valdurmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A holy bird that has guarded the sky since the Digital World began. It has six giant wings, and the light of its feathers stops every attack made with evil intent. Moves: Purge Shine, Aurora Undulation. More: https://digimon.net/reference_en/detail.php?directory_name=valdurmon",
    "stats": {
     "power": 28,
@@ -41265,17 +40400,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -41375,7 +40500,7 @@
    "id": "v-tama/digimon/wanyamon",
    "name": "Wanyamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A ball of fur made from data about kittens and puppies. It is quicker than it looks and likes to run off, but it gets very attached to anyone who cuddles it. Moves: Smile Fang. More: https://digimon.net/reference_en/detail.php?directory_name=wanyamon",
    "stats": {
     "power": 3,
@@ -41388,11 +40513,6 @@
    ],
    "usual": "toddler",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-wanyamon.png#0,0,44,40",
@@ -41434,7 +40554,7 @@
    "id": "v-tama/digimon/yanmamon",
    "name": "Yanmamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A giant dragonfly from ancient times. Its shell is as hard as Greymon's head but so light that it zips around at high speed. Moves: Thunder Ray, Insect Ohm. More: https://digimon.net/reference_en/detail.php?directory_name=yammamon",
    "stats": {
     "power": 9,
@@ -41448,17 +40568,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 8
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -41551,7 +40661,7 @@
    "id": "v-tama/digimon/crowmon",
    "name": "Crowmon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "A black bird with three legs that looks evil but guides a chosen few to El Dorado. They must pass its three trials first, and those who fail go to the Dark Area. Moves: Savage Emperor, Haguro. More: https://digimon.net/reference_en/detail.php?directory_name=yatagaramon_axcel",
    "stats": {
     "power": 18,
@@ -41565,17 +40675,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -41675,7 +40775,7 @@
    "id": "v-tama/digimon/crowmon-2006",
    "name": "Crowmon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "The Crowmon of the 2006 series. It gathers energy in its two wings and fires it from its feet, and it can cover the land for kilometres around in deep darkness. Moves: Savage Emperor, Haguro. More: https://digimon.net/reference_en/detail.php?directory_name=yatagaramon",
    "stats": {
     "power": 18,
@@ -41689,17 +40789,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -41799,7 +40889,7 @@
    "id": "v-tama/digimon/zhuqiaomon",
    "name": "Zhuqiaomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The Sovereign who guards the South, a phoenix of blazing fire. It has the wildest temper of the four and burns whatever comes near, for no reason at all. Moves: Crimson Blaze. More: https://digimon.net/reference_en/detail.php?directory_name=zhuqiaomon",
    "stats": {
     "power": 34,
@@ -41813,11 +40903,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 8
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-zhuqiaomon.png#0,0,173,131",
@@ -41971,7 +41056,7 @@
    "id": "v-tama/digimon/chaosmon",
    "name": "Chaosmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "BanchoLeomon and Darkdramon joined in one unstable body. Their two cores never fully merged, so each arm still carries a trace of its old owner. The Digital World treats it as a bug, and it does not live long. Moves: Bancho Blade, Dark Prominence. More: https://digimon.net/reference_en/detail.php?directory_name=chaosmon",
    "stats": {
     "power": 45,
@@ -41985,11 +41070,6 @@
    ],
    "usual": "me/level/2i3izf",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-chaosmon.png#0,0,99,140",
@@ -42077,7 +41157,7 @@
    "id": "v-tama/digimon/frimon",
    "name": "Frimon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A lively baby Digimon with a frill of stiff hair that it uses as armour. It reacts to anything that moves, even its own tail, and a clean hit from that tail can knock out a Rookie. Moves: Tail Slap. More: https://digimon.net/reference_en/detail.php?directory_name=frimon",
    "stats": {
     "power": 3,
@@ -42090,17 +41170,7 @@
    ],
    "usual": "toddler",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -42212,7 +41282,7 @@
    "id": "v-tama/digimon/popomon",
    "name": "Popomon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A baby Digimon like a plant seed that hops along on its leaf-shaped tail. It is very shy and runs from strangers behind a cloud of its own hair, but once it trusts someone it stays a friend for life. Moves: Hair Mist. More: https://digimon.net/reference_en/detail.php?directory_name=popomon",
    "stats": {
     "power": 1,
@@ -42225,17 +41295,7 @@
    ],
    "usual": "hatchling",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -42348,7 +41408,7 @@
    "id": "v-tama/digimon/liollmon",
    "name": "Liollmon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A very rare golden lion cub that defends its territory even against its own kind. The hair on its head crackles with static when it is on guard. Its bite can floor a Champion, but it often misses. Moves: Lio Claw, Critical Bite. More: https://digimon.net/reference_en/detail.php?directory_name=liollmon",
    "stats": {
     "power": 7,
@@ -42361,17 +41421,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 24
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -42528,7 +41578,7 @@
    "id": "v-tama/digimon/liamon",
    "name": "Liamon",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "A lion that already has the air of a king as a Champion, and is even rarer than Liollmon. It likes prey stronger than itself and sometimes attacks Megas, with lightning built up in its mane. Moves: Thunder of the King, Critical Strike. More: https://digimon.net/reference_en/detail.php?directory_name=liamon",
    "stats": {
     "power": 15,
@@ -42541,17 +41591,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 24
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -42684,7 +41724,7 @@
    "id": "v-tama/digimon/ketomon",
    "name": "Ketomon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A slime baby whose big eyes can tell whether another Digimon is good or brutal, so it warns its friends early. Cornered, it bursts into tears that sting like acid. Moves: Poppin' Tear. More: https://digimon.net/reference_en/detail.php?directory_name=ketomon",
    "stats": {
     "power": 1,
@@ -42697,17 +41737,7 @@
    ],
    "usual": "hatchling",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -42819,7 +41849,7 @@
    "id": "v-tama/digimon/hopmon",
    "name": "Hopmon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A baby dragon covered in scales too tiny to see, so it is tougher than it looks. It has got over its fears and already can't stand anything wicked. It bounces like a rubber ball and hits with its bottom. Moves: Hop Hip. More: https://digimon.net/reference_en/detail.php?directory_name=hopmon",
    "stats": {
     "power": 3,
@@ -42832,17 +41862,7 @@
    ],
    "usual": "toddler",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -42955,7 +41975,7 @@
    "id": "v-tama/digimon/strikedramon",
    "name": "Strikedramon",
    "creator": "v-tama",
-   "version": 6,
+   "version": 7,
    "look": "A dragon commando that hopes to join the Virus Busters. It is kind at heart, but the sight of a Virus Digimon sends it into a rage that only ends when nothing is left. Its red hair then burns with pale fire. Moves: Fang Strike. More: https://digimon.net/reference_en/detail.php?directory_name=strikedramon",
    "stats": {
     "power": 13,
@@ -42969,17 +41989,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -43363,7 +42373,7 @@
    "id": "v-tama/digimon/titamon",
    "name": "Titamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A titan born from the grudges of Digimon beaten by the Olympos XII, and out for their heads. The skulls on its arms hold the power of its victims and rise as an army of ghosts, so it is called the One-Man Division. Moves: Soul Core Attack, Phantom Blade, Dark Army Pact. More: https://digimon.net/reference_en/detail.php?directory_name=titamon",
    "stats": {
     "power": 41,
@@ -43378,17 +42388,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -43517,7 +42517,7 @@
    "id": "v-tama/digimon/dynasmon",
    "name": "Dynasmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A Royal Knight with the strength of a wyvern. It serves whoever shares its idea of justice and stays loyal even if the rest of the world calls that lord evil. Moves: Dragon's Roar, Wyvern's Breath. More: https://digimon.net/reference_en/detail.php?directory_name=dynasmon",
    "stats": {
     "power": 36,
@@ -43531,11 +42531,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-dynasmon.png#0,0,107,110",
@@ -43561,7 +42556,7 @@
    "id": "v-tama/digimon/lordknightmon",
    "name": "LordKnightmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A Royal Knight and the king of all Knightmon. It follows its own justice and will do anything for lasting peace, even rule by force, yet it is kind to the weak. Moves: Spiral Masquerade, Fist of Athena. More: https://digimon.net/reference_en/detail.php?directory_name=lordknightmon",
    "stats": {
     "power": 32,
@@ -43575,11 +42570,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-lordknightmon.png#0,0,65,99",
@@ -43605,7 +42595,7 @@
    "id": "v-tama/digimon/ulforceveedramon",
    "name": "UlforceVeedramon",
    "creator": "v-tama",
-   "version": 5,
+   "version": 6,
    "look": "The fastest of the Royal Knights, known from an ancient prophecy. Its armour is Blue Digizoid, the lightest of its kind. The bracelets on its arms grow into a sword or a shield when needed. Moves: The Ray of Victory. More: https://digimon.net/reference_en/detail.php?directory_name=ulforcevdramon",
    "stats": {
     "power": 28,
@@ -43621,17 +42611,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -43737,7 +42717,7 @@
    "id": "v-tama/digimon/craniamon",
    "name": "Craniamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The most well-mannered of the Royal Knights, and a perfectionist. It wants a fair duel, and the stronger the enemy, the happier it is. For three seconds its shield Avalon stops any attack at all. Moves: Waltz's End, Breath of the Gods. More: https://digimon.net/reference_en/detail.php?directory_name=craniummon",
    "stats": {
     "power": 28,
@@ -43751,11 +42731,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-craniamon.png#0,0,80,129",
@@ -43806,7 +42781,7 @@
    "id": "v-tama/digimon/kentaurosmon",
    "name": "Kentaurosmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The Royal Knight with the body of a beast. Its red armour is hard even for a Mega to scratch, and its six legs make it amazingly quick for its size. It guards ancient ruins under the ice of the far north. Moves: Bifrost, Odin's Breath. More: https://digimon.net/reference_en/detail.php?directory_name=sleipmon",
    "stats": {
     "power": 28,
@@ -43820,11 +42795,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-kentaurosmon.png#0,0,101,111",
@@ -43850,7 +42820,7 @@
    "id": "v-tama/digimon/leopardmon",
    "name": "Leopardmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The best strategist of the Royal Knights; even the others admit it. It can lead a group of knights who each believe in something different. Moves: Extinction Wave, Black Aura Blast. More: https://digimon.net/reference_en/detail.php?directory_name=duftmon",
    "stats": {
     "power": 29,
@@ -43864,11 +42834,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-leopardmon.png#0,0,81,114",
@@ -43918,7 +42883,7 @@
    "id": "v-tama/digimon/examon",
    "name": "Examon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A Royal Knight and the emperor of all dragons. Its data is so huge that old devices could not even show it. Its wings decide for themselves when to be a shield. Moves: Avalon's Gate, Pendragon's Glory, Dragonic Impact. More: https://digimon.net/reference_en/detail.php?directory_name=examon",
    "stats": {
     "power": 44,
@@ -43932,11 +42897,6 @@
    ],
    "usual": "me/level/2i3izf",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-examon.png#0,0,182,141",
@@ -44376,7 +43336,7 @@
    "id": "v-tama/digimon/coelamon",
    "name": "Coelamon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "An ancient fish with tough skin, whose fins have turned into limbs. It turns up in the Net Ocean when a network that hackers wrecked is repaired. The first Digimon to walk on land may have looked like this. Moves: Fossil Bite, Variable Darts. More: https://digimon.net/reference_en/detail.php?directory_name=coelamon",
    "stats": {
     "power": 13,
@@ -44390,17 +43350,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -44504,7 +43454,7 @@
    "id": "v-tama/digimon/dolphmon",
    "name": "Dolphmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A dolphin born from a strange signal in software for talking with animals. It is very clever and hard to understand, and it never leaves the sea. It dislikes pointless fights, but shows no mercy when challenged. Moves: Shaking Pulse, Pulse Blast. More: https://digimon.net/reference_en/detail.php?directory_name=rukamon",
    "stats": {
     "power": 9,
@@ -44517,17 +43467,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -44627,7 +43567,7 @@
    "id": "v-tama/digimon/dragomon",
    "name": "Dragomon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "The Sinful Priest of the Ocean Floor, feared as an evil god. It may come from a virus that led ships off course. Its body is a bundle of countless tentacles in the shape of a man. It holds its rosary and mourns those it defeats. Moves: Forbidden Trident, Tentacle Claw. More: https://digimon.net/reference_en/detail.php?directory_name=dagomon",
    "stats": {
     "power": 23,
@@ -44640,17 +43580,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -44751,7 +43681,7 @@
    "id": "v-tama/digimon/mastertyrannomon",
    "name": "MasterTyrannomon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A Tyrannomon that came through many hard battles, as the scars all over its body show. Now it teaches the young Tyrannomon that follow it how to become real warriors. Moves: Master Fire. More: https://digimon.net/reference_en/detail.php?directory_name=mastertyranomon",
    "stats": {
     "power": 24,
@@ -44765,17 +43695,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -44878,7 +43798,7 @@
    "id": "v-tama/digimon/metalgreymon-xw",
    "name": "MetalGreymon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "The blue Greymon of the Xros Wars series, wearing the armour of MailBirdramon. Greymon was at its best one on one; with burning claws and homing beams it can now take on a whole crowd. Moves: Trident Arm, Giga Destroyer. More: https://digimon.net/reference_en/detail.php?directory_name=metalgreymon",
    "stats": {
     "power": 25,
@@ -44892,17 +43812,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -45003,7 +43913,7 @@
    "id": "v-tama/digimon/grankuwagamon",
    "name": "GranKuwagamon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "The final form of the Kuwagamon family, called the Demon of the Deep Forest. It sleeps by day and hunts by night, and meeting it means the end. Its fight with its rival HerculesKabuterimon never stops. Moves: Dimension Scissor. More: https://digimon.net/reference_en/detail.php?directory_name=grankuwagamon",
    "stats": {
     "power": 36,
@@ -45020,17 +43930,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -45130,7 +44030,7 @@
    "id": "v-tama/digimon/tigervespamon",
    "name": "TigerVespamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A slim cyborg that guards the Royal Base, a secret honey base in the sky. Only the very best join its commandos and get a codename. Tiger earned that name by fighting alone, with two blades it uses like fangs. Moves: Mach Stinger V. More: https://digimon.net/reference_en/detail.php?directory_name=tigervespamon",
    "stats": {
     "power": 33,
@@ -45145,17 +44045,7 @@
    ],
    "usual": "legend",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -45276,7 +44166,7 @@
    "id": "v-tama/digimon/apemon",
    "name": "Apemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A legendary golden ape. Many say they have seen it, but nobody has proof. It races through the network on a small cloud and is very good at beating viruses, so some think it is only a myth. Moves: Angry Spike. More: https://digimon.net/reference_en/detail.php?directory_name=hanumon",
    "stats": {
     "power": 12,
@@ -45292,11 +44182,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-apemon.png#0,0,78,71",
@@ -45322,7 +44207,7 @@
    "id": "v-tama/digimon/arukenimon",
    "name": "Arukenimon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "The spider queen who rules all Dokugumon. She is clever and short-tempered, and takes a human shape to get close to prey that isn't on guard. Moves: Spider Thread, Predation Spider. More: https://digimon.net/reference_en/detail.php?directory_name=archnemon",
    "stats": {
     "power": 19,
@@ -45337,17 +44222,7 @@
    ],
    "usual": "elder",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -45451,7 +44326,7 @@
    "id": "v-tama/digimon/bearmon",
    "name": "Bearmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A small bear with its cap on backwards. It can be shy, but it gets on well with others and never gives up in a fight. It wraps its fists in leather belts so its own punches don't hurt it. Moves: Bear Fist. More: https://digimon.net/reference_en/detail.php?directory_name=bearmon",
    "stats": {
     "power": 7,
@@ -45465,11 +44340,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-bearmon.png#0,0,49,61",
@@ -45495,7 +44365,7 @@
    "id": "v-tama/digimon/buraimon",
    "name": "Buraimon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A bird warrior who trained until it could master two swords. It wanders the world as a sword for hire. People call it a ruffian, but it is kind, helps anyone in need and refuses work that would hurt the weak. Moves: Dual Swallow Reversal, Secret Sword: Raptor Felling. More: https://digimon.net/reference_en/detail.php?directory_name=buraimon",
    "stats": {
     "power": 13,
@@ -45508,11 +44378,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-buraimon.png#0,0,63,73",
@@ -45538,7 +44403,7 @@
    "id": "v-tama/digimon/butenmon",
    "name": "Butenmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A god of war in crimson armour with a massive sword. Countless battles have brought its skill close to the limit of what a sword can do, and its strikes can shatter mountains. Moves: Sunburst Dance, Daybreak Flash. More: https://digimon.net/reference_en/detail.php?directory_name=butenmon",
    "stats": {
     "power": 25,
@@ -45551,11 +44416,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-butenmon.png#0,0,120,100",
@@ -45581,7 +44441,7 @@
    "id": "v-tama/digimon/centarumon",
    "name": "Centarumon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "Half man, half beast, with a cannon grown into its right arm. Jets of gas from its back push it close to the speed of sound. It is very proud and hates to be ordered around. Moves: Hunting Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=centalmon",
    "stats": {
     "power": 11,
@@ -45596,11 +44456,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-centarumon.png#0,0,60,82",
@@ -45626,7 +44481,7 @@
    "id": "v-tama/digimon/chirinmon",
    "name": "Chirinmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A holy beast from the dawn of the Digital World, almost as strong as a Mega. It hates fighting and loves all living things, but it does not hold back against anyone who is cruel for no reason. Moves: Wind Cutter Sword, Knowledge of Swiftness, Holy Wave. More: https://digimon.net/reference_en/detail.php?directory_name=tyilinmon",
    "stats": {
     "power": 20,
@@ -45640,11 +44495,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-chirinmon.png#0,0,74,102",
@@ -45670,7 +44520,7 @@
    "id": "v-tama/digimon/devitamamon",
    "name": "Devitamamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "What a Digitamamon becomes when it turns to darkness. It holds all the evil of the world, like Pandora's box, and hates whatever it sees. Its magic comes from a lost ancient language and only destroys. Moves: Black Death Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=devitamamon",
    "stats": {
     "power": 34,
@@ -45683,11 +44533,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-devitamamon.png#0,0,100,109",
@@ -45713,7 +44558,7 @@
    "id": "v-tama/digimon/dorugoramon",
    "name": "Dorugoramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A Digimon that was only a dream of its own DigiCore until the old interface on its forehead made it real. The dragon data inside turned it into pure destruction. Moves: Brave Metal, DORU-Din. More: https://digimon.net/reference_en/detail.php?directory_name=dorugoramon",
    "stats": {
     "power": 38,
@@ -45727,11 +44572,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-dorugoramon.png#0,0,137,121",
@@ -45757,7 +44597,7 @@
    "id": "v-tama/digimon/fugamon",
    "name": "Fugamon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "An ogre of the same clan as Ogremon, just as wild and just as fond of a fight. Its huge muscles smash everything around it. Moves: Evil Hurricane. More: https://digimon.net/reference_en/detail.php?directory_name=fugamon",
    "stats": {
     "power": 14,
@@ -45772,17 +44612,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -45884,7 +44714,7 @@
    "id": "v-tama/digimon/gawappamon",
    "name": "Gawappamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A mix of a music player and a kappa from old stories. It is nearly always cheerful and listening to music, but it cries if the disc on its head gets a scratch. Moves: DJ Shooter, Gawappa Punch, Gawappa Rapper. More: https://digimon.net/reference_en/detail.php?directory_name=gawappamon",
    "stats": {
     "power": 11,
@@ -45898,11 +44728,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-gawappamon.png#0,0,55,72",
@@ -45928,7 +44753,7 @@
    "id": "v-tama/digimon/giromon",
    "name": "Giromon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The Net Keeper, which floats through computer networks and drives out intruders with everything it has. If it is cornered it blows itself up and takes the intruder with it. Moves: Deadly Bomb. More: https://digimon.net/reference_en/detail.php?directory_name=giromon",
    "stats": {
     "power": 22,
@@ -45941,11 +44766,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-giromon.png#0,0,68,83",
@@ -45971,7 +44791,7 @@
    "id": "v-tama/digimon/goblimon",
    "name": "Goblimon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A little troublemaker that is clever but not brave. Goblimon hide in groups and wait to ambush someone, and run off in all directions when it goes wrong. Moves: Goblin Strike. More: https://digimon.net/reference_en/detail.php?directory_name=goburimon",
    "stats": {
     "power": 6,
@@ -45985,17 +44805,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -46092,7 +44902,7 @@
    "id": "v-tama/digimon/grademon",
    "name": "Grademon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The Golden Meteor, who breaks through enemy lines at great speed. Its twin swords are cursed and drive it into a rage. With a sword it is even better than the Royal Knight LordKnightmon. Moves: Cross Blade, Grade Slash. More: https://digimon.net/reference_en/detail.php?directory_name=grademon",
    "stats": {
     "power": 24,
@@ -46107,11 +44917,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-grademon.png#0,0,93,109",
@@ -46137,7 +44942,7 @@
    "id": "v-tama/digimon/hookmon",
    "name": "Hookmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A one-eyed pirate who sails the Net Ocean in search of a fabled white Whamon. Once its hook has hold of someone it never lets go. Moves: Captain Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=hookmon",
    "stats": {
     "power": 14,
@@ -46151,11 +44956,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-hookmon.png#0,0,63,74",
@@ -46181,7 +44981,7 @@
    "id": "v-tama/digimon/hyogamon",
    "name": "Hyogamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "An Ogremon from the cold lands. It flies into a rage when anyone steps into its territory, and sometimes fights Mojyamon over it. Moves: Snow Punch. More: https://digimon.net/reference_en/detail.php?directory_name=hyougamon",
    "stats": {
     "power": 13,
@@ -46195,17 +44995,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -46306,7 +45096,7 @@
    "id": "v-tama/digimon/jijimon",
    "name": "Jijimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "An old one who is said to have been there since the Digital World began, and to know all about it. It guides chosen humans in times of danger. It is far stronger than it looks, but rarely shows it. Moves: Death Hang. More: https://digimon.net/reference_en/detail.php?directory_name=jijimon",
    "stats": {
     "power": 28,
@@ -46319,11 +45109,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-jijimon.png#0,0,63,69",
@@ -46349,7 +45134,7 @@
    "id": "v-tama/digimon/jumbogamemon",
    "name": "JumboGamemon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A giant cyborg turtle that gave up some of its shell's strength to carry beam cannons all over its body. It believes that attack is the best defence. Moves: Megaton Hydro Laser, Jumbo Crater, Jumbo Jetter. More: https://digimon.net/reference_en/detail.php?directory_name=jumbogamemon",
    "stats": {
     "power": 36,
@@ -46362,11 +45147,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-jumbogamemon.png#0,0,99,131",
@@ -46392,7 +45172,7 @@
    "id": "v-tama/digimon/kabukimon",
    "name": "Kabukimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A flower Digimon armoured with the Digi-Egg of Sincerity. It hates sunlight but loves bright stage lights, and its strange, beautiful poses can leave an opponent staring. Moves: Cherry Blossom Storm, Wedge Attack. More: https://digimon.net/reference_en/detail.php?directory_name=kabukimon",
    "stats": {
     "power": 18,
@@ -46406,11 +45186,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-kabukimon.png#0,0,65,73",
@@ -46436,7 +45211,7 @@
    "id": "v-tama/digimon/kamemon",
    "name": "Kamemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A cyborg turtle with a shell like a computer mouse. It rolls into its enemies on the ball in its belly, or hides in its shell. Its helmet doesn't fit inside. Moves: Pointer Arrow, Met Tackle, Shell Guard. More: https://digimon.net/reference_en/detail.php?directory_name=kamemon",
    "stats": {
     "power": 4,
@@ -46450,11 +45225,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-kamemon.png#0,0,52,64",
@@ -46480,7 +45250,7 @@
    "id": "v-tama/digimon/kotemon",
    "name": "Kotemon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A hard worker who wants to be the greatest swordsman in the Digital World. It never takes off its mask, so nobody knows its face. It cries easily, but it cares for its friends and stands up for what is right. Moves: Thunder Kote, Hothead. More: https://digimon.net/reference_en/detail.php?directory_name=kotemon",
    "stats": {
     "power": 6,
@@ -46496,11 +45266,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-kotemon.png#0,0,67,66",
@@ -46526,7 +45291,7 @@
    "id": "v-tama/digimon/kudamon",
    "name": "Kudamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A calm holy beast that lives wrapped around a holy cartridge and hides in it when a fight goes badly. Its earring stores holy power, and how much it holds decides what it will become. Moves: Bullet Whirlwind, Blinding Ray. More: https://digimon.net/reference_en/detail.php?directory_name=kudamon",
    "stats": {
     "power": 4,
@@ -46539,11 +45304,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-kudamon.png#0,0,71,67",
@@ -46569,7 +45329,7 @@
    "id": "v-tama/digimon/matadormon",
    "name": "Matadormon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A vampire that fights by dancing. Its flowing clothes fool the enemy while many rapiers wait in its sleeves. It travels from land to land, because only the blood of the strong will do. Moves: Thousand Arrows, Bulldog, Earth-Shattering Stomp. More: https://digimon.net/reference_en/detail.php?directory_name=matadrmon",
    "stats": {
     "power": 22,
@@ -46583,11 +45343,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-matadormon.png#0,0,75,105",
@@ -46613,7 +45368,7 @@
    "id": "v-tama/digimon/metaletemon",
    "name": "MetalEtemon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The king of Digimon, back from hard battles as a full machine. It studied its own weak points and coated its whole body in Chrondigizoid. It fights with great strength and also with dirty tricks. Moves: Banana Slip. More: https://digimon.net/reference_en/detail.php?directory_name=metaletemon",
    "stats": {
     "power": 29,
@@ -46627,11 +45382,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-metaletemon.png#0,0,79,97",
@@ -46657,7 +45407,7 @@
    "id": "v-tama/digimon/muchomon",
    "name": "Muchomon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A bird from the warm south that can't fly, just like Penmon. It is always cheerful, dances to samba and is very proud of its bright colours. Moves: Tropical Beak. More: https://digimon.net/reference_en/detail.php?directory_name=muchomon",
    "stats": {
     "power": 6,
@@ -46671,17 +45421,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -46782,7 +45522,7 @@
    "id": "v-tama/digimon/mummymon",
    "name": "Mummymon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A mummy known as the Necromancer, because it can call up what is left of deleted Digimon. It says little and shows nothing, and when it is cornered it fires its beloved gun Obelisk in all directions. Moves: Snake Bandage, Necrophobia. More: https://digimon.net/reference_en/detail.php?directory_name=mummymon",
    "stats": {
     "power": 23,
@@ -46795,11 +45535,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-mummymon.png#0,0,61,95",
@@ -46825,7 +45560,7 @@
    "id": "v-tama/digimon/musyamon",
    "name": "Musyamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A video game hero that a virus turned into a savage warrior. Its armour is battered from endless battles. Its cursed sword drinks the life of those it cuts, and it wants to settle things with Leomon one day. Moves: Kirisute Gomen. More: https://digimon.net/reference_en/detail.php?directory_name=musyamon",
    "stats": {
     "power": 15,
@@ -46839,11 +45574,6 @@
    ],
    "usual": "adult",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-musyamon.png#0,0,74,78",
@@ -46869,7 +45599,7 @@
    "id": "v-tama/digimon/ogremon",
    "name": "Ogremon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "The Digimon Hunter, who picks fights even with those far stronger than itself. It is clever but always angry. It won its bone club by beating a SkullGreymon. Moves: Pummel Whack. More: https://digimon.net/reference_en/detail.php?directory_name=orgemon",
    "stats": {
     "power": 15,
@@ -46885,17 +45615,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -46997,7 +45717,7 @@
    "id": "v-tama/digimon/pandamon",
    "name": "Pandamon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A stuffed panda that thinks of itself as a lone wolf. Its blank stare and rude manner hide that it envies the popular Monzaemon. It is quick to pay back anyone who bothers it. Moves: Animal Nail. More: https://digimon.net/reference_en/detail.php?directory_name=pandamon",
    "stats": {
     "power": 21,
@@ -47012,11 +45732,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-pandamon.png#0,0,82,91",
@@ -47042,7 +45757,7 @@
    "id": "v-tama/digimon/penmon",
    "name": "Penmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A friendly penguin found in a computer at an Antarctic base. It waddles along behind people and can't fly, but it slides over ice on its belly at great speed and swims very well. Moves: Super Slap. More: https://digimon.net/reference_en/detail.php?directory_name=penmon",
    "stats": {
     "power": 5,
@@ -47056,17 +45771,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47167,7 +45872,7 @@
    "id": "v-tama/digimon/pharaohmon",
    "name": "Pharaohmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A golden mummy king who ruled much of the ancient Digital World and had its strange ruins built in a few days. Whoever falls to it goes to the land of the dead or serves it forever. Moves: Necromist. More: https://digimon.net/reference_en/detail.php?directory_name=pharaohmon",
    "stats": {
     "power": 30,
@@ -47182,11 +45887,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-pharaohmon.png#0,0,72,107",
@@ -47212,7 +45912,7 @@
    "id": "v-tama/digimon/platinumsukamon",
    "name": "PlatinumSukamon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A Sukamon that took in the data of rare metals and now shines like platinum. It looks very grand, but it is hardly any stronger than a normal Sukamon. Moves: Rare Metal Poop. More: https://digimon.net/reference_en/detail.php?directory_name=platinasukamon",
    "stats": {
     "power": 9,
@@ -47225,17 +45925,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47335,7 +46025,7 @@
    "id": "v-tama/digimon/reppamon",
    "name": "Reppamon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A weasel-like beast with a blade for a tail. The tail has a will of its own: it stops attacks from behind, but sometimes the two fight each other. It is hard to beat in a forest. Moves: Rolling Tackle, Lion Claw, Razor Wind. More: https://digimon.net/reference_en/detail.php?directory_name=reppamon",
    "stats": {
     "power": 11,
@@ -47349,17 +46039,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47456,7 +46136,7 @@
    "id": "v-tama/digimon/sangloupmon",
    "name": "Sangloupmon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A noble wolf that drinks blood and has been around since the Digital World began. It can break itself up into data and travel across the net, so it is almost impossible to catch. Moves: Sticker Blade, Black Mind. More: https://digimon.net/reference_en/detail.php?directory_name=sangloupmon",
    "stats": {
     "power": 13,
@@ -47470,17 +46150,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47576,7 +46246,7 @@
    "id": "v-tama/digimon/seasarmon",
    "name": "Seasarmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A guardian beast like the shisa statues that keep evil away. It looks fierce but is gentle, and protects its friends whatever it costs. It likes to lie in the sun, which gives it its strength. Moves: Ancient Firewall, Tiida Iya. More: https://digimon.net/reference_en/detail.php?directory_name=siesamon",
    "stats": {
     "power": 10,
@@ -47590,17 +46260,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47697,7 +46357,7 @@
    "id": "v-tama/digimon/shamamon",
    "name": "Shamamon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "The Goblimon that hears the will of the gods and tells its clan. It dances a strange dance until the message comes, and the clan plans by it. Moves: Shama Hammer. More: https://digimon.net/reference_en/detail.php?directory_name=shamamon",
    "stats": {
     "power": 6,
@@ -47711,17 +46371,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47818,7 +46468,7 @@
    "id": "v-tama/digimon/sinduramon",
    "name": "Sinduramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "The rooster of the Twelve Deva, who serves Baihumon. It loves quarrels and gossip, and pulls its head and wings into its round armour when attacked. Nothing gets through that shell. Moves: Púyaváha. More: https://digimon.net/reference_en/detail.php?directory_name=sinduramon",
    "stats": {
     "power": 17,
@@ -47832,11 +46482,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-sinduramon.png#0,0,102,94",
@@ -47862,7 +46507,7 @@
    "id": "v-tama/digimon/snowgoblimon",
    "name": "SnowGoblimon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A Goblimon that grew up in the snow, with a warm hat and vest. The soles of its feet are so thick that it can walk over snow without trouble. Moves: Snow Goblin Volt. More: https://digimon.net/reference_en/detail.php?directory_name=snowgoburimon",
    "stats": {
     "power": 6,
@@ -47876,17 +46521,7 @@
    ],
    "usual": "youngster",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -47982,7 +46617,7 @@
    "id": "v-tama/digimon/sorcermon",
    "name": "Sorcermon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A friend of Wizardmon from the magic world of Witchelny. It uses the magic of light and ice, and can heal wounds with a prayer. Moves: Crystal Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=sorcerimon",
    "stats": {
     "power": 10,
@@ -47998,17 +46633,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -48110,7 +46735,7 @@
    "id": "v-tama/digimon/susanomon",
    "name": "Susanomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The god of destruction and rebirth from the legends of the east. When the network breaks down it appears, wipes the old system away and builds a new one. Moves: Ama no Habakiri, Yakusa no Ikazuchi. More: https://digimon.net/reference_en/detail.php?directory_name=susanoomon",
    "stats": {
     "power": 37,
@@ -48130,11 +46755,6 @@
    ],
    "usual": "legend",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-susanomon.png#0,0,79,136",
@@ -48160,7 +46780,7 @@
    "id": "v-tama/digimon/tapirmon",
    "name": "Tapirmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A dream eater that may come from a computer that reads brain waves. It lives on dream data and can turn nightmares and viruses into something harmless. Moves: Nightmare Syndrome. More: https://digimon.net/reference_en/detail.php?directory_name=bakumon",
    "stats": {
     "power": 5,
@@ -48175,11 +46795,6 @@
    ],
    "usual": "youngster",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-tapirmon.png#0,0,49,73",
@@ -48205,7 +46820,7 @@
    "id": "v-tama/digimon/tekkamon",
    "name": "Tekkamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "Built by an evil hacker to destroy programs, as the rival of the Net Keeper Giromon. It wears a metal mask and cuts data apart with its sharp sword. Moves: Electronic Blast Sword, Skull Stand. More: https://digimon.net/reference_en/detail.php?directory_name=tekkamon",
    "stats": {
     "power": 23,
@@ -48218,11 +46833,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-tekkamon.png#0,0,82,79",
@@ -48248,7 +46858,7 @@
    "id": "v-tama/digimon/toucanmon",
    "name": "Toucanmon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A bird armoured with the Digi-Egg of Kindness. It has lived on the ground so long that it can't fly. It is shy and tries to hide in its shell, but its big beak always gets in the way. Moves: Pliers Cutter. More: https://digimon.net/reference_en/detail.php?directory_name=tocanmon",
    "stats": {
     "power": 18,
@@ -48262,11 +46872,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-toucanmon.png#0,0,79,67",
@@ -48292,7 +46897,7 @@
    "id": "v-tama/digimon/vajramon",
    "name": "Vajramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "The ox of the Twelve Deva, who serves Ebonwumon. It looks for the truth by training body and mind, loves justice and can't stand cowards. It swings its two swords with ease. Moves: Rodha. More: https://digimon.net/reference_en/detail.php?directory_name=vajramon",
    "stats": {
     "power": 24,
@@ -48306,11 +46911,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-vajramon.png#0,0,75,103",
@@ -48336,7 +46936,7 @@
    "id": "v-tama/digimon/whamon",
    "name": "Whamon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "One of the biggest Digimon of all, from the depths of the Net Ocean. It is so huge that a normal computer can't hold all its data. Moves: Tidal Wave. More: https://digimon.net/reference_en/detail.php?directory_name=whamon",
    "stats": {
     "power": 20,
@@ -48349,11 +46949,6 @@
    ],
    "usual": "elder",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-whamon.png#0,0,91,118",
@@ -48379,7 +46974,7 @@
    "id": "v-tama/digimon/wizardmon",
    "name": "Wizardmon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A wizard from another world, Witchelny, who came to train and become a great one. It has mastered the magic of fire and earth. It likes mischief, but it is shy and always hides its face. Moves: Thunder Cloud. More: https://digimon.net/reference_en/detail.php?directory_name=wizarmon",
    "stats": {
     "power": 11,
@@ -48393,17 +46988,7 @@
    ],
    "usual": "adult",
    "animation": {
-    "idle": {
-     "fps": 12
-    },
-    "walk": {
-     "fps": 12
-    },
-    "attack": {
-     "fps": 12
-    },
     "defeat": {
-     "fps": 12,
      "hold": [
       1,
       1,
@@ -48505,7 +47090,7 @@
    "id": "v-tama/digimon/chicchimon",
    "name": "Chicchimon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A chick covered in fluffy yellow down. It can't fly yet, so it hops about and beats its little wings as hard as it can. It is always grooming its long crest. In danger it lets out a cry so shrill that it stuns the enemy, and runs. Moves: Sonic Chirp. More: https://digimon.net/reference_en/detail.php?directory_name=chicchimon",
    "stats": {
     "power": 2,
@@ -48518,11 +47103,6 @@
    ],
    "usual": "toddler",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-chicchimon.png#0,0,63,77",
@@ -48548,7 +47128,7 @@
    "id": "v-tama/digimon/dorimon",
    "name": "Dorimon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A wild little thing that doesn't want to be tamed. It charges at anyone who comes near, with its hard, pointed ears as horns, but once it is running it can't turn. Moves: Metal Drop. More: https://digimon.net/reference_en/detail.php?directory_name=dorimon",
    "stats": {
     "power": 4,
@@ -48561,11 +47141,6 @@
    ],
    "usual": "toddler",
    "secret": true,
-   "animation": {
-    "idle": {
-     "fps": 12
-    }
-   },
    "sprites": {
     "idle": [
      "sprites/digimon-dorimon.png#0,0,49,54",
