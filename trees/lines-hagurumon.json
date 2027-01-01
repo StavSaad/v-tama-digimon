@@ -50,13 +50,7 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/gigadramon",
-     "when": {
-      "mistakesMin": 5
-     }
-    },
-    {
-     "to": "v-tama/digimon/megadramon",
+     "to": "v-tama/digimon/andromon",
      "when": {}
     }
    ]
@@ -113,44 +107,6 @@
      "when": {}
     }
    ]
-  },
-  {
-   "m": "v-tama/digimon/megadramon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/machineramon",
-     "when": {
-      "fuse": {
-       "by": "monster",
-       "id": "v-tama/digimon/gigadramon"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/gigadramon",
-   "level": "elder",
-   "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/machineramon",
-     "when": {
-      "fuse": {
-       "by": "monster",
-       "id": "v-tama/digimon/megadramon"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "m": "v-tama/digimon/machineramon",
-   "level": "legend",
-   "hours": null,
-   "next": []
   },
   {
    "m": "v-tama/digimon/espimon",
