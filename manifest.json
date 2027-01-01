@@ -9,7 +9,7 @@
  "contains": {
   "monsters": 584,
   "secret": 108,
-  "trees": 27,
+  "trees": 26,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -23,7 +23,6 @@
    "v-tama/lines/biyomon",
    "v-tama/lines/tentomon",
    "v-tama/lines/palmon",
-   "v-tama/lines/budmon",
    "v-tama/lines/gomamon",
    "v-tama/lines/betamon",
    "v-tama/lines/patamon",
