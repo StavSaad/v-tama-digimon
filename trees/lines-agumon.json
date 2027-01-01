@@ -57,6 +57,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/geogreymon",
+     "when": {
+      "trainingsMin": 6
+     }
+    },
+    {
      "to": "v-tama/digimon/greymon-xw-orange",
      "when": {
       "winsMin": 5
@@ -318,6 +324,23 @@
   },
   {
    "m": "v-tama/digimon/skullgreymon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/geogreymon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/rizegreymon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/rizegreymon",
    "level": "elder",
    "hours": null,
    "next": []
