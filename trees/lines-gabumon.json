@@ -263,6 +263,16 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/omnimon-alter-b",
+     "when": {
+      "mistakesMin": 5,
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/blitzgreymon"
+      }
+     }
+    },
+    {
      "to": "v-tama/digimon/omnimon-alters",
      "when": {
       "fuse": {
@@ -275,6 +285,12 @@
   },
   {
    "m": "v-tama/digimon/omnimon-alters",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/omnimon-alter-b",
    "level": "me/level/2i3izf",
    "hours": null,
    "next": []
