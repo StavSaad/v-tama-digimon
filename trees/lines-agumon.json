@@ -110,6 +110,15 @@
       "trainingsMin": 8,
       "winsMin": 5
      }
+    },
+    {
+     "to": "v-tama/digimon/blitzgreymon",
+     "when": {
+      "rate": {
+       "min": 70,
+       "games": 10
+      }
+     }
     }
    ]
   },
@@ -449,6 +458,12 @@
   },
   {
    "m": "v-tama/digimon/gaiomon-itto",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/blitzgreymon",
    "level": "legend",
    "hours": null,
    "next": []
