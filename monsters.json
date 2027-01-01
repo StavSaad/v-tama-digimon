@@ -42567,7 +42567,7 @@
    "id": "v-tama/digimon/commandramon",
    "name": "Commandramon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 11,
    "look": "A foot soldier of the D-Brigade, a secret unit of dragon cyborgs. Its treated skin copies the colours around it as they change, so most targets fall without ever seeing it. Moves: M16 Assassin, DCD Bomb. More: https://digimon.net/reference_en/detail.php?directory_name=commandramon",
    "stats": {
     "power": 5,
@@ -42583,10 +42583,9 @@
    "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-commandramon/idle_1.png"
+     "sprites/digimon-commandramon.png#0,0,67,66"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/sealsdramon",
