@@ -34436,6 +34436,151 @@
    }
   },
   {
+   "id": "v-tama/digimon/gaiomon-itto",
+   "name": "Gaiomon: Itto Mode",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Gaiomon after it lost a battle and trained beyond what anyone can imagine. Ogre data asleep in its core has woken, and it now fights with a single great sword in a school passed down in the East. It cuts so fast and so quietly that its foes don't notice they were hit. Moves: Binding Whirlwind, Kikurin Thunder Slash, Splendid Blade of Tranquility. More: https://digimon.net/reference_en/detail.php?directory_name=gaioumon_itto",
+   "stats": {
+    "power": 36,
+    "guard": 20,
+    "speed": 32
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/nature-spirits",
+    "v-tama/traits/field/dragons-roar"
+   ],
+   "usual": "legend",
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-gaiomon-itto.png#0,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#0,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#0,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#96,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#192,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#288,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#384,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#480,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#576,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#576,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#576,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#576,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#576,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#672,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#768,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#288,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#864,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#960,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#0,0,96,115",
+     "sprites/digimon-gaiomon-itto.png#0,0,96,115"
+    ],
+    "walk": [
+     "sprites/digimon-gaiomon-itto.png#0,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#168,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#336,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#504,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#672,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#840,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#1008,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#1176,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#1344,115,168,116",
+     "sprites/digimon-gaiomon-itto.png#1512,115,168,116"
+    ],
+    "attack": [
+     "sprites/digimon-gaiomon-itto.png#0,231,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,231,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,413,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,413,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,595,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,595,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,777,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,777,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,959,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,959,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,1141,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,1141,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,1323,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,1323,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,1505,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,1505,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,1687,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,1687,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,1869,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,1869,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,2051,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,2051,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,2233,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,2233,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,2415,726,182",
+     "sprites/digimon-gaiomon-itto.png#726,2415,726,182",
+     "sprites/digimon-gaiomon-itto.png#0,2597,726,182"
+    ],
+    "defeat": [
+     "sprites/digimon-gaiomon-itto.png#0,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#112,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#112,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#224,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#336,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#336,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#448,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#448,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#560,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#672,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#784,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#784,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#784,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#784,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#784,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#784,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#896,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#1008,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#1120,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#1232,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#1344,2779,112,111",
+     "sprites/digimon-gaiomon-itto.png#1456,2779,112,111"
+    ]
+   }
+  },
+  {
    "id": "v-tama/digimon/aeroveedramon",
    "name": "AeroVeedramon",
    "creator": "v-tama",

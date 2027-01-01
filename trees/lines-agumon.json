@@ -237,6 +237,30 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/gaiomon-itto",
+     "when": {
+      "recent": [
+       {
+        "by": "trait",
+        "id": "v-tama/traits/field/toho-braves",
+        "lives": 3
+       }
+      ]
+     }
+    },
+    {
+     "to": "v-tama/digimon/gaiomon-itto",
+     "when": {
+      "recent": [
+       {
+        "by": "trait",
+        "id": "me/trait/amum9q",
+        "lives": 3
+       }
+      ]
+     }
+    },
+    {
      "to": "v-tama/digimon/gaiomon",
      "when": {
       "rate": {
@@ -419,6 +443,12 @@
   },
   {
    "m": "v-tama/digimon/gaiomon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/gaiomon-itto",
    "level": "legend",
    "hours": null,
    "next": []
