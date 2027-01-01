@@ -2224,7 +2224,7 @@
    "id": "v-tama/digimon/geogreymon",
    "name": "GeoGreymon",
    "creator": "v-tama",
-   "version": 16,
+   "version": 18,
    "look": "A close cousin of Greymon whose whole body has grown into a weapon, with a larger, sharper helmet. It mixes huge blasts of fire with a crushing horn charge. Moves: Mega Flame, Mega Burst, Horn Impulse. More: https://digimon.net/reference_en/detail.php?directory_name=geogreymon",
    "stats": {
     "power": 17,
@@ -2238,34 +2238,72 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "adult",
-   "secret": true,
    "animation": {
     "idle": {
      "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
-    "walk": [
-     "sprites/digimon-geogreymon.png#555,0,111,83",
+    "idle": [
+     "sprites/digimon-geogreymon.png#0,0,111,83",
+     "sprites/digimon-geogreymon.png#0,0,111,83",
+     "sprites/digimon-geogreymon.png#0,0,111,83",
+     "sprites/digimon-geogreymon.png#111,0,111,83",
+     "sprites/digimon-geogreymon.png#222,0,111,83",
+     "sprites/digimon-geogreymon.png#333,0,111,83",
+     "sprites/digimon-geogreymon.png#444,0,111,83",
      "sprites/digimon-geogreymon.png#555,0,111,83",
      "sprites/digimon-geogreymon.png#666,0,111,83",
      "sprites/digimon-geogreymon.png#777,0,111,83",
      "sprites/digimon-geogreymon.png#0,83,111,83",
      "sprites/digimon-geogreymon.png#111,83,111,83",
+     "sprites/digimon-geogreymon.png#111,83,111,83"
+    ],
+    "walk": [
+     "sprites/digimon-geogreymon.png#222,83,111,83",
      "sprites/digimon-geogreymon.png#222,83,111,83",
      "sprites/digimon-geogreymon.png#333,83,111,83",
      "sprites/digimon-geogreymon.png#444,83,111,83",
      "sprites/digimon-geogreymon.png#555,83,111,83",
      "sprites/digimon-geogreymon.png#666,83,111,83",
      "sprites/digimon-geogreymon.png#777,83,111,83",
-     "sprites/digimon-geogreymon.png#0,166,111,83"
-    ],
-    "attack": [
+     "sprites/digimon-geogreymon.png#0,166,111,83",
      "sprites/digimon-geogreymon.png#111,166,111,83",
      "sprites/digimon-geogreymon.png#222,166,111,83",
      "sprites/digimon-geogreymon.png#333,166,111,83",
      "sprites/digimon-geogreymon.png#444,166,111,83",
-     "sprites/digimon-geogreymon.png#555,166,111,83",
+     "sprites/digimon-geogreymon.png#555,166,111,83"
+    ],
+    "attack": [
      "sprites/digimon-geogreymon.png#666,166,111,83",
      "sprites/digimon-geogreymon.png#777,166,111,83",
      "sprites/digimon-geogreymon.png#0,249,111,83",
@@ -2276,45 +2314,32 @@
      "sprites/digimon-geogreymon.png#555,249,111,83",
      "sprites/digimon-geogreymon.png#666,249,111,83",
      "sprites/digimon-geogreymon.png#777,249,111,83",
-     "sprites/digimon-geogreymon.png#0,332,111,83"
-    ],
-    "defeat": [
+     "sprites/digimon-geogreymon.png#0,332,111,83",
      "sprites/digimon-geogreymon.png#111,332,111,83",
      "sprites/digimon-geogreymon.png#222,332,111,83",
      "sprites/digimon-geogreymon.png#333,332,111,83",
      "sprites/digimon-geogreymon.png#444,332,111,83",
-     "sprites/digimon-geogreymon.png#555,332,111,83",
+     "sprites/digimon-geogreymon.png#555,332,111,83"
+    ],
+    "defeat": [
      "sprites/digimon-geogreymon.png#666,332,111,83",
      "sprites/digimon-geogreymon.png#777,332,111,83",
      "sprites/digimon-geogreymon.png#0,415,111,83",
      "sprites/digimon-geogreymon.png#111,415,111,83",
-     "sprites/digimon-geogreymon.png#222,415,111,83",
      "sprites/digimon-geogreymon.png#222,415,111,83",
      "sprites/digimon-geogreymon.png#333,415,111,83",
      "sprites/digimon-geogreymon.png#444,415,111,83",
      "sprites/digimon-geogreymon.png#555,415,111,83",
      "sprites/digimon-geogreymon.png#666,415,111,83",
      "sprites/digimon-geogreymon.png#777,415,111,83",
+     "sprites/digimon-geogreymon.png#777,415,111,83",
      "sprites/digimon-geogreymon.png#0,498,111,83",
-     "sprites/digimon-geogreymon.png#111,498,111,83"
-    ],
-    "idle": [
-     "sprites/digimon-geogreymon.png#0,0,111,83",
-     "sprites/digimon-geogreymon.png#0,0,111,83",
-     "sprites/digimon-geogreymon.png#111,0,111,83",
-     "sprites/digimon-geogreymon.png#111,0,111,83",
-     "sprites/digimon-geogreymon.png#222,0,111,83",
-     "sprites/digimon-geogreymon.png#222,0,111,83",
-     "sprites/digimon-geogreymon.png#333,0,111,83",
-     "sprites/digimon-geogreymon.png#333,0,111,83",
-     "sprites/digimon-geogreymon.png#444,0,111,83",
-     "sprites/digimon-geogreymon.png#444,0,111,83",
-     "sprites/digimon-geogreymon.png#333,0,111,83",
-     "sprites/digimon-geogreymon.png#333,0,111,83",
-     "sprites/digimon-geogreymon.png#222,0,111,83",
-     "sprites/digimon-geogreymon.png#222,0,111,83",
-     "sprites/digimon-geogreymon.png#111,0,111,83",
-     "sprites/digimon-geogreymon.png#111,0,111,83"
+     "sprites/digimon-geogreymon.png#111,498,111,83",
+     "sprites/digimon-geogreymon.png#222,498,111,83",
+     "sprites/digimon-geogreymon.png#333,498,111,83",
+     "sprites/digimon-geogreymon.png#444,498,111,83",
+     "sprites/digimon-geogreymon.png#555,498,111,83",
+     "sprites/digimon-geogreymon.png#666,498,111,83"
     ]
    }
   },
