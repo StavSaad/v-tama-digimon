@@ -31074,6 +31074,127 @@
    }
   },
   {
+   "id": "v-tama/digimon/aegiochusmon-dark",
+   "name": "Aegiochusmon: Dark",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "Aegiochusmon drawing on evil data, which has spread from the crystal in its chest through its whole body. It sees everything as prey, and the red electricity it gives off carries viruses that it plants in the wounds of its foes. Moves: Triangler, Plasmadness, Death Dinner. More: https://digimon.net/reference_en/detail.php?directory_name=aegiochusmon%3Adark",
+   "stats": {
+    "power": 22,
+    "guard": 13,
+    "speed": 21
+   },
+   "traits": [
+    "v-tama/traits/attribute/vaccine",
+    "v-tama/traits/field/virus-busters",
+    "v-tama/traits/field/nightmare-soldiers",
+    "v-tama/traits/field/celestial-walker"
+   ],
+   "usual": "elder",
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
+   "sprites": {
+    "walk": [
+     "sprites/digimon-aegiochusmon-dark.png#0,576,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,576,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,576,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,720,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,720,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,720,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,864,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,864,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,864,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1008,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,1008,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,1008,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1152,310,144"
+    ],
+    "attack": [
+     "sprites/digimon-aegiochusmon-dark.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,1296,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1440,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,1440,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1584,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,1584,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1728,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,1728,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1872,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,1872,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,2016,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,2016,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,2160,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,2160,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,2304,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,2304,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,2448,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,2448,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,2592,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#524,2592,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1296,524,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,1296,524,144"
+    ],
+    "defeat": [
+     "sprites/digimon-aegiochusmon-dark.png#0,2736,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,2736,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,2736,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,2880,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,2880,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,2880,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,3024,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,3024,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,3024,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,3168,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,3168,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,3168,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,3168,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,3312,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,3312,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,3312,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,3456,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,3456,310,144"
+    ],
+    "idle": [
+     "sprites/digimon-aegiochusmon-dark.png#0,0,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,0,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,0,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,0,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,0,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,144,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,144,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,144,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,288,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#310,288,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#620,288,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,432,310,144",
+     "sprites/digimon-aegiochusmon-dark.png#0,432,310,144"
+    ]
+   }
+  },
+  {
    "id": "v-tama/digimon/aegiochusmon-holy",
    "name": "Aegiochusmon: Holy",
    "creator": "v-tama",
