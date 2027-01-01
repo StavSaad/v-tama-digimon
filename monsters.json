@@ -35738,7 +35738,7 @@
    "id": "v-tama/digimon/brachiomon",
    "name": "Brachiomon",
    "creator": "v-tama",
-   "version": 3,
+   "version": 4,
    "look": "A huge, gentle plant eater with a very long neck. It never attacks without a reason, but anyone caught under its feet is in trouble. Moves: Brachio Bubble. More: https://digimon.net/reference_en/detail.php?directory_name=brachiomon",
    "stats": {
     "power": 19,
@@ -35753,22 +35753,120 @@
     "v-tama/traits/field/dragons-roar"
    ],
    "usual": "elder",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-brachiomon.png#0,0,71,128",
-     "sprites/digimon-brachiomon.png#71,0,71,128",
-     "sprites/digimon-brachiomon.png#142,0,71,128",
-     "sprites/digimon-brachiomon.png#213,0,71,128",
-     "sprites/digimon-brachiomon.png#284,0,71,128",
-     "sprites/digimon-brachiomon.png#213,0,71,128",
-     "sprites/digimon-brachiomon.png#142,0,71,128",
-     "sprites/digimon-brachiomon.png#71,0,71,128"
+     "sprites/digimon-brachiomon.png#0,0,74,126",
+     "sprites/digimon-brachiomon.png#0,0,74,126",
+     "sprites/digimon-brachiomon.png#0,0,74,126",
+     "sprites/digimon-brachiomon.png#74,0,74,126",
+     "sprites/digimon-brachiomon.png#148,0,74,126",
+     "sprites/digimon-brachiomon.png#222,0,74,126",
+     "sprites/digimon-brachiomon.png#296,0,74,126",
+     "sprites/digimon-brachiomon.png#370,0,74,126",
+     "sprites/digimon-brachiomon.png#370,0,74,126",
+     "sprites/digimon-brachiomon.png#370,0,74,126",
+     "sprites/digimon-brachiomon.png#444,0,74,126",
+     "sprites/digimon-brachiomon.png#444,0,74,126",
+     "sprites/digimon-brachiomon.png#370,0,74,126",
+     "sprites/digimon-brachiomon.png#518,0,74,126",
+     "sprites/digimon-brachiomon.png#296,0,74,126",
+     "sprites/digimon-brachiomon.png#592,0,74,126",
+     "sprites/digimon-brachiomon.png#666,0,74,126",
+     "sprites/digimon-brachiomon.png#740,0,74,126",
+     "sprites/digimon-brachiomon.png#0,0,74,126",
+     "sprites/digimon-brachiomon.png#0,0,74,126"
+    ],
+    "walk": [
+     "sprites/digimon-brachiomon.png#0,126,74,126",
+     "sprites/digimon-brachiomon.png#74,126,74,126",
+     "sprites/digimon-brachiomon.png#148,126,74,126",
+     "sprites/digimon-brachiomon.png#222,126,74,126",
+     "sprites/digimon-brachiomon.png#296,126,74,126",
+     "sprites/digimon-brachiomon.png#370,126,74,126",
+     "sprites/digimon-brachiomon.png#444,126,74,126",
+     "sprites/digimon-brachiomon.png#518,126,74,126",
+     "sprites/digimon-brachiomon.png#592,126,74,126",
+     "sprites/digimon-brachiomon.png#666,126,74,126",
+     "sprites/digimon-brachiomon.png#740,126,74,126",
+     "sprites/digimon-brachiomon.png#814,126,74,126"
+    ],
+    "attack": [
+     "sprites/digimon-brachiomon.png#0,252,298,126",
+     "sprites/digimon-brachiomon.png#298,252,298,126",
+     "sprites/digimon-brachiomon.png#596,252,298,126",
+     "sprites/digimon-brachiomon.png#894,252,298,126",
+     "sprites/digimon-brachiomon.png#0,378,298,126",
+     "sprites/digimon-brachiomon.png#298,378,298,126",
+     "sprites/digimon-brachiomon.png#596,378,298,126",
+     "sprites/digimon-brachiomon.png#894,378,298,126",
+     "sprites/digimon-brachiomon.png#0,504,298,126",
+     "sprites/digimon-brachiomon.png#298,504,298,126",
+     "sprites/digimon-brachiomon.png#596,504,298,126",
+     "sprites/digimon-brachiomon.png#894,504,298,126",
+     "sprites/digimon-brachiomon.png#0,630,298,126",
+     "sprites/digimon-brachiomon.png#298,630,298,126",
+     "sprites/digimon-brachiomon.png#596,630,298,126",
+     "sprites/digimon-brachiomon.png#894,630,298,126",
+     "sprites/digimon-brachiomon.png#0,756,298,126",
+     "sprites/digimon-brachiomon.png#298,756,298,126",
+     "sprites/digimon-brachiomon.png#596,756,298,126",
+     "sprites/digimon-brachiomon.png#894,756,298,126",
+     "sprites/digimon-brachiomon.png#0,882,298,126",
+     "sprites/digimon-brachiomon.png#0,252,298,126"
+    ],
+    "defeat": [
+     "sprites/digimon-brachiomon.png#0,1008,156,126",
+     "sprites/digimon-brachiomon.png#156,1008,156,126",
+     "sprites/digimon-brachiomon.png#312,1008,156,126",
+     "sprites/digimon-brachiomon.png#468,1008,156,126",
+     "sprites/digimon-brachiomon.png#624,1008,156,126",
+     "sprites/digimon-brachiomon.png#780,1008,156,126",
+     "sprites/digimon-brachiomon.png#936,1008,156,126",
+     "sprites/digimon-brachiomon.png#0,1134,156,126",
+     "sprites/digimon-brachiomon.png#156,1134,156,126",
+     "sprites/digimon-brachiomon.png#312,1134,156,126",
+     "sprites/digimon-brachiomon.png#312,1134,156,126",
+     "sprites/digimon-brachiomon.png#312,1134,156,126",
+     "sprites/digimon-brachiomon.png#312,1134,156,126",
+     "sprites/digimon-brachiomon.png#468,1134,156,126",
+     "sprites/digimon-brachiomon.png#624,1134,156,126",
+     "sprites/digimon-brachiomon.png#780,1134,156,126",
+     "sprites/digimon-brachiomon.png#936,1134,156,126",
+     "sprites/digimon-brachiomon.png#0,1260,156,126"
     ]
    }
   },

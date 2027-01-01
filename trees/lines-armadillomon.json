@@ -91,6 +91,12 @@
        "id": "v-tama/digimon/angemon"
       }
      }
+    },
+    {
+     "to": "v-tama/digimon/brachiomon",
+     "when": {
+      "trainingsMin": 6
+     }
     }
    ]
   },
@@ -110,6 +116,12 @@
   {
    "m": "v-tama/digimon/slashangemon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/brachiomon",
+   "level": "elder",
    "hours": null,
    "next": []
   },
