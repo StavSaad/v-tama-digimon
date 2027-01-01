@@ -35478,7 +35478,7 @@
    "id": "v-tama/digimon/gigaseadramon",
    "name": "GigaSeadramon",
    "creator": "v-tama",
-   "version": 15,
+   "version": 16,
    "look": "A gigantic sea cyborg, longer than Whamon, built in secret by the Crack Team after MetalSeadramon turned out so well. It carries other Digimon inside its body and can surface anywhere on the Net Ocean to start an invasion. Moves: Giga Sea Destroyer, Sky Wave. More: https://digimon.net/reference_en/detail.php?directory_name=gigaseadramon",
    "stats": {
     "power": 34,
@@ -35494,14 +35494,22 @@
    "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-gigaseadramon.png#0,0,109,106",
-     "sprites/digimon-gigaseadramon.png#109,0,109,106",
-     "sprites/digimon-gigaseadramon.png#218,0,109,106",
-     "sprites/digimon-gigaseadramon.png#327,0,109,106",
-     "sprites/digimon-gigaseadramon.png#436,0,109,106",
-     "sprites/digimon-gigaseadramon.png#545,0,109,106",
-     "sprites/digimon-gigaseadramon.png#654,0,109,106",
-     "sprites/digimon-gigaseadramon.png#763,0,109,106"
+     "sprites/digimon-gigaseadramon.png#0,0,150,146",
+     "sprites/digimon-gigaseadramon.png#150,0,150,146",
+     "sprites/digimon-gigaseadramon.png#300,0,150,146",
+     "sprites/digimon-gigaseadramon.png#450,0,150,146",
+     "sprites/digimon-gigaseadramon.png#600,0,150,146",
+     "sprites/digimon-gigaseadramon.png#750,0,150,146",
+     "sprites/digimon-gigaseadramon.png#900,0,150,146",
+     "sprites/digimon-gigaseadramon.png#1050,0,150,146",
+     "sprites/digimon-gigaseadramon.png#0,146,150,146",
+     "sprites/digimon-gigaseadramon.png#150,146,150,146",
+     "sprites/digimon-gigaseadramon.png#300,146,150,146",
+     "sprites/digimon-gigaseadramon.png#450,146,150,146",
+     "sprites/digimon-gigaseadramon.png#600,146,150,146",
+     "sprites/digimon-gigaseadramon.png#750,146,150,146",
+     "sprites/digimon-gigaseadramon.png#900,146,150,146",
+     "sprites/digimon-gigaseadramon.png#1050,146,150,146"
     ]
    }
   },
