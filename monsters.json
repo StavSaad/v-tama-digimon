@@ -38314,7 +38314,7 @@
    "id": "v-tama/digimon/justimon",
    "name": "Justimon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 4,
    "look": "A hero in a fluttering red scarf, loved by the smallest Digimon. It comes like the wind, deals out justice and is gone. It swaps its arm for power, electricity or a blade. Moves: Trinity Arm, Justice Kick. More: https://digimon.net/reference_en/detail.php?directory_name=justimon",
    "stats": {
     "power": 30,
@@ -38327,22 +38327,116 @@
     "v-tama/traits/field/virus-busters"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-justimon.png#0,0,77,98",
-     "sprites/digimon-justimon.png#77,0,77,98",
-     "sprites/digimon-justimon.png#154,0,77,98",
-     "sprites/digimon-justimon.png#231,0,77,98",
-     "sprites/digimon-justimon.png#308,0,77,98",
-     "sprites/digimon-justimon.png#231,0,77,98",
-     "sprites/digimon-justimon.png#154,0,77,98",
-     "sprites/digimon-justimon.png#77,0,77,98"
+     "sprites/digimon-justimon.png#0,0,94,99",
+     "sprites/digimon-justimon.png#0,0,94,99",
+     "sprites/digimon-justimon.png#0,0,94,99",
+     "sprites/digimon-justimon.png#94,0,94,99",
+     "sprites/digimon-justimon.png#188,0,94,99",
+     "sprites/digimon-justimon.png#282,0,94,99",
+     "sprites/digimon-justimon.png#376,0,94,99",
+     "sprites/digimon-justimon.png#470,0,94,99",
+     "sprites/digimon-justimon.png#564,0,94,99",
+     "sprites/digimon-justimon.png#564,0,94,99",
+     "sprites/digimon-justimon.png#564,0,94,99",
+     "sprites/digimon-justimon.png#658,0,94,99",
+     "sprites/digimon-justimon.png#752,0,94,99",
+     "sprites/digimon-justimon.png#846,0,94,99",
+     "sprites/digimon-justimon.png#940,0,94,99",
+     "sprites/digimon-justimon.png#0,0,94,99"
+    ],
+    "walk": [
+     "sprites/digimon-justimon.png#0,99,84,102",
+     "sprites/digimon-justimon.png#84,99,84,102",
+     "sprites/digimon-justimon.png#168,99,84,102",
+     "sprites/digimon-justimon.png#252,99,84,102",
+     "sprites/digimon-justimon.png#336,99,84,102",
+     "sprites/digimon-justimon.png#420,99,84,102",
+     "sprites/digimon-justimon.png#504,99,84,102",
+     "sprites/digimon-justimon.png#588,99,84,102"
+    ],
+    "attack": [
+     "sprites/digimon-justimon.png#0,201,364,146",
+     "sprites/digimon-justimon.png#364,201,364,146",
+     "sprites/digimon-justimon.png#728,201,364,146",
+     "sprites/digimon-justimon.png#1092,201,364,146",
+     "sprites/digimon-justimon.png#1456,201,364,146",
+     "sprites/digimon-justimon.png#1820,201,364,146",
+     "sprites/digimon-justimon.png#0,347,364,146",
+     "sprites/digimon-justimon.png#364,347,364,146",
+     "sprites/digimon-justimon.png#728,347,364,146",
+     "sprites/digimon-justimon.png#1092,347,364,146",
+     "sprites/digimon-justimon.png#1456,347,364,146",
+     "sprites/digimon-justimon.png#1820,347,364,146",
+     "sprites/digimon-justimon.png#0,493,364,146",
+     "sprites/digimon-justimon.png#364,493,364,146",
+     "sprites/digimon-justimon.png#728,493,364,146",
+     "sprites/digimon-justimon.png#1092,493,364,146",
+     "sprites/digimon-justimon.png#1456,493,364,146",
+     "sprites/digimon-justimon.png#1820,493,364,146",
+     "sprites/digimon-justimon.png#0,639,364,146",
+     "sprites/digimon-justimon.png#364,639,364,146",
+     "sprites/digimon-justimon.png#728,639,364,146",
+     "sprites/digimon-justimon.png#1092,639,364,146",
+     "sprites/digimon-justimon.png#1456,639,364,146",
+     "sprites/digimon-justimon.png#1820,639,364,146",
+     "sprites/digimon-justimon.png#0,785,364,146",
+     "sprites/digimon-justimon.png#0,785,364,146"
+    ],
+    "defeat": [
+     "sprites/digimon-justimon.png#0,931,90,103",
+     "sprites/digimon-justimon.png#90,931,90,103",
+     "sprites/digimon-justimon.png#180,931,90,103",
+     "sprites/digimon-justimon.png#270,931,90,103",
+     "sprites/digimon-justimon.png#360,931,90,103",
+     "sprites/digimon-justimon.png#450,931,90,103",
+     "sprites/digimon-justimon.png#540,931,90,103",
+     "sprites/digimon-justimon.png#630,931,90,103",
+     "sprites/digimon-justimon.png#720,931,90,103",
+     "sprites/digimon-justimon.png#810,931,90,103",
+     "sprites/digimon-justimon.png#900,931,90,103",
+     "sprites/digimon-justimon.png#990,931,90,103",
+     "sprites/digimon-justimon.png#990,931,90,103",
+     "sprites/digimon-justimon.png#1080,931,90,103",
+     "sprites/digimon-justimon.png#1170,931,90,103",
+     "sprites/digimon-justimon.png#1260,931,90,103",
+     "sprites/digimon-justimon.png#1350,931,90,103",
+     "sprites/digimon-justimon.png#1440,931,90,103"
     ]
    }
   },
