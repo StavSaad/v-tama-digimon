@@ -3235,7 +3235,7 @@
    "id": "v-tama/digimon/blitzgreymon",
    "name": "BlitzGreymon",
    "creator": "v-tama",
-   "version": 11,
+   "version": 13,
    "look": "A lightning-powered cousin of WarGreymon. Stakes on its arms shock enemies from the inside, its back cannons double as boosters, and a plasma barrier protects it. Moves: Plasma Stake, Thunder Vernier, Elec Guard. More: https://digimon.net/reference_en/detail.php?directory_name=blitzgreymon",
    "stats": {
     "power": 36,
@@ -3247,13 +3247,140 @@
     "v-tama/traits/field/metal-empire"
    ],
    "usual": "legend",
-   "secret": true,
+   "animation": {
+    "idle": {
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-blitzgreymon/idle_1.png"
+     "sprites/digimon-blitzgreymon.png#0,0,116,100",
+     "sprites/digimon-blitzgreymon.png#0,0,116,100",
+     "sprites/digimon-blitzgreymon.png#0,0,116,100",
+     "sprites/digimon-blitzgreymon.png#116,0,116,100",
+     "sprites/digimon-blitzgreymon.png#232,0,116,100",
+     "sprites/digimon-blitzgreymon.png#348,0,116,100",
+     "sprites/digimon-blitzgreymon.png#464,0,116,100",
+     "sprites/digimon-blitzgreymon.png#580,0,116,100",
+     "sprites/digimon-blitzgreymon.png#696,0,116,100",
+     "sprites/digimon-blitzgreymon.png#696,0,116,100",
+     "sprites/digimon-blitzgreymon.png#696,0,116,100",
+     "sprites/digimon-blitzgreymon.png#696,0,116,100",
+     "sprites/digimon-blitzgreymon.png#696,0,116,100",
+     "sprites/digimon-blitzgreymon.png#812,0,116,100",
+     "sprites/digimon-blitzgreymon.png#928,0,116,100",
+     "sprites/digimon-blitzgreymon.png#348,0,116,100",
+     "sprites/digimon-blitzgreymon.png#1044,0,116,100",
+     "sprites/digimon-blitzgreymon.png#1160,0,116,100",
+     "sprites/digimon-blitzgreymon.png#0,0,116,100",
+     "sprites/digimon-blitzgreymon.png#0,0,116,100"
+    ],
+    "walk": [
+     "sprites/digimon-blitzgreymon.png#0,100,118,102",
+     "sprites/digimon-blitzgreymon.png#118,100,118,102",
+     "sprites/digimon-blitzgreymon.png#236,100,118,102",
+     "sprites/digimon-blitzgreymon.png#354,100,118,102",
+     "sprites/digimon-blitzgreymon.png#472,100,118,102",
+     "sprites/digimon-blitzgreymon.png#590,100,118,102",
+     "sprites/digimon-blitzgreymon.png#708,100,118,102",
+     "sprites/digimon-blitzgreymon.png#826,100,118,102",
+     "sprites/digimon-blitzgreymon.png#944,100,118,102",
+     "sprites/digimon-blitzgreymon.png#1062,100,118,102"
+    ],
+    "attack": [
+     "sprites/digimon-blitzgreymon.png#0,202,758,137",
+     "sprites/digimon-blitzgreymon.png#758,202,758,137",
+     "sprites/digimon-blitzgreymon.png#0,339,758,137",
+     "sprites/digimon-blitzgreymon.png#758,339,758,137",
+     "sprites/digimon-blitzgreymon.png#0,476,758,137",
+     "sprites/digimon-blitzgreymon.png#758,476,758,137",
+     "sprites/digimon-blitzgreymon.png#0,613,758,137",
+     "sprites/digimon-blitzgreymon.png#758,613,758,137",
+     "sprites/digimon-blitzgreymon.png#0,750,758,137",
+     "sprites/digimon-blitzgreymon.png#758,750,758,137",
+     "sprites/digimon-blitzgreymon.png#0,887,758,137",
+     "sprites/digimon-blitzgreymon.png#758,887,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1024,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1024,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1161,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1161,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1298,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1298,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1435,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1435,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1572,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1572,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1709,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1709,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1846,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1846,758,137",
+     "sprites/digimon-blitzgreymon.png#0,1983,758,137",
+     "sprites/digimon-blitzgreymon.png#758,1983,758,137",
+     "sprites/digimon-blitzgreymon.png#0,2120,758,137",
+     "sprites/digimon-blitzgreymon.png#758,2120,758,137",
+     "sprites/digimon-blitzgreymon.png#0,2257,758,137",
+     "sprites/digimon-blitzgreymon.png#758,2257,758,137",
+     "sprites/digimon-blitzgreymon.png#0,2394,758,137",
+     "sprites/digimon-blitzgreymon.png#758,2394,758,137"
+    ],
+    "defeat": [
+     "sprites/digimon-blitzgreymon.png#0,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#130,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#130,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#260,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#390,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#390,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#520,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#390,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#650,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#780,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#910,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1040,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1040,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1040,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1040,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1040,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1170,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1300,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1430,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1560,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1690,2531,130,98",
+     "sprites/digimon-blitzgreymon.png#1820,2531,130,98"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/omnimon-alters",
