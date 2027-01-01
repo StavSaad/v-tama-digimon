@@ -34297,7 +34297,7 @@
    "id": "v-tama/digimon/gaiomon",
    "name": "Gaiomon",
    "creator": "v-tama",
-   "version": 10,
+   "version": 12,
    "look": "A dragon swordsman related to Greymon, found in a forgotten computer in the East. It has won more battles than anyone can believe and grows stronger with each one. Its twin Kikurin blades leave trails of eerie light that cut whatever touches them. Moves: Will-O'-Wisp Slash, Gaia Reactor, Phosphorus Fire Attack. More: https://digimon.net/reference_en/detail.php?directory_name=gaioumon",
    "stats": {
     "power": 38,
@@ -34310,22 +34310,128 @@
     "v-tama/traits/field/dragons-roar"
    ],
    "usual": "legend",
-   "secret": true,
    "animation": {
     "idle": {
-     "fps": 8
+     "fps": 12
+    },
+    "walk": {
+     "fps": 12
+    },
+    "attack": {
+     "fps": 12
+    },
+    "defeat": {
+     "fps": 12,
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
     }
    },
    "sprites": {
     "idle": [
-     "sprites/digimon-gaiomon.png#0,0,103,117",
-     "sprites/digimon-gaiomon.png#103,0,103,117",
-     "sprites/digimon-gaiomon.png#206,0,103,117",
-     "sprites/digimon-gaiomon.png#309,0,103,117",
-     "sprites/digimon-gaiomon.png#412,0,103,117",
-     "sprites/digimon-gaiomon.png#309,0,103,117",
-     "sprites/digimon-gaiomon.png#206,0,103,117",
-     "sprites/digimon-gaiomon.png#103,0,103,117"
+     "sprites/digimon-gaiomon.png#0,0,134,110",
+     "sprites/digimon-gaiomon.png#0,0,134,110",
+     "sprites/digimon-gaiomon.png#0,0,134,110",
+     "sprites/digimon-gaiomon.png#134,0,134,110",
+     "sprites/digimon-gaiomon.png#268,0,134,110",
+     "sprites/digimon-gaiomon.png#402,0,134,110",
+     "sprites/digimon-gaiomon.png#536,0,134,110",
+     "sprites/digimon-gaiomon.png#670,0,134,110",
+     "sprites/digimon-gaiomon.png#804,0,134,110",
+     "sprites/digimon-gaiomon.png#804,0,134,110",
+     "sprites/digimon-gaiomon.png#804,0,134,110",
+     "sprites/digimon-gaiomon.png#804,0,134,110",
+     "sprites/digimon-gaiomon.png#804,0,134,110",
+     "sprites/digimon-gaiomon.png#938,0,134,110",
+     "sprites/digimon-gaiomon.png#1072,0,134,110",
+     "sprites/digimon-gaiomon.png#402,0,134,110",
+     "sprites/digimon-gaiomon.png#1206,0,134,110",
+     "sprites/digimon-gaiomon.png#1340,0,134,110",
+     "sprites/digimon-gaiomon.png#0,0,134,110",
+     "sprites/digimon-gaiomon.png#0,0,134,110"
+    ],
+    "walk": [
+     "sprites/digimon-gaiomon.png#0,110,146,110",
+     "sprites/digimon-gaiomon.png#146,110,146,110",
+     "sprites/digimon-gaiomon.png#292,110,146,110",
+     "sprites/digimon-gaiomon.png#438,110,146,110",
+     "sprites/digimon-gaiomon.png#584,110,146,110",
+     "sprites/digimon-gaiomon.png#730,110,146,110",
+     "sprites/digimon-gaiomon.png#876,110,146,110",
+     "sprites/digimon-gaiomon.png#1022,110,146,110",
+     "sprites/digimon-gaiomon.png#1168,110,146,110",
+     "sprites/digimon-gaiomon.png#1314,110,146,110"
+    ],
+    "attack": [
+     "sprites/digimon-gaiomon.png#0,220,496,175",
+     "sprites/digimon-gaiomon.png#496,220,496,175",
+     "sprites/digimon-gaiomon.png#992,220,496,175",
+     "sprites/digimon-gaiomon.png#1488,220,496,175",
+     "sprites/digimon-gaiomon.png#0,395,496,175",
+     "sprites/digimon-gaiomon.png#496,395,496,175",
+     "sprites/digimon-gaiomon.png#992,395,496,175",
+     "sprites/digimon-gaiomon.png#1488,395,496,175",
+     "sprites/digimon-gaiomon.png#0,570,496,175",
+     "sprites/digimon-gaiomon.png#496,570,496,175",
+     "sprites/digimon-gaiomon.png#992,570,496,175",
+     "sprites/digimon-gaiomon.png#1488,570,496,175",
+     "sprites/digimon-gaiomon.png#0,745,496,175",
+     "sprites/digimon-gaiomon.png#496,745,496,175",
+     "sprites/digimon-gaiomon.png#992,745,496,175",
+     "sprites/digimon-gaiomon.png#1488,745,496,175",
+     "sprites/digimon-gaiomon.png#0,920,496,175",
+     "sprites/digimon-gaiomon.png#496,920,496,175",
+     "sprites/digimon-gaiomon.png#992,920,496,175",
+     "sprites/digimon-gaiomon.png#1488,920,496,175",
+     "sprites/digimon-gaiomon.png#0,1095,496,175",
+     "sprites/digimon-gaiomon.png#496,1095,496,175",
+     "sprites/digimon-gaiomon.png#992,1095,496,175",
+     "sprites/digimon-gaiomon.png#1488,1095,496,175"
+    ],
+    "defeat": [
+     "sprites/digimon-gaiomon.png#0,1270,138,115",
+     "sprites/digimon-gaiomon.png#138,1270,138,115",
+     "sprites/digimon-gaiomon.png#138,1270,138,115",
+     "sprites/digimon-gaiomon.png#276,1270,138,115",
+     "sprites/digimon-gaiomon.png#414,1270,138,115",
+     "sprites/digimon-gaiomon.png#414,1270,138,115",
+     "sprites/digimon-gaiomon.png#552,1270,138,115",
+     "sprites/digimon-gaiomon.png#552,1270,138,115",
+     "sprites/digimon-gaiomon.png#690,1270,138,115",
+     "sprites/digimon-gaiomon.png#828,1270,138,115",
+     "sprites/digimon-gaiomon.png#966,1270,138,115",
+     "sprites/digimon-gaiomon.png#966,1270,138,115",
+     "sprites/digimon-gaiomon.png#966,1270,138,115",
+     "sprites/digimon-gaiomon.png#966,1270,138,115",
+     "sprites/digimon-gaiomon.png#966,1270,138,115",
+     "sprites/digimon-gaiomon.png#966,1270,138,115",
+     "sprites/digimon-gaiomon.png#1104,1270,138,115",
+     "sprites/digimon-gaiomon.png#1242,1270,138,115",
+     "sprites/digimon-gaiomon.png#1380,1270,138,115",
+     "sprites/digimon-gaiomon.png#1518,1270,138,115",
+     "sprites/digimon-gaiomon.png#1656,1270,138,115",
+     "sprites/digimon-gaiomon.png#1794,1270,138,115"
     ]
    }
   },

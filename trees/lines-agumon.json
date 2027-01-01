@@ -237,6 +237,15 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/gaiomon",
+     "when": {
+      "rate": {
+       "min": 70,
+       "games": 10
+      }
+     }
+    },
+    {
      "to": "v-tama/digimon/blackwargreymon",
      "when": {}
     }
@@ -407,6 +416,12 @@
      }
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/gaiomon",
+   "level": "legend",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
