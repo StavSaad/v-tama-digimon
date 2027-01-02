@@ -194,7 +194,7 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/demimeramon",
+     "to": "v-tama/digimon/mokumon",
      "when": {}
     }
    ]
@@ -239,6 +239,17 @@
     },
     {
      "to": "v-tama/digimon/phantomon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/mokumon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/demimeramon",
      "when": {}
     }
    ]
