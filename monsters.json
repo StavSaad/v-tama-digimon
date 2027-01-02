@@ -49192,6 +49192,143 @@
      "sprites/egg-blooming/idle_1.png"
     ]
    }
+  },
+  {
+   "id": "v-tama/digimon/bommon",
+   "name": "Bommon",
+   "creator": "v-tama",
+   "version": 1,
+   "look": "A slimy baby shaped like a bomb. The fuse on its tail has burned since the moment it hatched, but it always evolves before the fuse runs out, so nobody knows what would happen then. It is short-tempered, and the fuse burns faster when it is in a bad mood. Moves: Bachibachibacchin. More: https://digimon.net/reference_en/detail.php?directory_name=bommon",
+   "stats": {
+    "power": 2,
+    "guard": 1,
+    "speed": 1
+   },
+   "traits": [
+    "v-tama/traits/attribute/no-data",
+    "v-tama/traits/field/unknown"
+   ],
+   "usual": "hatchling",
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
+   "sprites": {
+    "idle": [
+     "sprites/digimon-bommon.png#0,0,36,50",
+     "sprites/digimon-bommon.png#0,0,36,50",
+     "sprites/digimon-bommon.png#36,0,36,50",
+     "sprites/digimon-bommon.png#72,0,36,50",
+     "sprites/digimon-bommon.png#108,0,36,50",
+     "sprites/digimon-bommon.png#144,0,36,50",
+     "sprites/digimon-bommon.png#180,0,36,50",
+     "sprites/digimon-bommon.png#216,0,36,50",
+     "sprites/digimon-bommon.png#252,0,36,50",
+     "sprites/digimon-bommon.png#252,0,36,50",
+     "sprites/digimon-bommon.png#288,0,36,50",
+     "sprites/digimon-bommon.png#324,0,36,50",
+     "sprites/digimon-bommon.png#360,0,36,50",
+     "sprites/digimon-bommon.png#396,0,36,50",
+     "sprites/digimon-bommon.png#432,0,36,50",
+     "sprites/digimon-bommon.png#468,0,36,50",
+     "sprites/digimon-bommon.png#0,0,36,50",
+     "sprites/digimon-bommon.png#0,0,36,50",
+     "sprites/digimon-bommon.png#36,0,36,50",
+     "sprites/digimon-bommon.png#72,0,36,50",
+     "sprites/digimon-bommon.png#108,0,36,50",
+     "sprites/digimon-bommon.png#504,0,36,50",
+     "sprites/digimon-bommon.png#540,0,36,50",
+     "sprites/digimon-bommon.png#576,0,36,50",
+     "sprites/digimon-bommon.png#612,0,36,50",
+     "sprites/digimon-bommon.png#648,0,36,50",
+     "sprites/digimon-bommon.png#288,0,36,50",
+     "sprites/digimon-bommon.png#324,0,36,50",
+     "sprites/digimon-bommon.png#360,0,36,50",
+     "sprites/digimon-bommon.png#396,0,36,50",
+     "sprites/digimon-bommon.png#432,0,36,50",
+     "sprites/digimon-bommon.png#468,0,36,50"
+    ],
+    "walk": [
+     "sprites/digimon-bommon.png#0,50,46,54",
+     "sprites/digimon-bommon.png#46,50,46,54",
+     "sprites/digimon-bommon.png#92,50,46,54",
+     "sprites/digimon-bommon.png#138,50,46,54",
+     "sprites/digimon-bommon.png#184,50,46,54",
+     "sprites/digimon-bommon.png#230,50,46,54",
+     "sprites/digimon-bommon.png#276,50,46,54",
+     "sprites/digimon-bommon.png#322,50,46,54",
+     "sprites/digimon-bommon.png#368,50,46,54",
+     "sprites/digimon-bommon.png#414,50,46,54",
+     "sprites/digimon-bommon.png#460,50,46,54",
+     "sprites/digimon-bommon.png#506,50,46,54"
+    ],
+    "attack": [
+     "sprites/digimon-bommon.png#0,104,276,67",
+     "sprites/digimon-bommon.png#276,104,276,67",
+     "sprites/digimon-bommon.png#552,104,276,67",
+     "sprites/digimon-bommon.png#0,171,276,67",
+     "sprites/digimon-bommon.png#276,171,276,67",
+     "sprites/digimon-bommon.png#552,171,276,67",
+     "sprites/digimon-bommon.png#0,238,276,67",
+     "sprites/digimon-bommon.png#276,238,276,67",
+     "sprites/digimon-bommon.png#552,238,276,67",
+     "sprites/digimon-bommon.png#0,305,276,67",
+     "sprites/digimon-bommon.png#276,305,276,67",
+     "sprites/digimon-bommon.png#552,305,276,67",
+     "sprites/digimon-bommon.png#0,372,276,67",
+     "sprites/digimon-bommon.png#276,372,276,67",
+     "sprites/digimon-bommon.png#552,372,276,67",
+     "sprites/digimon-bommon.png#0,439,276,67",
+     "sprites/digimon-bommon.png#276,439,276,67",
+     "sprites/digimon-bommon.png#552,439,276,67",
+     "sprites/digimon-bommon.png#0,506,276,67",
+     "sprites/digimon-bommon.png#276,506,276,67"
+    ],
+    "defeat": [
+     "sprites/digimon-bommon.png#0,573,102,55",
+     "sprites/digimon-bommon.png#102,573,102,55",
+     "sprites/digimon-bommon.png#204,573,102,55",
+     "sprites/digimon-bommon.png#306,573,102,55",
+     "sprites/digimon-bommon.png#408,573,102,55",
+     "sprites/digimon-bommon.png#510,573,102,55",
+     "sprites/digimon-bommon.png#612,573,102,55",
+     "sprites/digimon-bommon.png#714,573,102,55",
+     "sprites/digimon-bommon.png#0,628,102,55",
+     "sprites/digimon-bommon.png#102,628,102,55",
+     "sprites/digimon-bommon.png#204,628,102,55",
+     "sprites/digimon-bommon.png#306,628,102,55",
+     "sprites/digimon-bommon.png#408,628,102,55",
+     "sprites/digimon-bommon.png#510,628,102,55",
+     "sprites/digimon-bommon.png#612,628,102,55",
+     "sprites/digimon-bommon.png#714,628,102,55",
+     "sprites/digimon-bommon.png#0,683,102,55",
+     "sprites/digimon-bommon.png#102,683,102,55",
+     "sprites/digimon-bommon.png#204,683,102,55",
+     "sprites/digimon-bommon.png#306,683,102,55"
+    ]
+   }
   }
  ],
  "traits": [
