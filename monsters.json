@@ -45648,7 +45648,7 @@
    "id": "v-tama/digimon/goldveedramon",
    "name": "GoldVeedramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "What Veemon becomes with the Digi-Egg of Destiny, a very rare Armor form. Its golden body lights up the dark corners of the Net, and in a tight spot it is as strong as a Mega. Moves: V-Nova Blast. More: https://digimon.net/reference_en/detail.php?directory_name=goldv-dramon",
    "stats": {
     "power": 27,
@@ -45662,12 +45662,103 @@
    ],
    "usual": "elder",
    "secret": true,
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-goldveedramon/idle_1.png"
+     "sprites/digimon-goldveedramon.png#0,0,262,84",
+     "sprites/digimon-goldveedramon.png#0,0,262,84",
+     "sprites/digimon-goldveedramon.png#0,0,262,84",
+     "sprites/digimon-goldveedramon.png#262,0,262,84",
+     "sprites/digimon-goldveedramon.png#524,0,262,84",
+     "sprites/digimon-goldveedramon.png#786,0,262,84",
+     "sprites/digimon-goldveedramon.png#0,84,262,84",
+     "sprites/digimon-goldveedramon.png#0,84,262,84",
+     "sprites/digimon-goldveedramon.png#262,84,262,84",
+     "sprites/digimon-goldveedramon.png#524,84,262,84",
+     "sprites/digimon-goldveedramon.png#786,84,262,84",
+     "sprites/digimon-goldveedramon.png#0,168,262,84",
+     "sprites/digimon-goldveedramon.png#0,168,262,84",
+     "sprites/digimon-goldveedramon.png#262,168,262,84",
+     "sprites/digimon-goldveedramon.png#262,168,262,84",
+     "sprites/digimon-goldveedramon.png#524,168,262,84"
+    ],
+    "walk": [
+     "sprites/digimon-goldveedramon.png#0,252,262,84",
+     "sprites/digimon-goldveedramon.png#262,252,262,84",
+     "sprites/digimon-goldveedramon.png#524,252,262,84",
+     "sprites/digimon-goldveedramon.png#786,252,262,84",
+     "sprites/digimon-goldveedramon.png#0,336,262,84",
+     "sprites/digimon-goldveedramon.png#262,336,262,84",
+     "sprites/digimon-goldveedramon.png#524,336,262,84",
+     "sprites/digimon-goldveedramon.png#786,336,262,84",
+     "sprites/digimon-goldveedramon.png#0,420,262,84",
+     "sprites/digimon-goldveedramon.png#262,420,262,84",
+     "sprites/digimon-goldveedramon.png#524,420,262,84",
+     "sprites/digimon-goldveedramon.png#786,420,262,84",
+     "sprites/digimon-goldveedramon.png#0,504,262,84"
+    ],
+    "attack": [
+     "sprites/digimon-goldveedramon.png#0,588,262,84",
+     "sprites/digimon-goldveedramon.png#262,588,262,84",
+     "sprites/digimon-goldveedramon.png#524,588,262,84",
+     "sprites/digimon-goldveedramon.png#786,588,262,84",
+     "sprites/digimon-goldveedramon.png#0,672,262,84",
+     "sprites/digimon-goldveedramon.png#262,672,262,84",
+     "sprites/digimon-goldveedramon.png#524,672,262,84",
+     "sprites/digimon-goldveedramon.png#786,672,262,84",
+     "sprites/digimon-goldveedramon.png#0,756,262,84",
+     "sprites/digimon-goldveedramon.png#262,756,262,84",
+     "sprites/digimon-goldveedramon.png#524,756,262,84",
+     "sprites/digimon-goldveedramon.png#786,756,262,84",
+     "sprites/digimon-goldveedramon.png#0,840,262,84",
+     "sprites/digimon-goldveedramon.png#262,840,262,84",
+     "sprites/digimon-goldveedramon.png#524,840,262,84",
+     "sprites/digimon-goldveedramon.png#0,588,262,84"
+    ],
+    "defeat": [
+     "sprites/digimon-goldveedramon.png#0,924,262,84",
+     "sprites/digimon-goldveedramon.png#262,924,262,84",
+     "sprites/digimon-goldveedramon.png#524,924,262,84",
+     "sprites/digimon-goldveedramon.png#786,924,262,84",
+     "sprites/digimon-goldveedramon.png#0,1008,262,84",
+     "sprites/digimon-goldveedramon.png#262,1008,262,84",
+     "sprites/digimon-goldveedramon.png#524,1008,262,84",
+     "sprites/digimon-goldveedramon.png#786,1008,262,84",
+     "sprites/digimon-goldveedramon.png#786,1008,262,84",
+     "sprites/digimon-goldveedramon.png#786,1008,262,84",
+     "sprites/digimon-goldveedramon.png#786,1008,262,84",
+     "sprites/digimon-goldveedramon.png#786,1008,262,84",
+     "sprites/digimon-goldveedramon.png#786,1008,262,84",
+     "sprites/digimon-goldveedramon.png#0,1092,262,84",
+     "sprites/digimon-goldveedramon.png#262,1092,262,84",
+     "sprites/digimon-goldveedramon.png#524,1092,262,84",
+     "sprites/digimon-goldveedramon.png#786,1092,262,84",
+     "sprites/digimon-goldveedramon.png#0,1176,262,84"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/masterveedramon",
@@ -45724,7 +45815,7 @@
    "id": "v-tama/digimon/veedramon-black",
    "name": "Veedramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A Veedramon in dark blue and black, and even wilder than the blue one. Moves: V-Nova Blast, Hammer Punch. More: https://wikimon.net/V-dramon_(Black)",
    "stats": {
     "power": 15,
@@ -45737,12 +45828,103 @@
    ],
    "usual": "adult",
    "secret": true,
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-veedramon-black/idle_1.png"
+     "sprites/digimon-veedramon-black.png#0,0,262,84",
+     "sprites/digimon-veedramon-black.png#0,0,262,84",
+     "sprites/digimon-veedramon-black.png#0,0,262,84",
+     "sprites/digimon-veedramon-black.png#262,0,262,84",
+     "sprites/digimon-veedramon-black.png#524,0,262,84",
+     "sprites/digimon-veedramon-black.png#786,0,262,84",
+     "sprites/digimon-veedramon-black.png#0,84,262,84",
+     "sprites/digimon-veedramon-black.png#0,84,262,84",
+     "sprites/digimon-veedramon-black.png#262,84,262,84",
+     "sprites/digimon-veedramon-black.png#524,84,262,84",
+     "sprites/digimon-veedramon-black.png#786,84,262,84",
+     "sprites/digimon-veedramon-black.png#0,168,262,84",
+     "sprites/digimon-veedramon-black.png#0,168,262,84",
+     "sprites/digimon-veedramon-black.png#262,168,262,84",
+     "sprites/digimon-veedramon-black.png#262,168,262,84",
+     "sprites/digimon-veedramon-black.png#524,168,262,84"
+    ],
+    "walk": [
+     "sprites/digimon-veedramon-black.png#0,252,262,84",
+     "sprites/digimon-veedramon-black.png#262,252,262,84",
+     "sprites/digimon-veedramon-black.png#524,252,262,84",
+     "sprites/digimon-veedramon-black.png#786,252,262,84",
+     "sprites/digimon-veedramon-black.png#0,336,262,84",
+     "sprites/digimon-veedramon-black.png#262,336,262,84",
+     "sprites/digimon-veedramon-black.png#524,336,262,84",
+     "sprites/digimon-veedramon-black.png#786,336,262,84",
+     "sprites/digimon-veedramon-black.png#0,420,262,84",
+     "sprites/digimon-veedramon-black.png#262,420,262,84",
+     "sprites/digimon-veedramon-black.png#524,420,262,84",
+     "sprites/digimon-veedramon-black.png#786,420,262,84",
+     "sprites/digimon-veedramon-black.png#0,504,262,84"
+    ],
+    "attack": [
+     "sprites/digimon-veedramon-black.png#0,588,262,84",
+     "sprites/digimon-veedramon-black.png#262,588,262,84",
+     "sprites/digimon-veedramon-black.png#524,588,262,84",
+     "sprites/digimon-veedramon-black.png#786,588,262,84",
+     "sprites/digimon-veedramon-black.png#0,672,262,84",
+     "sprites/digimon-veedramon-black.png#262,672,262,84",
+     "sprites/digimon-veedramon-black.png#524,672,262,84",
+     "sprites/digimon-veedramon-black.png#786,672,262,84",
+     "sprites/digimon-veedramon-black.png#0,756,262,84",
+     "sprites/digimon-veedramon-black.png#262,756,262,84",
+     "sprites/digimon-veedramon-black.png#524,756,262,84",
+     "sprites/digimon-veedramon-black.png#786,756,262,84",
+     "sprites/digimon-veedramon-black.png#0,840,262,84",
+     "sprites/digimon-veedramon-black.png#262,840,262,84",
+     "sprites/digimon-veedramon-black.png#524,840,262,84",
+     "sprites/digimon-veedramon-black.png#0,588,262,84"
+    ],
+    "defeat": [
+     "sprites/digimon-veedramon-black.png#0,924,262,84",
+     "sprites/digimon-veedramon-black.png#262,924,262,84",
+     "sprites/digimon-veedramon-black.png#524,924,262,84",
+     "sprites/digimon-veedramon-black.png#786,924,262,84",
+     "sprites/digimon-veedramon-black.png#0,1008,262,84",
+     "sprites/digimon-veedramon-black.png#262,1008,262,84",
+     "sprites/digimon-veedramon-black.png#524,1008,262,84",
+     "sprites/digimon-veedramon-black.png#786,1008,262,84",
+     "sprites/digimon-veedramon-black.png#786,1008,262,84",
+     "sprites/digimon-veedramon-black.png#786,1008,262,84",
+     "sprites/digimon-veedramon-black.png#786,1008,262,84",
+     "sprites/digimon-veedramon-black.png#786,1008,262,84",
+     "sprites/digimon-veedramon-black.png#786,1008,262,84",
+     "sprites/digimon-veedramon-black.png#0,1092,262,84",
+     "sprites/digimon-veedramon-black.png#262,1092,262,84",
+     "sprites/digimon-veedramon-black.png#524,1092,262,84",
+     "sprites/digimon-veedramon-black.png#786,1092,262,84",
+     "sprites/digimon-veedramon-black.png#0,1176,262,84"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/zombieplutomon",
