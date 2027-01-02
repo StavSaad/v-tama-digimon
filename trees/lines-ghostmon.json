@@ -172,6 +172,20 @@
    "m": "v-tama/digimon/beelzemon",
    "level": "legend",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/beelzemon-bm",
+     "when": {
+      "bondMin": 95,
+      "winsMin": 10
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/beelzemon-bm",
+   "level": "me/level/2i3izf",
+   "hours": null,
    "next": []
   },
   {
