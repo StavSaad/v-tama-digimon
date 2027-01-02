@@ -161,6 +161,19 @@
    "m": "v-tama/digimon/sekkamon",
    "level": "elder",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/yukinamon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/yukinamon",
+   "level": "legend",
+   "hours": null,
    "next": []
   }
  ],
