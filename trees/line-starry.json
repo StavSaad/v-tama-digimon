@@ -73,6 +73,15 @@
      "when": {
       "mistakesMin": 8
      }
+    },
+    {
+     "to": "v-tama/digimon/gracenovamon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/dianamon"
+      }
+     }
     }
    ]
   },
@@ -114,7 +123,17 @@
    "m": "v-tama/digimon/dianamon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/gracenovamon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/apollomon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/crescemon",
@@ -152,6 +171,12 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/gracenovamon",
+   "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
