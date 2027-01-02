@@ -57,7 +57,7 @@
     {
      "to": "v-tama/digimon/growlmon",
      "when": {
-      "bondMin": 85
+      "bondMin": 55
      }
     },
     {

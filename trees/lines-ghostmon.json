@@ -83,7 +83,7 @@
     {
      "to": "v-tama/digimon/pumpkinmon",
      "when": {
-      "bondMin": 95
+      "bondMin": 75
      }
     },
     {
@@ -159,7 +159,7 @@
     {
      "to": "v-tama/digimon/candlemon",
      "when": {
-      "bondMin": 50
+      "bondMin": 40
      }
     },
     {

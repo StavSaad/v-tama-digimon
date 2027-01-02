@@ -63,7 +63,7 @@
     {
      "to": "v-tama/digimon/hudiemon",
      "when": {
-      "bondMin": 80,
+      "bondMin": 52,
       "place": "meadow"
      }
     },

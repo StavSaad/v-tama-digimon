@@ -64,7 +64,7 @@
     {
      "to": "v-tama/digimon/tentomon",
      "when": {
-      "bondMin": 50
+      "bondMin": 40
      }
     },
     {
@@ -81,7 +81,7 @@
     {
      "to": "v-tama/digimon/megakabuterimon-red",
      "when": {
-      "bondMin": 95
+      "bondMin": 75
      }
     },
     {
