@@ -1,0 +1,211 @@
+{
+ "id": "v-tama/line/d-brigade",
+ "name": "D-Brigade Line",
+ "creator": "v-tama",
+ "set": "v-tama/levels/digimon",
+ "nodes": [
+  {
+   "m": "v-tama/digimon/commandramon",
+   "level": "youngster",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/sealsdramon",
+     "when": {
+      "winsMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/hi-commandramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/hi-commandramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/cargodramon",
+     "when": {
+      "trainingsMin": 6
+     }
+    },
+    {
+     "to": "v-tama/digimon/tankdramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/missimon",
+   "level": "toddler",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/commandramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/bommon",
+   "level": "hatchling",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/missimon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/egg/tactical",
+   "level": "egg",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/bommon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sealsdramon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/tankdramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/tankdramon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/darkdramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/darkdramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/cargodramon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/brigadramon",
+     "when": {
+      "mistakesMax": 3,
+      "winsMin": 8
+     }
+    },
+    {
+     "to": "v-tama/digimon/cannondramon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/cannondramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/brigadramon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  }
+ ],
+ "levels": {
+  "id": "v-tama/levels/digimon",
+  "name": "Digimon levels",
+  "levels": [
+   {
+    "id": "egg",
+    "label": "Egg",
+    "hours": 0.017,
+    "color": "#b98a4a",
+    "icon": {
+     "file": "sprites/levels/egg-6.png"
+    }
+   },
+   {
+    "id": "hatchling",
+    "label": "Fresh",
+    "hours": 1,
+    "color": "#d9743f",
+    "icon": {
+     "file": "sprites/levels/hatchling-6.png"
+    }
+   },
+   {
+    "id": "toddler",
+    "label": "In-Training",
+    "hours": 24,
+    "color": "#3f8a3a",
+    "icon": {
+     "file": "sprites/levels/toddler-6.png"
+    }
+   },
+   {
+    "id": "youngster",
+    "label": "Rookie",
+    "hours": 48,
+    "color": "#1f7fb5",
+    "icon": {
+     "file": "sprites/levels/youngster-6.png"
+    }
+   },
+   {
+    "id": "adult",
+    "label": "Champion",
+    "hours": 72,
+    "color": "#7a4fb0",
+    "icon": {
+     "file": "sprites/levels/adult-6.png"
+    }
+   },
+   {
+    "id": "elder",
+    "label": "Ultimate",
+    "hours": 72,
+    "color": "#c23b3b",
+    "icon": {
+     "file": "sprites/levels/elder-6.png"
+    }
+   },
+   {
+    "id": "legend",
+    "label": "Mega",
+    "hours": 72,
+    "color": "#c79a12",
+    "icon": {
+     "file": "sprites/levels/legend-6.png"
+    }
+   },
+   {
+    "id": "me/level/2i3izf",
+    "label": "Ultra",
+    "hours": 72,
+    "color": "#43627a",
+    "icon": {
+     "file": "sprites/levels/level-2i3izf-6.png"
+    }
+   }
+  ]
+ }
+}
