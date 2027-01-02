@@ -357,7 +357,14 @@
    "m": "v-tama/digimon/metaltyrannomon",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/rusttyrannomon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/metalgreymon-xw",
@@ -498,6 +505,12 @@
   {
    "m": "v-tama/digimon/omnimon-alter-b",
    "level": "me/level/2i3izf",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/rusttyrannomon",
+   "level": "legend",
    "hours": null,
    "next": []
   }
