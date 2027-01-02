@@ -7,13 +7,8 @@
  "creator": "me",
  "created": "2026-12-29",
  "contains": {
-<<<<<<< HEAD
   "monsters": 585,
-  "secret": 103,
-=======
-  "monsters": 584,
-  "secret": 101,
->>>>>>> origin/main
+  "secret": 102,
   "trees": 27,
   "skins": 0,
   "languages": 0,
