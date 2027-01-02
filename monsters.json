@@ -47329,7 +47329,7 @@
    "id": "v-tama/digimon/breakdramon",
    "name": "Breakdramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "A giant machine dragon that exists to destroy everything on the face of the earth. It built itself from stolen plans of construction machines, and has almost no living parts, will or feelings left. It keeps going until it falls to dust. Moves: Destroyed Rush, Infinity Bowling, Gravity Crush. More: https://digimon.net/reference_en/detail.php?directory_name=breakdramon",
    "stats": {
     "power": 37,
@@ -47347,8 +47347,7 @@
     "idle": [
      "sprites/digimon-breakdramon/idle_1.png"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/petitmon",
