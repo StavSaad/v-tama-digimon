@@ -12,13 +12,7 @@
     {
      "to": "v-tama/digimon/conomon",
      "when": {
-      "recent": [
-       {
-        "by": "trait",
-        "id": "v-tama/traits/field/wind-guardians",
-        "lives": 3
-       }
-      ]
+      "place": "pines"
      }
     },
     {
@@ -63,7 +57,8 @@
         "id": "v-tama/digimon/megagargomon",
         "lives": 3
        }
-      ]
+      ],
+      "winsMin": 5
      }
     },
     {

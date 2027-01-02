@@ -244,10 +244,7 @@
     {
      "to": "v-tama/digimon/gaiomon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 10
-      }
+      "winsMin": 10
      }
     },
     {
@@ -305,10 +302,7 @@
     {
      "to": "v-tama/digimon/monzaemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]

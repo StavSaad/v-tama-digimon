@@ -115,6 +115,10 @@
      "when": {
       "mistakesMin": 4
      }
+    },
+    {
+     "to": "v-tama/digimon/sangloupmon",
+     "when": {}
     }
    ]
   },
@@ -126,10 +130,7 @@
     {
      "to": "v-tama/digimon/monzaemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]
@@ -137,6 +138,12 @@
   {
    "m": "v-tama/digimon/monzaemon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/sangloupmon",
+   "level": "adult",
    "hours": null,
    "next": []
   }

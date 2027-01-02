@@ -12,7 +12,7 @@
     {
      "to": "v-tama/digimon/wanyamon",
      "when": {
-      "bondMin": 33
+      "trainingsMin": 2
      }
     },
     {
@@ -78,26 +78,24 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/metalgarurumon",
+     "to": "v-tama/digimon/zeedgarurumon",
      "when": {
-      "trainingsMin": 8,
-      "bondMin": 95,
-      "mistakesMax": 3
+      "winsMin": 12
      }
     },
     {
      "to": "v-tama/digimon/cresgarurumon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 10
-      }
+      "trainingsMin": 12,
+      "mistakesMax": 3
      }
     },
     {
-     "to": "v-tama/digimon/zeedgarurumon",
+     "to": "v-tama/digimon/metalgarurumon",
      "when": {
-      "winsMin": 10
+      "bondMin": 95,
+      "winsMin": 5,
+      "mistakesMax": 3
      }
     }
    ]
@@ -159,16 +157,13 @@
     {
      "to": "v-tama/digimon/merukimon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 10
-      }
+      "winsMin": 12
      }
     },
     {
      "to": "v-tama/digimon/blackmetalgarurumon",
      "when": {
-      "winsMin": 10,
+      "trainingsMin": 8,
       "bondMin": 80
      }
     }
@@ -221,10 +216,7 @@
     {
      "to": "v-tama/digimon/monzaemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]
