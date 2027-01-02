@@ -75,7 +75,7 @@
     {
      "to": "v-tama/digimon/dolphmon",
      "when": {
-      "bondMin": 85
+      "bondMin": 55
      }
     },
     {

@@ -63,7 +63,7 @@
     {
      "to": "v-tama/digimon/patamon",
      "when": {
-      "bondMin": 50
+      "bondMin": 40
      }
     },
     {

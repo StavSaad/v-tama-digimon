@@ -12,7 +12,7 @@
     {
      "to": "v-tama/digimon/wanyamon",
      "when": {
-      "bondMin": 36
+      "bondMin": 33
      }
     },
     {
