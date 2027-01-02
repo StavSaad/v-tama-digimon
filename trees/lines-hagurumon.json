@@ -33,6 +33,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/starmon",
+     "when": {
+      "winsMin": 6
+     }
+    },
+    {
      "to": "v-tama/digimon/clockmon",
      "when": {
       "trainingsMin": 8
@@ -219,6 +225,35 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/starmon",
+   "level": "adult",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/darksuperstarmon",
+     "when": {
+      "mistakesMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/superstarmon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/superstarmon",
+   "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/darksuperstarmon",
+   "level": "elder",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
