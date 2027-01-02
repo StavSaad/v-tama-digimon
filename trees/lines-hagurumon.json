@@ -116,6 +116,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/machmon",
+     "when": {
+      "bondMin": 85
+     }
+    },
+    {
      "to": "v-tama/digimon/guardromon",
      "when": {}
     }
@@ -201,20 +207,18 @@
    "m": "v-tama/digimon/datamon",
    "level": "elder",
    "hours": null,
-   "next": [
-    {
-     "to": "v-tama/digimon/machineramon",
-     "when": {
-      "winsMin": 10
-     }
-    }
-   ]
+   "next": []
   },
   {
-   "m": "v-tama/digimon/machineramon",
-   "level": "legend",
+   "m": "v-tama/digimon/machmon",
+   "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/andromon",
+     "when": {}
+    }
+   ]
   }
  ],
  "levels": {
