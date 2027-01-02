@@ -46838,7 +46838,7 @@
    "id": "v-tama/digimon/babydmon",
    "name": "Babydmon",
    "creator": "v-tama",
-   "version": 4,
+   "version": 5,
    "look": "A baby dragon that was found only recently. Its data holds traces of the Ancient Digimon, so it must be related to a species that is long gone. One careless move near it and it spits hot gas that stings the eyes. Moves: Hot Gas. More: https://digimon.net/reference_en/detail.php?directory_name=babydmon",
    "stats": {
     "power": 3,
@@ -46850,7 +46850,6 @@
     "v-tama/traits/field/unknown"
    ],
    "usual": "toddler",
-   "secret": true,
    "animation": {
     "defeat": {
      "hold": [
