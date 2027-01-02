@@ -72,6 +72,13 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/craniamon",
+     "when": {
+      "winsMin": 10,
+      "mistakesMax": 3
+     }
+    },
+    {
      "to": "v-tama/digimon/hiandromon",
      "when": {
       "trainingsMin": 12
@@ -170,6 +177,12 @@
      "when": {}
     }
    ]
+  },
+  {
+   "m": "v-tama/digimon/craniamon",
+   "level": "legend",
+   "hours": null,
+   "next": []
   }
  ],
  "levels": {
