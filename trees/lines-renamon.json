@@ -49,6 +49,12 @@
      }
     },
     {
+     "to": "v-tama/digimon/tenkomon",
+     "when": {
+      "place": "pines"
+     }
+    },
+    {
      "to": "v-tama/digimon/kyubimon-silver",
      "when": {
       "winsMin": 4
@@ -137,6 +143,12 @@
   {
    "m": "v-tama/digimon/kuzuhamon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/tenkomon",
+   "level": "adult",
    "hours": null,
    "next": []
   }
