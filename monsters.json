@@ -2666,7 +2666,7 @@
    "id": "v-tama/digimon/omnimon",
    "name": "Omnimon",
    "creator": "v-tama",
-   "version": 21,
+   "version": 22,
    "look": "A Royal Knight born when WarGreymon and MetalGarurumon fused through the wish of people who hoped for good. It carries a sword on one arm and a freezing cannon on the other, and suits any battle. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon",
    "stats": {
     "power": 37,
@@ -3374,7 +3374,7 @@
    "id": "v-tama/digimon/omnimon-alters",
    "name": "Omnimon Alter-S",
    "creator": "v-tama",
-   "version": 14,
+   "version": 15,
    "look": "A separate Omnimon, formed from BlitzGreymon and CresGarurumon and not one of the Royal Knights. Nobody knows why the two fused, but at full charge its sword can cut anything. Moves: Supreme Sword, Transcendent Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon-alter-s",
    "stats": {
     "power": 37,
@@ -31851,7 +31851,7 @@
    "id": "v-tama/digimon/omnimon-zwart",
    "name": "Omnimon Zwart",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "Omnimon turned black for a time by contact with Black Digitron, a strange ooze. The change makes it even stronger, and it keeps the sword and freezing cannon. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon_zwart",
    "stats": {
     "power": 42,
@@ -31991,7 +31991,7 @@
    "id": "v-tama/digimon/omnimon-zwart-defeat",
    "name": "Omnimon Zwart Defeat",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "Omnimon Zwart driven berserk by a virus program. It attacks everyone it meets, its wounds never heal, and in a clear moment it tied up its own weapons to protect others. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamonzwart_d",
    "stats": {
     "power": 43,
@@ -32135,7 +32135,7 @@
    "id": "v-tama/digimon/omnimon-alter-b",
    "name": "Omnimon Alter-B",
    "creator": "v-tama",
-   "version": 12,
+   "version": 13,
    "look": "What Omnimon Alter-S becomes when someone deliberately exposes it to Black Digitron. It gains power but loses its mind to rage until the effect wears off. Moves: Supreme Sword, Transcendent Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon_alter-b",
    "stats": {
     "power": 43,
@@ -32279,7 +32279,7 @@
    "id": "v-tama/digimon/omnimon-mm",
    "name": "Omnimon: Merciful Mode",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "A white-winged Omnimon born of sorrow and resolve. Lines of light like tears run down its body as it ends the suffering of good-hearted Digimon that can no longer be saved any other way. Moves: Graceful Cannon, Fearsome Blade. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon_merciful",
    "stats": {
     "power": 42,
