@@ -47305,7 +47305,7 @@
    "id": "v-tama/digimon/slayerdramon",
    "name": "Slayerdramon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A dragon warrior in Chrondigizoid scale armour, a form reached only by dragons that pass the Trial of the Four Great Dragons. It wields Fragarach, a greatsword that stretches, with a three-part sword style of its own. Moves: Tenryu Slash, Shoryu Slash, Koryu Slash. More: https://digimon.net/reference_en/detail.php?directory_name=slayerdramon",
    "stats": {
     "power": 32,
@@ -47320,10 +47320,9 @@
    "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-slayerdramon/idle_1.png"
+     "sprites/digimon-slayerdramon.png#0,0,157,122"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/breakdramon",
