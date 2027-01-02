@@ -47022,10 +47022,40 @@
    "secret": true,
    "sprites": {
     "idle": [
-     "sprites/digimon-petitmon/idle_1.png"
+     "sprites/digimon-petitmon.png#0,0,62,62",
+     "sprites/digimon-petitmon.png#0,0,62,62",
+     "sprites/digimon-petitmon.png#62,0,62,62",
+     "sprites/digimon-petitmon.png#124,0,62,62",
+     "sprites/digimon-petitmon.png#186,0,62,62",
+     "sprites/digimon-petitmon.png#248,0,62,62",
+     "sprites/digimon-petitmon.png#310,0,62,62",
+     "sprites/digimon-petitmon.png#372,0,62,62",
+     "sprites/digimon-petitmon.png#372,0,62,62",
+     "sprites/digimon-petitmon.png#372,0,62,62",
+     "sprites/digimon-petitmon.png#434,0,62,62",
+     "sprites/digimon-petitmon.png#248,0,62,62",
+     "sprites/digimon-petitmon.png#0,62,62,62",
+     "sprites/digimon-petitmon.png#124,0,62,62",
+     "sprites/digimon-petitmon.png#62,62,62,62",
+     "sprites/digimon-petitmon.png#0,0,62,62",
+     "sprites/digimon-petitmon.png#0,0,62,62",
+     "sprites/digimon-petitmon.png#0,0,62,62",
+     "sprites/digimon-petitmon.png#62,0,62,62",
+     "sprites/digimon-petitmon.png#124,0,62,62",
+     "sprites/digimon-petitmon.png#186,0,62,62",
+     "sprites/digimon-petitmon.png#124,62,62,62",
+     "sprites/digimon-petitmon.png#186,62,62,62",
+     "sprites/digimon-petitmon.png#248,62,62,62",
+     "sprites/digimon-petitmon.png#310,62,62,62",
+     "sprites/digimon-petitmon.png#372,0,62,62",
+     "sprites/digimon-petitmon.png#434,0,62,62",
+     "sprites/digimon-petitmon.png#248,0,62,62",
+     "sprites/digimon-petitmon.png#0,62,62,62",
+     "sprites/digimon-petitmon.png#124,0,62,62",
+     "sprites/digimon-petitmon.png#62,62,62,62",
+     "sprites/digimon-petitmon.png#0,0,62,62"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/coelamon",
