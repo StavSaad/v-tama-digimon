@@ -43546,25 +43546,6 @@
    }
   },
   {
-   "id": "v-tama/egg/starry",
-   "name": "Starry Egg",
-   "creator": "v-tama",
-   "version": 2,
-   "look": "",
-   "stats": {
-    "power": 0,
-    "guard": 0,
-    "speed": 0
-   },
-   "traits": [],
-   "usual": "egg",
-   "sprites": {
-    "idle": [
-     "sprites/egg-starry/idle_1.png"
-    ]
-   }
-  },
-  {
    "id": "v-tama/digimon/commandramon",
    "name": "Commandramon",
    "creator": "v-tama",
