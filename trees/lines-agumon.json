@@ -50,26 +50,25 @@
      }
     },
     {
-     "to": "v-tama/digimon/greymon",
+     "to": "v-tama/digimon/tyrannomon",
      "when": {
-      "bondMin": 85,
-      "winsMin": 3
-     }
-    },
-    {
-     "to": "v-tama/digimon/geogreymon",
-     "when": {
-      "trainingsMin": 6
+      "mistakesMin": 2
      }
     },
     {
      "to": "v-tama/digimon/greymon-xw-orange",
      "when": {
-      "winsMin": 5
+      "winsMin": 8
      }
     },
     {
-     "to": "v-tama/digimon/tyrannomon",
+     "to": "v-tama/digimon/geogreymon",
+     "when": {
+      "trainingsMin": 10
+     }
+    },
+    {
+     "to": "v-tama/digimon/greymon",
      "when": {}
     }
    ]
