@@ -35246,6 +35246,119 @@
    }
   },
   {
+   "id": "v-tama/digimon/tenkomon",
+   "name": "Tenkomon",
+   "creator": "v-tama",
+   "version": 2,
+   "look": "A fox of the snowy mountains, made mostly of snow itself. It keeps to itself, and vanishes in a flurry when someone comes near. Its tail and its scarf of fur store the cold, and both shrink in warm places. Moves: Frost Fox Apparitions, Biting Winds. More: https://digimon.net/reference_en/detail.php?directory_name=tenkomon",
+   "stats": {
+    "power": 10,
+    "guard": 6,
+    "speed": 16
+   },
+   "traits": [
+    "v-tama/traits/attribute/virus",
+    "v-tama/traits/field/toho-braves"
+   ],
+   "usual": "adult",
+   "sprites": {
+    "idle": [
+     "sprites/digimon-tenkomon.png#0,0,82,73",
+     "sprites/digimon-tenkomon.png#82,0,82,73",
+     "sprites/digimon-tenkomon.png#164,0,82,73",
+     "sprites/digimon-tenkomon.png#246,0,82,73",
+     "sprites/digimon-tenkomon.png#328,0,82,73",
+     "sprites/digimon-tenkomon.png#410,0,82,73",
+     "sprites/digimon-tenkomon.png#492,0,82,73",
+     "sprites/digimon-tenkomon.png#574,0,82,73",
+     "sprites/digimon-tenkomon.png#656,0,82,73",
+     "sprites/digimon-tenkomon.png#738,0,82,73",
+     "sprites/digimon-tenkomon.png#820,0,82,73",
+     "sprites/digimon-tenkomon.png#902,0,82,73",
+     "sprites/digimon-tenkomon.png#984,0,82,73",
+     "sprites/digimon-tenkomon.png#1066,0,82,73",
+     "sprites/digimon-tenkomon.png#1148,0,82,73",
+     "sprites/digimon-tenkomon.png#1230,0,82,73"
+    ],
+    "walk": [
+     "sprites/digimon-tenkomon.png#0,73,92,82",
+     "sprites/digimon-tenkomon.png#92,73,92,82",
+     "sprites/digimon-tenkomon.png#184,73,92,82",
+     "sprites/digimon-tenkomon.png#276,73,92,82",
+     "sprites/digimon-tenkomon.png#368,73,92,82",
+     "sprites/digimon-tenkomon.png#460,73,92,82",
+     "sprites/digimon-tenkomon.png#552,73,92,82",
+     "sprites/digimon-tenkomon.png#644,73,92,82"
+    ],
+    "attack": [
+     "sprites/digimon-tenkomon.png#0,155,314,74",
+     "sprites/digimon-tenkomon.png#314,155,314,74",
+     "sprites/digimon-tenkomon.png#628,155,314,74",
+     "sprites/digimon-tenkomon.png#942,155,314,74",
+     "sprites/digimon-tenkomon.png#1256,155,314,74",
+     "sprites/digimon-tenkomon.png#1570,155,314,74",
+     "sprites/digimon-tenkomon.png#1884,155,314,74",
+     "sprites/digimon-tenkomon.png#0,229,314,74",
+     "sprites/digimon-tenkomon.png#314,229,314,74",
+     "sprites/digimon-tenkomon.png#628,229,314,74",
+     "sprites/digimon-tenkomon.png#942,229,314,74",
+     "sprites/digimon-tenkomon.png#1256,229,314,74",
+     "sprites/digimon-tenkomon.png#1570,229,314,74",
+     "sprites/digimon-tenkomon.png#1884,229,314,74",
+     "sprites/digimon-tenkomon.png#0,303,314,74",
+     "sprites/digimon-tenkomon.png#314,303,314,74",
+     "sprites/digimon-tenkomon.png#628,303,314,74",
+     "sprites/digimon-tenkomon.png#0,155,314,74"
+    ],
+    "defeat": [
+     "sprites/digimon-tenkomon.png#0,377,124,89",
+     "sprites/digimon-tenkomon.png#124,377,124,89",
+     "sprites/digimon-tenkomon.png#248,377,124,89",
+     "sprites/digimon-tenkomon.png#372,377,124,89",
+     "sprites/digimon-tenkomon.png#496,377,124,89",
+     "sprites/digimon-tenkomon.png#620,377,124,89",
+     "sprites/digimon-tenkomon.png#744,377,124,89",
+     "sprites/digimon-tenkomon.png#868,377,124,89",
+     "sprites/digimon-tenkomon.png#992,377,124,89",
+     "sprites/digimon-tenkomon.png#1116,377,124,89",
+     "sprites/digimon-tenkomon.png#1116,377,124,89",
+     "sprites/digimon-tenkomon.png#1116,377,124,89",
+     "sprites/digimon-tenkomon.png#1116,377,124,89",
+     "sprites/digimon-tenkomon.png#1240,377,124,89",
+     "sprites/digimon-tenkomon.png#1364,377,124,89",
+     "sprites/digimon-tenkomon.png#1488,377,124,89",
+     "sprites/digimon-tenkomon.png#1612,377,124,89",
+     "sprites/digimon-tenkomon.png#1736,377,124,89",
+     "sprites/digimon-tenkomon.png#1860,377,124,89"
+    ]
+   },
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   }
+  },
+  {
    "id": "v-tama/digimon/taomon-silver",
    "name": "Taomon",
    "creator": "v-tama",
