@@ -72,13 +72,33 @@
    "m": "v-tama/digimon/bryweludramon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/ragnalordmon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/durandamon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/durandamon",
    "level": "legend",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/ragnalordmon",
+     "when": {
+      "fuse": {
+       "by": "monster",
+       "id": "v-tama/digimon/bryweludramon"
+      }
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/duramon",
@@ -198,6 +218,12 @@
   {
    "m": "v-tama/digimon/metaletemon",
    "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/ragnalordmon",
+   "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   }
