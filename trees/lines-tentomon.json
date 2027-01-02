@@ -114,7 +114,14 @@
    "m": "v-tama/digimon/megakabuterimon-blue",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/tyrantkabuterimon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/kuwagamon",
@@ -256,6 +263,12 @@
   },
   {
    "m": "v-tama/digimon/metaletemon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/tyrantkabuterimon",
    "level": "legend",
    "hours": null,
    "next": []
