@@ -145,7 +145,14 @@
    "m": "v-tama/digimon/etemon",
    "level": "elder",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/metaletemon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/monochromon",
@@ -173,6 +180,12 @@
   {
    "m": "v-tama/digimon/triceramon",
    "level": "elder",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/metaletemon",
+   "level": "legend",
    "hours": null,
    "next": []
   }
