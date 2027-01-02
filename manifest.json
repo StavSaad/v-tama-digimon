@@ -9,7 +9,7 @@
  "contains": {
   "monsters": 589,
   "secret": 97,
-  "trees": 27,
+  "trees": 26,
   "skins": 0,
   "languages": 0,
   "backgrounds": 7,
@@ -41,7 +41,6 @@
    "v-tama/lines/falcomon",
    "v-tama/line/d-brigade",
    "v-tama/line/monodramon",
-   "v-tama/line/starry",
    "v-tama/line/leomon",
    "v-tama/lines/snow",
    "v-tama/lines/ground"
