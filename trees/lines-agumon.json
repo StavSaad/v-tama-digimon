@@ -409,27 +409,27 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/shinegreymon-bm",
-     "when": {
-      "bondMin": 100
-     }
-    },
-    {
      "to": "v-tama/digimon/shinegreymon-rm",
      "when": {
       "mistakesMin": 8
+     }
+    },
+    {
+     "to": "v-tama/digimon/shinegreymon-bm",
+     "when": {
+      "bondMin": 100
      }
     }
    ]
   },
   {
-   "m": "v-tama/digimon/shinegreymon-bm",
+   "m": "v-tama/digimon/shinegreymon-rm",
    "level": "me/level/2i3izf",
    "hours": null,
    "next": []
   },
   {
-   "m": "v-tama/digimon/shinegreymon-rm",
+   "m": "v-tama/digimon/shinegreymon-bm",
    "level": "me/level/2i3izf",
    "hours": null,
    "next": []
