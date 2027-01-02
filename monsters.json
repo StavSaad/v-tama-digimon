@@ -45791,7 +45791,7 @@
    "id": "v-tama/digimon/redveedramon",
    "name": "RedVeedramon",
    "creator": "v-tama",
-   "version": 1,
+   "version": 2,
    "look": "They say a Veedramon swallowed up by anger starts to glow red and turns into this. Moves: V-Nova Blast, Hammer Punch. More: https://wikimon.net/Red_V-dramon",
    "stats": {
     "power": 16,
@@ -45804,12 +45804,103 @@
    ],
    "usual": "adult",
    "secret": true,
+   "animation": {
+    "defeat": {
+     "hold": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   },
    "sprites": {
     "idle": [
-     "sprites/digimon-redveedramon/idle_1.png"
+     "sprites/digimon-redveedramon.png#0,0,262,84",
+     "sprites/digimon-redveedramon.png#0,0,262,84",
+     "sprites/digimon-redveedramon.png#0,0,262,84",
+     "sprites/digimon-redveedramon.png#262,0,262,84",
+     "sprites/digimon-redveedramon.png#524,0,262,84",
+     "sprites/digimon-redveedramon.png#786,0,262,84",
+     "sprites/digimon-redveedramon.png#0,84,262,84",
+     "sprites/digimon-redveedramon.png#0,84,262,84",
+     "sprites/digimon-redveedramon.png#262,84,262,84",
+     "sprites/digimon-redveedramon.png#524,84,262,84",
+     "sprites/digimon-redveedramon.png#786,84,262,84",
+     "sprites/digimon-redveedramon.png#0,168,262,84",
+     "sprites/digimon-redveedramon.png#0,168,262,84",
+     "sprites/digimon-redveedramon.png#262,168,262,84",
+     "sprites/digimon-redveedramon.png#262,168,262,84",
+     "sprites/digimon-redveedramon.png#524,168,262,84"
+    ],
+    "walk": [
+     "sprites/digimon-redveedramon.png#0,252,262,84",
+     "sprites/digimon-redveedramon.png#262,252,262,84",
+     "sprites/digimon-redveedramon.png#524,252,262,84",
+     "sprites/digimon-redveedramon.png#786,252,262,84",
+     "sprites/digimon-redveedramon.png#0,336,262,84",
+     "sprites/digimon-redveedramon.png#262,336,262,84",
+     "sprites/digimon-redveedramon.png#524,336,262,84",
+     "sprites/digimon-redveedramon.png#786,336,262,84",
+     "sprites/digimon-redveedramon.png#0,420,262,84",
+     "sprites/digimon-redveedramon.png#262,420,262,84",
+     "sprites/digimon-redveedramon.png#524,420,262,84",
+     "sprites/digimon-redveedramon.png#786,420,262,84",
+     "sprites/digimon-redveedramon.png#0,504,262,84"
+    ],
+    "attack": [
+     "sprites/digimon-redveedramon.png#0,588,262,84",
+     "sprites/digimon-redveedramon.png#262,588,262,84",
+     "sprites/digimon-redveedramon.png#524,588,262,84",
+     "sprites/digimon-redveedramon.png#786,588,262,84",
+     "sprites/digimon-redveedramon.png#0,672,262,84",
+     "sprites/digimon-redveedramon.png#262,672,262,84",
+     "sprites/digimon-redveedramon.png#524,672,262,84",
+     "sprites/digimon-redveedramon.png#786,672,262,84",
+     "sprites/digimon-redveedramon.png#0,756,262,84",
+     "sprites/digimon-redveedramon.png#262,756,262,84",
+     "sprites/digimon-redveedramon.png#524,756,262,84",
+     "sprites/digimon-redveedramon.png#786,756,262,84",
+     "sprites/digimon-redveedramon.png#0,840,262,84",
+     "sprites/digimon-redveedramon.png#262,840,262,84",
+     "sprites/digimon-redveedramon.png#524,840,262,84",
+     "sprites/digimon-redveedramon.png#0,588,262,84"
+    ],
+    "defeat": [
+     "sprites/digimon-redveedramon.png#0,924,262,84",
+     "sprites/digimon-redveedramon.png#262,924,262,84",
+     "sprites/digimon-redveedramon.png#524,924,262,84",
+     "sprites/digimon-redveedramon.png#786,924,262,84",
+     "sprites/digimon-redveedramon.png#0,1008,262,84",
+     "sprites/digimon-redveedramon.png#262,1008,262,84",
+     "sprites/digimon-redveedramon.png#524,1008,262,84",
+     "sprites/digimon-redveedramon.png#786,1008,262,84",
+     "sprites/digimon-redveedramon.png#786,1008,262,84",
+     "sprites/digimon-redveedramon.png#786,1008,262,84",
+     "sprites/digimon-redveedramon.png#786,1008,262,84",
+     "sprites/digimon-redveedramon.png#786,1008,262,84",
+     "sprites/digimon-redveedramon.png#786,1008,262,84",
+     "sprites/digimon-redveedramon.png#0,1092,262,84",
+     "sprites/digimon-redveedramon.png#262,1092,262,84",
+     "sprites/digimon-redveedramon.png#524,1092,262,84",
+     "sprites/digimon-redveedramon.png#786,1092,262,84",
+     "sprites/digimon-redveedramon.png#0,1176,262,84"
     ]
-   },
-   "drawn": 3495920748
+   }
   },
   {
    "id": "v-tama/digimon/veedramon-black",
