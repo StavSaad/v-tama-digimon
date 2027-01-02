@@ -46977,7 +46977,7 @@
    "id": "v-tama/digimon/dracomon",
    "name": "Dracomon",
    "creator": "v-tama",
-   "version": 2,
+   "version": 3,
    "look": "A small dragon of a very old bloodline, among the strongest and fastest of all Rookies. Its wings are too small to fly. It loves shiny things and eats the ones it likes best. Touch the one fury scale on its body and it attacks everything in sight. Moves: Baby Breath, Tail Smash, Great Strike. More: https://digimon.net/reference_en/detail.php?directory_name=dracomon",
    "stats": {
     "power": 7,
@@ -46989,7 +46989,6 @@
     "v-tama/traits/field/dragons-roar"
    ],
    "usual": "youngster",
-   "secret": true,
    "sprites": {
     "idle": [
      "sprites/digimon-dracomon.png#0,0,44,66",
