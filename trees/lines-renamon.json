@@ -150,6 +150,17 @@
    "m": "v-tama/digimon/tenkomon",
    "level": "adult",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/sekkamon",
+     "when": {}
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/sekkamon",
+   "level": "elder",
+   "hours": null,
    "next": []
   }
  ],
