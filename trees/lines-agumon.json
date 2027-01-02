@@ -330,6 +330,19 @@
    "m": "v-tama/digimon/omnimon-zwart",
    "level": "me/level/2i3izf",
    "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/omnimon-zwart-defeat",
+     "when": {
+      "mistakesMin": 8
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/omnimon-zwart-defeat",
+   "level": "me/level/2i3izf",
+   "hours": null,
    "next": []
   },
   {
