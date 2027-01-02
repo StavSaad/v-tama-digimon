@@ -50,6 +50,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/datamon",
+     "when": {
+      "mistakesMin": 5
+     }
+    },
+    {
      "to": "v-tama/digimon/andromon",
      "when": {}
     }
@@ -153,7 +159,14 @@
    "m": "v-tama/digimon/clockmon",
    "level": "adult",
    "hours": null,
-   "next": []
+   "next": [
+    {
+     "to": "v-tama/digimon/datamon",
+     "when": {
+      "mistakesMin": 5
+     }
+    }
+   ]
   },
   {
    "m": "v-tama/digimon/kapurimon",
@@ -180,6 +193,25 @@
   },
   {
    "m": "v-tama/digimon/craniamon",
+   "level": "legend",
+   "hours": null,
+   "next": []
+  },
+  {
+   "m": "v-tama/digimon/datamon",
+   "level": "elder",
+   "hours": null,
+   "next": [
+    {
+     "to": "v-tama/digimon/machineramon",
+     "when": {
+      "winsMin": 10
+     }
+    }
+   ]
+  },
+  {
+   "m": "v-tama/digimon/machineramon",
    "level": "legend",
    "hours": null,
    "next": []
