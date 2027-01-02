@@ -2666,7 +2666,7 @@
    "id": "v-tama/digimon/omnimon",
    "name": "Omnimon",
    "creator": "v-tama",
-   "version": 20,
+   "version": 21,
    "look": "A Royal Knight born when WarGreymon and MetalGarurumon fused through the wish of people who hoped for good. It carries a sword on one arm and a freezing cannon on the other, and suits any battle. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon",
    "stats": {
     "power": 37,
@@ -2733,18 +2733,18 @@
      "sprites/digimon-omnimon.png#0,0,90,106"
     ],
     "walk": [
-     "sprites/digimon-omnimon.png#0,106,142,109",
-     "sprites/digimon-omnimon.png#142,106,142,109",
-     "sprites/digimon-omnimon.png#284,106,142,109",
-     "sprites/digimon-omnimon.png#426,106,142,109",
-     "sprites/digimon-omnimon.png#568,106,142,109",
-     "sprites/digimon-omnimon.png#710,106,142,109",
-     "sprites/digimon-omnimon.png#852,106,142,109",
-     "sprites/digimon-omnimon.png#994,106,142,109",
-     "sprites/digimon-omnimon.png#1136,106,142,109",
-     "sprites/digimon-omnimon.png#1278,106,142,109",
-     "sprites/digimon-omnimon.png#1420,106,142,109",
-     "sprites/digimon-omnimon.png#1562,106,142,109"
+     "sprites/digimon-omnimon.png#0,106,140,109",
+     "sprites/digimon-omnimon.png#140,106,140,109",
+     "sprites/digimon-omnimon.png#280,106,140,109",
+     "sprites/digimon-omnimon.png#420,106,140,109",
+     "sprites/digimon-omnimon.png#560,106,140,109",
+     "sprites/digimon-omnimon.png#700,106,140,109",
+     "sprites/digimon-omnimon.png#840,106,140,109",
+     "sprites/digimon-omnimon.png#980,106,140,109",
+     "sprites/digimon-omnimon.png#1120,106,140,109",
+     "sprites/digimon-omnimon.png#1260,106,140,109",
+     "sprites/digimon-omnimon.png#1400,106,140,109",
+     "sprites/digimon-omnimon.png#1540,106,140,109"
     ],
     "defeat": [
      "sprites/digimon-omnimon.png#0,2918,110,102",
@@ -3374,7 +3374,7 @@
    "id": "v-tama/digimon/omnimon-alters",
    "name": "Omnimon Alter-S",
    "creator": "v-tama",
-   "version": 13,
+   "version": 14,
    "look": "A separate Omnimon, formed from BlitzGreymon and CresGarurumon and not one of the Royal Knights. Nobody knows why the two fused, but at full charge its sword can cut anything. Moves: Supreme Sword, Transcendent Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon-alter-s",
    "stats": {
     "power": 37,
@@ -31851,7 +31851,7 @@
    "id": "v-tama/digimon/omnimon-zwart",
    "name": "Omnimon Zwart",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "Omnimon turned black for a time by contact with Black Digitron, a strange ooze. The change makes it even stronger, and it keeps the sword and freezing cannon. Moves: Supreme Cannon, Transcendent Sword. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon_zwart",
    "stats": {
     "power": 42,
@@ -32135,7 +32135,7 @@
    "id": "v-tama/digimon/omnimon-alter-b",
    "name": "Omnimon Alter-B",
    "creator": "v-tama",
-   "version": 11,
+   "version": 12,
    "look": "What Omnimon Alter-S becomes when someone deliberately exposes it to Black Digitron. It gains power but loses its mind to rage until the effect wears off. Moves: Supreme Sword, Transcendent Cannon. More: https://digimon.net/reference_en/detail.php?directory_name=omegamon_alter-b",
    "stats": {
     "power": 43,
