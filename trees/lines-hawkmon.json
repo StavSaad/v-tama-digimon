@@ -51,7 +51,8 @@
         "id": "v-tama/digimon/garudamon",
         "lives": 3
        }
-      ]
+      ],
+      "winsMin": 5
      }
     },
     {

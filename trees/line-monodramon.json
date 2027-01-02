@@ -74,10 +74,7 @@
      "to": "v-tama/digimon/justimon",
      "when": {
       "bondMin": 90,
-      "rate": {
-       "min": 80,
-       "games": 10
-      }
+      "winsMin": 10
      }
     }
    ]

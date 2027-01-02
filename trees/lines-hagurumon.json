@@ -124,7 +124,7 @@
     {
      "to": "v-tama/digimon/machmon",
      "when": {
-      "bondMin": 55
+      "place": "ember-canyon"
      }
     },
     {
@@ -174,9 +174,7 @@
    "next": [
     {
      "to": "v-tama/digimon/datamon",
-     "when": {
-      "mistakesMin": 5
-     }
+     "when": {}
     }
    ]
   },

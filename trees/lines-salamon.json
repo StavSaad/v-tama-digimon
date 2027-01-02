@@ -95,7 +95,8 @@
         "id": "v-tama/digimon/angewomon",
         "lives": 3
        }
-      ]
+      ],
+      "winsMin": 5
      }
     },
     {
@@ -188,10 +189,7 @@
     {
      "to": "v-tama/digimon/beelstarmon",
      "when": {
-      "rate": {
-       "min": 75,
-       "games": 10
-      }
+      "winsMin": 10
      }
     },
     {

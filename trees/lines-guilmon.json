@@ -55,13 +55,13 @@
      }
     },
     {
-     "to": "v-tama/digimon/growlmon",
+     "to": "v-tama/digimon/growlmon-orange",
      "when": {
-      "bondMin": 55
+      "trainingsMin": 6
      }
     },
     {
-     "to": "v-tama/digimon/growlmon-orange",
+     "to": "v-tama/digimon/growlmon",
      "when": {}
     }
    ]
@@ -186,10 +186,7 @@
     {
      "to": "v-tama/digimon/monzaemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]

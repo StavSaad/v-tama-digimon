@@ -40,7 +40,8 @@
         "id": "v-tama/digimon/magnaangemon",
         "lives": 3
        }
-      ]
+      ],
+      "winsMin": 5
      }
     },
     {
@@ -61,13 +62,13 @@
      }
     },
     {
-     "to": "v-tama/digimon/patamon",
+     "to": "v-tama/digimon/tsukaimon",
      "when": {
-      "bondMin": 40
+      "winsMin": 3
      }
     },
     {
-     "to": "v-tama/digimon/tsukaimon",
+     "to": "v-tama/digimon/patamon",
      "when": {}
     }
    ]
@@ -111,6 +112,14 @@
      }
     },
     {
+     "to": "v-tama/digimon/seraphimon",
+     "when": {
+      "trainingsMin": 6,
+      "bondMin": 95,
+      "mistakesMax": 3
+     }
+    },
+    {
      "to": "v-tama/digimon/goldramon",
      "when": {
       "recent": [
@@ -120,14 +129,6 @@
         "lives": 3
        }
       ]
-     }
-    },
-    {
-     "to": "v-tama/digimon/seraphimon",
-     "when": {
-      "trainingsMin": 6,
-      "bondMin": 95,
-      "mistakesMax": 3
      }
     }
    ]
@@ -236,10 +237,7 @@
     {
      "to": "v-tama/digimon/etemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]

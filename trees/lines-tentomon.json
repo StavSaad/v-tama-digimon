@@ -62,13 +62,13 @@
      }
     },
     {
-     "to": "v-tama/digimon/tentomon",
+     "to": "v-tama/digimon/kokuwamon",
      "when": {
-      "bondMin": 40
+      "trainingsMin": 5
      }
     },
     {
-     "to": "v-tama/digimon/kokuwamon",
+     "to": "v-tama/digimon/tentomon",
      "when": {}
     }
    ]
@@ -81,7 +81,7 @@
     {
      "to": "v-tama/digimon/megakabuterimon-red",
      "when": {
-      "bondMin": 75
+      "trainingsMin": 10
      }
     },
     {
@@ -224,10 +224,7 @@
     {
      "to": "v-tama/digimon/etemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]
@@ -253,10 +250,7 @@
     {
      "to": "v-tama/digimon/etemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]

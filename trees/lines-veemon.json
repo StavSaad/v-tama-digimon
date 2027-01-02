@@ -43,18 +43,6 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/flamdramon",
-     "when": {
-      "recent": [
-       {
-        "by": "monster",
-        "id": "v-tama/digimon/metalgreymon",
-        "lives": 3
-       }
-      ]
-     }
-    },
-    {
      "to": "v-tama/digimon/magnamon",
      "when": {
       "recent": [
@@ -63,7 +51,21 @@
         "id": "v-tama/digimon/imperialdramon-fm",
         "lives": 3
        }
-      ]
+      ],
+      "winsMin": 5
+     }
+    },
+    {
+     "to": "v-tama/digimon/flamdramon",
+     "when": {
+      "recent": [
+       {
+        "by": "monster",
+        "id": "v-tama/digimon/metalgreymon",
+        "lives": 3
+       }
+      ],
+      "winsMin": 5
      }
     },
     {

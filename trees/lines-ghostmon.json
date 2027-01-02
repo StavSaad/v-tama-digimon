@@ -29,10 +29,7 @@
     {
      "to": "v-tama/digimon/beelzemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 10
-      }
+      "winsMin": 10
      }
     },
     {
@@ -74,6 +71,12 @@
    "hours": null,
    "next": [
     {
+     "to": "v-tama/digimon/phantomon",
+     "when": {
+      "mistakesMin": 5
+     }
+    },
+    {
      "to": "v-tama/digimon/myotismon",
      "when": {
       "trainingsMin": 10,
@@ -83,13 +86,7 @@
     {
      "to": "v-tama/digimon/pumpkinmon",
      "when": {
-      "bondMin": 75
-     }
-    },
-    {
-     "to": "v-tama/digimon/phantomon",
-     "when": {
-      "mistakesMin": 5
+      "winsMin": 6
      }
     },
     {
@@ -159,7 +156,7 @@
     {
      "to": "v-tama/digimon/candlemon",
      "when": {
-      "bondMin": 40
+      "trainingsMin": 4
      }
     },
     {

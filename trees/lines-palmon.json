@@ -23,7 +23,7 @@
     {
      "to": "v-tama/digimon/budmon",
      "when": {
-      "bondMin": 33
+      "trainingsMin": 2
      }
     },
     {
@@ -250,14 +250,13 @@
    "hours": null,
    "next": [
     {
-     "to": "v-tama/digimon/sunflowmon",
+     "to": "v-tama/digimon/woodmon",
      "when": {
-      "bondMin": 52,
-      "time": "afternoon"
+      "trainingsMin": 6
      }
     },
     {
-     "to": "v-tama/digimon/woodmon",
+     "to": "v-tama/digimon/sunflowmon",
      "when": {}
     }
    ]

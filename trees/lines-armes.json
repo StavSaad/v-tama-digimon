@@ -171,13 +171,7 @@
     {
      "to": "v-tama/digimon/cotsucomon",
      "when": {
-      "recent": [
-       {
-        "by": "trait",
-        "id": "v-tama/traits/attribute/data",
-        "lives": 1
-       }
-      ]
+      "place": "lake"
      }
     },
     {
@@ -194,10 +188,7 @@
     {
      "to": "v-tama/digimon/etemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]

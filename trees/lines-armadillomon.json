@@ -51,7 +51,8 @@
         "id": "v-tama/digimon/megakabuterimon-red",
         "lives": 3
        }
-      ]
+      ],
+      "winsMin": 5
      }
     },
     {
@@ -133,10 +134,7 @@
     {
      "to": "v-tama/digimon/etemon",
      "when": {
-      "rate": {
-       "min": 80,
-       "games": 15
-      }
+      "winsMin": 10
      }
     }
    ]
